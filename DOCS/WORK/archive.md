@@ -114,3 +114,8 @@ checks. Any doc or bookmark pointing at `shrinusn2001` should be updated.
   - Fix (logic only, no UI change): efforts offered only when a benchmark row actually tested them — LiveBench sibling variants, Terminal-Bench `reasoning_effort`, or Artificial Analysis `effort`. Only 3 models have multi-effort TB runs (gpt-6-astra 58.18→50.61, claude-fable-5.1 57.88→43.33, claude-opus-5 5 levels); rest show their single published run.
   - Touched: `lib/picker.mjs`, `components/HeadToHead.tsx` (7 call sites), `normalization/test/picker-stages.test.mjs`.
 - **Gates**: `npm test` 97/97 PASS · `npm run verify:fixtures` 5/5 PASS · `npx tsc --noEmit` 0 errors (`npm run build` not run — timed out at 30s).
+
+## 20/10/2026 (moved from STATUS.md)
+
+- adapter-ingestion **0.8.0** csv kind available (still on `^0.6.0`). It could replace `csv.mjs` and the cost
+  `fetchImpl`, but the scores unpivot still needs code. Optional.

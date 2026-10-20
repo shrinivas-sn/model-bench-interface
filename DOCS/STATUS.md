@@ -29,8 +29,6 @@
     Each side shows the chip, "effort not stated" or "Not measured at {level}" with buttons for the measured levels.
     The matrix uses the same wording.
   - Gates: 111/111 tests, fixtures 5/5, tsc 0, build ok, verify:ui 101/101.
-- adapter-ingestion **0.8.0** csv kind available (still on `^0.6.0`). It could replace `csv.mjs` and the cost
-  `fetchImpl`, but the scores unpivot still needs code. Optional.
 
 ## Pending
 - **Owner actions**:
