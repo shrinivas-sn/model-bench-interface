@@ -25,6 +25,7 @@ import {
   overallScore,
   round2,
   assertTasksCategorised,
+  splitCategoriesJson,
 } from "./livebench-scores.mjs";
 import { resolveSourceModel } from "./manual-aliases.mjs";
 import { splitEffort } from "../ingestion/sources/artificial-analysis.mjs";
@@ -118,6 +119,7 @@ async function livebenchModels(aliasIndex) {
     byModel.get(model).set(task, score);
   }
   let categoriesMap = categoriesForRelease(latestRelease);
+  let overallWeights = {};
   if (!LIVEBENCH_CATEGORIES_BY_RELEASE[latestRelease]) {
     try {
       const res = await fetch(categoriesUrl(latestRelease), {
@@ -125,8 +127,11 @@ async function livebenchModels(aliasIndex) {
       });
       if (res.ok) {
         const fetched = await res.json();
-        if (fetched && typeof fetched === "object" && Object.keys(fetched).length > 0) {
-          categoriesMap = fetched;
+        // From 2026-11-06 the file also carries "_overall_weights" (not a task list).
+        const { categories, weights } = splitCategoriesJson(fetched);
+        if (Object.keys(categories).length > 0) {
+          categoriesMap = categories;
+          overallWeights = weights;
         }
       }
     } catch {
@@ -151,7 +156,7 @@ async function livebenchModels(aliasIndex) {
     for (const [cat, val] of Object.entries(avg)) {
       categories[capabilityForLivebenchCategory(cat) || cat] = round2(val);
     }
-    const overall = round2(overallScore(avg, Object.keys(categoriesMap)));
+    const overall = round2(overallScore(avg, Object.keys(categoriesMap), overallWeights));
 
     const { effort, thinking } = parseEffort(benchModel);
     const family_id = hit?.canonical ?? stripEffort(benchModel);

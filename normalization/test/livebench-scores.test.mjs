@@ -5,6 +5,7 @@ import {
   overallScore,
   round2,
   assertTasksCategorised,
+  splitCategoriesJson,
 } from "../livebench-scores.mjs";
 
 test("categoryAverages computes mean for each category from present tasks", () => {
@@ -43,4 +44,37 @@ test("assertTasksCategorised throws if any task is uncategorised", () => {
     }
   );
   assert.doesNotThrow(() => assertTasksCategorised(["a"], { X: ["a", "b"] }));
+});
+
+// LiveBench release 2026-11-06 adds "_overall_weights" to categories.json.
+const RELEASE_20261106 = {
+  "Long Agentic": ["long_agentic"],
+  Coding: ["coding"],
+  Reasoning: ["reasoning"],
+  _overall_weights: { "Long Agentic": 2.0, Coding: 1.5, Bogus: 9, Reasoning: -1 },
+};
+
+test("splitCategoriesJson separates categories from _overall_weights", () => {
+  const { categories, weights } = splitCategoriesJson(RELEASE_20261106);
+  assert.deepEqual(Object.keys(categories), ["Long Agentic", "Coding", "Reasoning"]);
+  // Only positive, finite weights for known categories are kept (as on livebench.ai).
+  assert.deepEqual(weights, { "Long Agentic": 2, Coding: 1.5 });
+});
+
+test("splitCategoriesJson handles a map without weights", () => {
+  assert.deepEqual(splitCategoriesJson({ X: ["a"] }), { categories: { X: ["a"] }, weights: {} });
+});
+
+test("assertTasksCategorised does not throw on the 2026-11-06 categories.json", () => {
+  assert.doesNotThrow(() =>
+    assertTasksCategorised(["long_agentic", "coding", "reasoning"], RELEASE_20261106)
+  );
+});
+
+test("overallScore applies weights; unlisted categories weigh 1", () => {
+  // (60*2 + 80*1.5 + 90*1) / 4.5 = 330 / 4.5
+  const avg = { "Long Agentic": 60, Coding: 80, Reasoning: 90 };
+  const names = ["Long Agentic", "Coding", "Reasoning"];
+  assert.equal(overallScore(avg, names, { "Long Agentic": 2, Coding: 1.5 }), 330 / 4.5);
+  assert.equal(overallScore({ "Long Agentic": 60 }, names, { "Long Agentic": 2 }), null);
 });
