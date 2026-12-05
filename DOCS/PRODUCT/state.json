@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "size": "small",
+  "size_reason": "escalated from tiny: 54 lines (max 50)",
+  "profiles": [
+    "base"
+  ],
+  "skips": {},
+  "na": {},
+  "locks": {},
+  "approvals": {
+    "plan": null,
+    "design": null,
+    "result": null
+  },
+  "job": {
+    "kind": "fix",
+    "reason": "check why the ci is failing of this model bench interface and fix it and commit and push",
+    "start": "ad07d5683d7649637a64a8b6508573958551d9b0",
+    "at": "2026-12-05T16:40:35.826Z",
+    "plan_at_start": "59bcdbefd6e5adad82a27ad8a5df03809c40af2429b98485dacfe1162797d276"
+  },
+  "tiny": {
+    "at": "2026-12-05T16:40:22.093Z",
+    "start": "ad07d5683d7649637a64a8b6508573958551d9b0",
+    "kind": "fix",
+    "commands": {
+      "test": "npm test",
+      "build": "npx tsc --noEmit"
+    },
+    "baseline": {
+      "test": {
+        "exit": 0,
+        "fail": []
+      },
+      "build": {
+        "exit": 0,
+        "fail": []
+      }
+    },
+    "done": null,
+    "escalated": {
+      "at": "2026-12-05T16:41:46.380Z",
+      "why": "54 lines (max 50)"
+    }
+  },
+  "tiny_commands": {
+    "test": "npm test",
+    "build": "npx tsc --noEmit"
+  }
+}

@@ -119,3 +119,19 @@ checks. Any doc or bookmark pointing at `shrinusn2001` should be updated.
 
 - adapter-ingestion **0.8.0** csv kind available (still on `^0.6.0`). It could replace `csv.mjs` and the cost
   `fetchImpl`, but the scores unpivot still needs code. Optional.
+
+## 05/12/2026 (moved from STATUS.md)
+
+- **Effort-levels plan done and closed 20/10** (archived in `DOCS/WORK/2026-10-20/WORK.md`).
+  All of it is on `main`, pushed:
+  - **LiveBench ingest fixed.** LiveBench 2 serves `https://livebench.ai/data/<YYYYMMDD>/{table,cost}.csv`;
+    the release ids are in its bundle. Manual ingest run 39382018552 was green on release 2026-10-14
+    (48 models). The new release renames `long_horizon`→`long_agentic` ("Long Agentic") and
+    `design_layout`→`design`; the categories map is added.
+  - **Effort coverage** (`normalization/effort-coverage.mjs`, report in `DOCS/WORK/2026-10-20/`):
+    3 models with ≥ 2 measured levels (claude-fable-5.1, claude-opus-5, gpt-6-astra, all Terminal-Bench);
+    LiveBench 2026-10-14 has 0 effort rows. `none` is now the lowest level.
+  - **Every head-to-head score shows its effort:** `scoreAtEffort` in `lib/compare.mjs`.
+    Each side shows the chip, "effort not stated" or "Not measured at {level}" with buttons for the measured levels.
+    The matrix uses the same wording.
+  - Gates: 111/111 tests, fixtures 5/5, tsc 0, build ok, verify:ui 101/101.

@@ -1,6 +1,6 @@
 # Project status
 
-**As of 20/10/2026.** Repo `E:/model-bench`, branch `main`.
+**As of 05/12/2026.** Repo `E:/model-bench`, branch `main`.
 
 ## Current state
 - **Robust effort/model pipeline 20/10** (`575ca01`, `cfa788d`, `e6ffeea`):
@@ -16,19 +16,12 @@
   - **Auto-deploy live 20/10:** the daily workflow deploys after ingest (secrets `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` set;
     run 39387718963 deployed version 0b77a206).
   - Gates: 121/121 tests, fixtures 5/5, tsc 0, build ok, verify:ui 107/107.
-- **Effort-levels plan done and closed 20/10** (archived in `DOCS/WORK/2026-10-20/WORK.md`).
-  All of it is on `main`, pushed:
-  - **LiveBench ingest fixed.** LiveBench 2 serves `https://livebench.ai/data/<YYYYMMDD>/{table,cost}.csv`;
-    the release ids are in its bundle. Manual ingest run 39382018552 was green on release 2026-10-14
-    (48 models). The new release renames `long_horizon`→`long_agentic` ("Long Agentic") and
-    `design_layout`→`design`; the categories map is added.
-  - **Effort coverage** (`normalization/effort-coverage.mjs`, report in `DOCS/WORK/2026-10-20/`):
-    3 models with ≥ 2 measured levels (claude-fable-5.1, claude-opus-5, gpt-6-astra, all Terminal-Bench);
-    LiveBench 2026-10-14 has 0 effort rows. `none` is now the lowest level.
-  - **Every head-to-head score shows its effort:** `scoreAtEffort` in `lib/compare.mjs`.
-    Each side shows the chip, "effort not stated" or "Not measured at {level}" with buttons for the measured levels.
-    The matrix uses the same wording.
-  - Gates: 111/111 tests, fixtures 5/5, tsc 0, build ok, verify:ui 101/101.
+- **Daily ingest CI fixed 05/12** (`6b30590`): it had failed every day since 21/10 at `build:data`
+  ("tasks is not iterable"). LiveBench release 2026-11-06 adds `_overall_weights` to `categories.json`.
+  `splitCategoriesJson` (`normalization/livebench-scores.mjs`) splits it out; overall is now the weighted
+  mean as on livebench.ai (Long Agentic ×2, Coding ×1.5, Design ×1.5, rest ×1). Still null if a category is missing.
+  - Verified: 125/125 tests, tsc 0, run 47543598595 green (ingest, build, commit, deploy).
+- Effort-levels plan (20/10) is archived in `DOCS/WORK/archive.md` and `DOCS/WORK/2026-10-20/WORK.md`.
 
 ## Pending
 - **Owner actions**:
@@ -45,6 +38,11 @@
     shows twice; `gemini-3.1-pro` vs AA "Gemini 3.1 Pro Preview" stays separate.
     These are never guessed; `normalization/manual-aliases.json` is the place for reviewed aliases.
 
+- Software-workflow record `DOCS/PRODUCT/` created 05/12 by `wf tiny start`. The tiny fix job escalated
+  (54 lines, max 50); `wf next` → stage `survey` ("no profile besides base", "progress.md ## Survey is empty").
+  wf checks: 0 fresh, 0 failing. The fix itself is shipped; the owner decides whether to run the survey or drop the job.
+- LiveBench's site now averages only the categories a model has; ours gives null when one is missing (not changed).
+
 ## Next up (start here)
-1. Nothing blocking: the site refreshes and deploys daily (02:30 UTC). Check `gh run list --workflow ingest.yml --limit 3` stays green.
+1. Check `gh run list --workflow ingest.yml --limit 3` stays green on the scheduled run (the site deploys daily).
 2. Option: reviewed aliases in `normalization/manual-aliases.json` for `muse-wonder-1.0` ↔ "Muse Wonder" and `gemini-3.1-pro` ↔ "Gemini 3.1 Pro Preview".
