@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:33:47.036Z",
+  "generated_at": "2026-12-09T15:15:54.459Z",
   "release": "LiveBench 2026-11-06 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-08T13:33:46.587Z"
+      "fetched_at": "2026-12-09T15:15:53.678Z"
     }
   },
   "catalog": [
@@ -139,7 +139,7 @@
       "title": "DeepSeek: DeepSeek Pro Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.2423,
+      "input_per_million": 0.1294,
       "output_per_million": 4.4,
       "supported_efforts": [
         "max",
@@ -1492,8 +1492,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0423",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.8789,
-      "output_per_million": 1.5069,
+      "input_per_million": 0.8282,
+      "output_per_million": 1.5499,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -1506,7 +1506,7 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0813",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.2423,
+      "input_per_million": 0.1294,
       "output_per_million": 4.4,
       "supported_efforts": [
         "max",
@@ -1521,7 +1521,7 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.05,
+      "input_per_million": 0.12,
       "output_per_million": 0.48,
       "supported_efforts": [
         "max",
@@ -2195,6 +2195,20 @@
       "default_effort": "minimal"
     },
     {
+      "id": "google/gemini-nano-banana-3",
+      "title": "Google: Nano Banana 3",
+      "vendor": "google",
+      "context_length": 131072,
+      "input_per_million": 1.5,
+      "output_per_million": 7.5,
+      "supported_efforts": [
+        "high",
+        "minimal",
+        "none"
+      ],
+      "default_effort": "minimal"
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "title": "Google: Gemini Omni 1.1 Flash",
       "vendor": "google",
@@ -2255,8 +2269,8 @@
       "title": "Google: Gemma 3 4B",
       "vendor": "google",
       "context_length": 131072,
-      "input_per_million": 0.04,
-      "output_per_million": 0.05,
+      "input_per_million": 0.05,
+      "output_per_million": 0.1,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2265,8 +2279,8 @@
       "title": "Google: Gemma 4 26B A4B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.0445,
-      "output_per_million": 0.1633,
+      "input_per_million": 0.09,
+      "output_per_million": 0.27,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2285,8 +2299,8 @@
       "title": "Google: Gemma 4 26B A4B (TEE)",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.045,
-      "output_per_million": 0.165,
+      "input_per_million": 0.0433,
+      "output_per_million": 0.159,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2307,6 +2321,16 @@
       "context_length": 262144,
       "input_per_million": 0,
       "output_per_million": 0,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "title": "Google: Gemma 4 31B (TEE)",
+      "vendor": "google",
+      "context_length": 131072,
+      "input_per_million": 0.096,
+      "output_per_million": 0.296,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2707,6 +2731,23 @@
       "default_effort": "max"
     },
     {
+      "id": "meta/muse-ember-1.1:free",
+      "title": "Meta: Muse Ember 1.1 (free)",
+      "vendor": "meta",
+      "context_length": 1048576,
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "max"
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "title": "Meta: Muse Glimmer 30B",
       "vendor": "meta",
@@ -2965,8 +3006,8 @@
       "title": "MiniMax: MiniMax M3.1 Flash",
       "vendor": "minimax",
       "context_length": 1048576,
-      "input_per_million": 0.15,
-      "output_per_million": 0.6,
+      "input_per_million": 0.075,
+      "output_per_million": 0.3,
       "supported_efforts": [
         "max",
         "xhigh",
@@ -3594,8 +3635,8 @@
       "title": "NVIDIA: Nemotron 3 Ultra",
       "vendor": "other",
       "context_length": 262144,
-      "input_per_million": 0.25,
-      "output_per_million": 2,
+      "input_per_million": 0.6,
+      "output_per_million": 2.4,
       "supported_efforts": [
         "high",
         "medium",
@@ -5635,8 +5676,8 @@
       "title": "Qwen: Qwen3 235B A22B Instruct 2507",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.14,
-      "output_per_million": 0.8,
+      "input_per_million": 0.09,
+      "output_per_million": 0.55,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -5715,8 +5756,8 @@
       "title": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.07,
-      "output_per_million": 0.28,
+      "input_per_million": 0.15,
+      "output_per_million": 0.6,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -5881,6 +5922,16 @@
       "default_effort": null
     },
     {
+      "id": "qwen/qwen3.5-27b:tee",
+      "title": "Qwen: Qwen3.5-27B (TEE)",
+      "vendor": "qwen",
+      "context_length": 262144,
+      "input_per_million": 0.18,
+      "output_per_million": 1.5,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
       "id": "qwen/qwen3.5-35b-a3b",
       "title": "Qwen: Qwen3.5-35B-A3B",
       "vendor": "qwen",
@@ -5945,7 +5996,17 @@
       "title": "Qwen: Qwen3.6 27B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.25,
+      "input_per_million": 0.249,
+      "output_per_million": 2.43,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "title": "Qwen: Qwen3.6 27B (TEE)",
+      "vendor": "qwen",
+      "context_length": 262144,
+      "input_per_million": 0.249,
       "output_per_million": 2.43,
       "supported_efforts": null,
       "default_effort": null
@@ -5955,8 +6016,8 @@
       "title": "Qwen: Qwen3.6 35B A3B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.12,
-      "output_per_million": 0.9,
+      "input_per_million": 0.116,
+      "output_per_million": 0.867,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6089,6 +6150,21 @@
       "default_effort": "xhigh"
     },
     {
+      "id": "qwen/qwen3.8-27b:tee",
+      "title": "Qwen: Qwen3.8 27B (TEE)",
+      "vendor": "qwen",
+      "context_length": 262144,
+      "input_per_million": 0.034,
+      "output_per_million": 1.25,
+      "supported_efforts": [
+        "xhigh",
+        "medium",
+        "low",
+        "none"
+      ],
+      "default_effort": "xhigh"
+    },
+    {
       "id": "qwen/qwen3.8-flash",
       "title": "Qwen: Qwen3.8 Flash",
       "vendor": "qwen",
@@ -6161,8 +6237,8 @@
       "title": "Qwen: Qwen4 35B A3B",
       "vendor": "qwen",
       "context_length": 1048576,
-      "input_per_million": 0.06,
-      "output_per_million": 0.36,
+      "input_per_million": 0.024,
+      "output_per_million": 0.144,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -6657,8 +6733,8 @@
       "title": "Thinking Machines: Inkling 2 Mini",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.0248,
-      "output_per_million": 0.099,
+      "input_per_million": 0.06,
+      "output_per_million": 0.24,
       "supported_efforts": [
         "max",
         "high",
@@ -6674,8 +6750,8 @@
       "title": "Thinking Machines: Inkling 2 Mini (TEE)",
       "vendor": "other",
       "context_length": 262144,
-      "input_per_million": 0.025,
-      "output_per_million": 0.1,
+      "input_per_million": 0.0241,
+      "output_per_million": 0.0965,
       "supported_efforts": [
         "max",
         "high",
@@ -7242,8 +7318,8 @@
       "title": "Z.ai: GLM 5.1",
       "vendor": "other",
       "context_length": 204800,
-      "input_per_million": 1.4,
-      "output_per_million": 4.4,
+      "input_per_million": 0.9394,
+      "output_per_million": 2.9524,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7252,8 +7328,8 @@
       "title": "Z.ai: GLM 5.1 (TEE)",
       "vendor": "other",
       "context_length": 202752,
-      "input_per_million": 0.85,
-      "output_per_million": 2.75,
+      "input_per_million": 0.94,
+      "output_per_million": 2.95,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7290,8 +7366,8 @@
       "title": "Z.ai: GLM 5.3 Flash",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.0399,
-      "output_per_million": 0.0784,
+      "input_per_million": 0.042,
+      "output_per_million": 0.184,
       "supported_efforts": [
         "max",
         "high",
@@ -7543,8 +7619,8 @@
         "avg_output_tokens": 35600
       },
       "pricing": {
-        "input_per_million": 0.0399,
-        "output_per_million": 0.0784,
+        "input_per_million": 0.042,
+        "output_per_million": 0.184,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -8752,8 +8828,8 @@
         "avg_output_tokens": 81357
       },
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.075,
+        "output_per_million": 0.3,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9261,8 +9337,8 @@
         "avg_output_tokens": 64091
       },
       "pricing": {
-        "input_per_million": 0.0248,
-        "output_per_million": 0.099,
+        "input_per_million": 0.06,
+        "output_per_million": 0.24,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9563,8 +9639,8 @@
         "avg_output_tokens": 66022
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.36,
+        "input_per_million": 0.024,
+        "output_per_million": 0.144,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9672,6 +9748,51 @@
       "supported_efforts": null,
       "default_effort": null,
       "model_key": "name:smaugnemotron35nvfp4",
+      "on_livebench": true
+    },
+    {
+      "benchmark_name": "muse-ember-1.1",
+      "canonical_id": null,
+      "alias_method": null,
+      "vendor": "unmatched",
+      "display_vendor": "other",
+      "family_id": "muse-ember-1-1",
+      "effort": null,
+      "thinking": false,
+      "overall": 69.88,
+      "tasks": {
+        "long_agentic": 40.1,
+        "reasoning": 90.6,
+        "coding": 78.2,
+        "browser": 63.7,
+        "data_analysis": 80,
+        "research": 90.9,
+        "design": 70.8
+      },
+      "categories": {
+        "Long Agentic": 40.1,
+        "Reasoning": 90.6,
+        "Coding": 78.2,
+        "Browser": 63.7,
+        "Data Analysis": 80,
+        "Research": 90.9,
+        "Design": 70.8
+      },
+      "cost": {
+        "input_price_per_million": 0.07,
+        "output_price_per_million": 0.35,
+        "cost_per_question": null,
+        "avg_input_tokens": 3727511,
+        "avg_output_tokens": 32974
+      },
+      "pricing": {
+        "input_per_million": 0.07,
+        "output_per_million": 0.35,
+        "source": "livebench"
+      },
+      "supported_efforts": null,
+      "default_effort": null,
+      "model_key": "name:museember11",
       "on_livebench": true
     },
     {
@@ -9847,7 +9968,7 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.2423,
+        "input_per_million": 0.1294,
         "output_per_million": 4.4,
         "source": "openrouter"
       },
@@ -9877,7 +9998,7 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.05,
+        "input_per_million": 0.12,
         "output_per_million": 0.48,
         "source": "openrouter"
       },
@@ -10193,31 +10314,6 @@
         "none"
       ],
       "default_effort": "high",
-      "on_livebench": false
-    },
-    {
-      "benchmark_name": "kimi-k2.7-code",
-      "display_name": "Kimi K2.7 Code",
-      "canonical_id": "moonshotai/kimi-k2.7-code",
-      "model_key": "moonshotai/kimi-k2.7-code",
-      "alias_method": null,
-      "vendor": "moonshot",
-      "display_vendor": "moonshot",
-      "family_id": "moonshotai/kimi-k2.7-code",
-      "effort": null,
-      "thinking": false,
-      "overall": null,
-      "tasks": {},
-      "categories": {},
-      "cost": null,
-      "pricing": {
-        "input_per_million": 0.63,
-        "output_per_million": 3.5,
-        "source": "openrouter"
-      },
-      "context_length": 262144,
-      "supported_efforts": null,
-      "default_effort": null,
       "on_livebench": false
     },
     {
@@ -11143,8 +11239,8 @@
         "avg_output_tokens": 35600
       },
       "pricing": {
-        "input_per_million": 0.0399,
-        "output_per_million": 0.0784,
+        "input_per_million": 0.042,
+        "output_per_million": 0.184,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11753,8 +11849,8 @@
         "avg_output_tokens": 64091
       },
       "pricing": {
-        "input_per_million": 0.0248,
-        "output_per_million": 0.099,
+        "input_per_million": 0.06,
+        "output_per_million": 0.24,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12001,8 +12097,8 @@
         "avg_output_tokens": 81357
       },
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.075,
+        "output_per_million": 0.3,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12162,6 +12258,50 @@
       ],
       "default_effort": "high",
       "model_key": "mistralai/mistral-large-4-0"
+    },
+    {
+      "benchmark_name": "muse-ember-1.1",
+      "canonical_id": null,
+      "alias_method": null,
+      "vendor": "unmatched",
+      "display_vendor": "other",
+      "family_id": "muse-ember-1-1",
+      "effort": null,
+      "thinking": false,
+      "overall": 69.88,
+      "tasks": {
+        "long_agentic": 40.1,
+        "reasoning": 90.6,
+        "coding": 78.2,
+        "browser": 63.7,
+        "data_analysis": 80,
+        "research": 90.9,
+        "design": 70.8
+      },
+      "categories": {
+        "Long Agentic": 40.1,
+        "Reasoning": 90.6,
+        "Coding": 78.2,
+        "Browser": 63.7,
+        "Data Analysis": 80,
+        "Research": 90.9,
+        "Design": 70.8
+      },
+      "cost": {
+        "input_price_per_million": 0.07,
+        "output_price_per_million": 0.35,
+        "cost_per_question": null,
+        "avg_input_tokens": 3727511,
+        "avg_output_tokens": 32974
+      },
+      "pricing": {
+        "input_per_million": 0.07,
+        "output_per_million": 0.35,
+        "source": "livebench"
+      },
+      "supported_efforts": null,
+      "default_effort": null,
+      "model_key": "name:museember11"
     },
     {
       "benchmark_name": "muse-spark-1.3",
@@ -12527,8 +12667,8 @@
         "avg_output_tokens": 66022
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.36,
+        "input_per_million": 0.024,
+        "output_per_million": 0.144,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -13274,7 +13414,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 202,
-      "ttft_s": 15.79,
+      "ttft_s": 15.12,
       "release_date": "2026-05-19",
       "model_key": "google/gemini-3.5-flash"
     },
@@ -13319,7 +13459,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 126,
-      "ttft_s": 1.98,
+      "ttft_s": 2.08,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-sol"
     },
@@ -13333,8 +13473,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 438,
-      "ttft_s": 5.37,
+      "output_tps": 472,
+      "ttft_s": 5.02,
       "release_date": "2026-02-20",
       "model_key": "inception/mercury-2"
     },
@@ -13348,8 +13488,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 61,
-      "ttft_s": 2.08,
+      "output_tps": 83,
+      "ttft_s": 1.99,
       "release_date": "2026-03-30",
       "model_key": "name:qwen35omniplus"
     },
@@ -13378,8 +13518,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 99,
-      "ttft_s": 35.26,
+      "output_tps": 103,
+      "ttft_s": 53.54,
       "release_date": "2025-12-11",
       "model_key": "openai/gpt-5.2-codex"
     },
@@ -13393,8 +13533,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 134,
-      "ttft_s": 2.26,
+      "output_tps": 140,
+      "ttft_s": 2.24,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-122b-a10b"
     },
@@ -13423,8 +13563,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 193,
-      "ttft_s": 0.78,
+      "output_tps": 195,
+      "ttft_s": 0.87,
       "release_date": "2026-05-19",
       "model_key": "google/gemini-3.5-flash"
     },
@@ -13483,8 +13623,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 95,
-      "ttft_s": 1.29,
+      "output_tps": 99,
+      "ttft_s": 1.16,
       "release_date": "2026-09-28",
       "model_key": "anthropic/claude-sonnet-5.5"
     },
@@ -13559,7 +13699,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 129,
-      "ttft_s": 5.69,
+      "ttft_s": 4.01,
       "release_date": "2025-11-13",
       "model_key": "openai/gpt-5.1-codex"
     },
@@ -13573,8 +13713,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 305,
-      "ttft_s": 7.53,
+      "output_tps": 312,
+      "ttft_s": 7.65,
       "release_date": "2026-08-05",
       "model_key": "meta/muse-spark-1.2"
     },
@@ -13588,8 +13728,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 115,
-      "ttft_s": 2.06,
+      "output_tps": 113,
+      "ttft_s": 2.17,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -13603,8 +13743,8 @@
       "intelligence_index": 39,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 49,
-      "ttft_s": 1.94,
+      "output_tps": 53,
+      "ttft_s": 1.8,
       "release_date": "2026-09-01",
       "model_key": "anthropic/claude-fable-5.1"
     },
@@ -13633,8 +13773,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 281,
-      "ttft_s": 1.68,
+      "output_tps": 287,
+      "ttft_s": 1.7,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-nano"
     },
@@ -13709,7 +13849,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 178,
-      "ttft_s": 1.36,
+      "ttft_s": 1.5,
       "release_date": "2026-08-30",
       "model_key": "name:apodex11"
     },
@@ -13723,8 +13863,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 112,
-      "ttft_s": 2.46,
+      "output_tps": 104,
+      "ttft_s": 2.52,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -13738,8 +13878,8 @@
       "intelligence_index": 52,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 63,
-      "ttft_s": 85.24,
+      "output_tps": 53,
+      "ttft_s": 97.79,
       "release_date": "2026-09-29",
       "model_key": "openai/gpt-6.1-sol"
     },
@@ -13753,8 +13893,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 101,
-      "ttft_s": 1.17,
+      "output_tps": 103,
+      "ttft_s": 1.15,
       "release_date": "2025-07-22",
       "model_key": "qwen/qwen3-coder"
     },
@@ -13768,8 +13908,8 @@
       "intelligence_index": 12,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 381,
-      "ttft_s": 6.43,
+      "output_tps": 415,
+      "ttft_s": 6.52,
       "release_date": "2026-07-21",
       "model_key": "google/gemini-3.5-flash-lite"
     },
@@ -13783,8 +13923,8 @@
       "intelligence_index": 29,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 131,
-      "ttft_s": 4.2,
+      "output_tps": 120,
+      "ttft_s": 4.67,
       "release_date": "2026-09-18",
       "model_key": "stepfun/step-5-preview"
     },
@@ -13859,7 +13999,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 97,
-      "ttft_s": 1.9,
+      "ttft_s": 1.85,
       "release_date": "2025-09-22",
       "model_key": "name:qwen3omni30ba3binstruct"
     },
@@ -13904,7 +14044,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 117,
-      "ttft_s": 10.65,
+      "ttft_s": 10.91,
       "release_date": "2025-11-27",
       "model_key": "name:nova20propreview"
     },
@@ -13918,8 +14058,8 @@
       "intelligence_index": 13,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 134,
-      "ttft_s": 2.69,
+      "output_tps": 130,
+      "ttft_s": 3.12,
       "release_date": "2026-07-15",
       "model_key": "thinkingmachines/inkling"
     },
@@ -13934,7 +14074,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 38,
-      "ttft_s": 2.81,
+      "ttft_s": 2.85,
       "release_date": "2026-04-20",
       "model_key": "moonshotai/kimi-k2.6"
     },
@@ -13948,8 +14088,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 156,
-      "ttft_s": 1.03,
+      "output_tps": 154,
+      "ttft_s": 1.01,
       "release_date": "2025-01-20",
       "model_key": "name:deepseekr1jan25"
     },
@@ -14024,7 +14164,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 38,
-      "ttft_s": 2.79,
+      "ttft_s": 2.85,
       "release_date": "2026-04-20",
       "model_key": "moonshotai/kimi-k2.6"
     },
@@ -14083,8 +14223,8 @@
       "intelligence_index": 27,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 38,
-      "ttft_s": 2.52,
+      "output_tps": 37,
+      "ttft_s": 2.49,
       "release_date": "2026-09-21",
       "model_key": "xiaomi/mimo-v2.6-flash"
     },
@@ -14113,8 +14253,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 61,
-      "ttft_s": 2.13,
+      "output_tps": 60,
+      "ttft_s": 2.14,
       "release_date": "2026-02-12",
       "model_key": "minimax/minimax-m2.5"
     },
@@ -14128,8 +14268,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 151,
-      "ttft_s": 0.83,
+      "output_tps": 145,
+      "ttft_s": 0.85,
       "release_date": "2026-03-16",
       "model_key": "mistralai/mistral-small-2603"
     },
@@ -14143,8 +14283,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 47,
-      "ttft_s": 24.62,
+      "output_tps": 49,
+      "ttft_s": 26.26,
       "release_date": "2026-07-24",
       "model_key": "anthropic/claude-opus-5"
     },
@@ -14173,8 +14313,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 58,
-      "ttft_s": 1.28,
+      "output_tps": 62,
+      "ttft_s": 1.24,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -14233,7 +14373,7 @@
       "intelligence_index": 14,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 193,
+      "output_tps": 213,
       "ttft_s": 1.94,
       "release_date": "2026-08-06",
       "model_key": "upstage/solar-pro4"
@@ -14248,8 +14388,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 225,
-      "ttft_s": 0.75,
+      "output_tps": 250,
+      "ttft_s": 0.74,
       "release_date": "2025-08-05",
       "model_key": "openai/gpt-oss-20b"
     },
@@ -14264,7 +14404,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 23,
-      "ttft_s": 5.53,
+      "ttft_s": 5.51,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-27b"
     },
@@ -14278,8 +14418,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 152,
-      "ttft_s": 5.36,
+      "output_tps": 157,
+      "ttft_s": 6.95,
       "release_date": "2025-04-16",
       "model_key": "openai/o3"
     },
@@ -14339,7 +14479,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 63,
-      "ttft_s": 1.56,
+      "ttft_s": 1.82,
       "release_date": "2026-08-26",
       "model_key": "z-ai/glm-5.3-flash"
     },
@@ -14353,8 +14493,8 @@
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 174,
-      "ttft_s": 13.62,
+      "output_tps": 165,
+      "ttft_s": 13.07,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -14368,8 +14508,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 163,
-      "ttft_s": 1.31,
+      "output_tps": 150,
+      "ttft_s": 1.32,
       "release_date": "2025-08-21",
       "model_key": "deepseek/deepseek-chat-v3.1"
     },
@@ -14398,7 +14538,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 127,
+      "output_tps": 123,
       "ttft_s": 3.43,
       "release_date": "2026-04-02",
       "model_key": "name:step35flash2603"
@@ -14473,7 +14613,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 268,
+      "output_tps": 293,
       "ttft_s": 0.29,
       "release_date": "2025-06-17",
       "model_key": "google/gemini-2.5-flash-lite"
@@ -14503,7 +14643,7 @@
       "intelligence_index": 3,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 334,
+      "output_tps": 309,
       "ttft_s": 0.33,
       "release_date": "2026-06-09",
       "model_key": "name:northminicode"
@@ -14534,7 +14674,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 73,
-      "ttft_s": 30.78,
+      "ttft_s": 32.25,
       "release_date": "2026-04-23",
       "model_key": "openai/gpt-5.5"
     },
@@ -14563,8 +14703,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 56,
-      "ttft_s": 125.54,
+      "output_tps": 54,
+      "ttft_s": 141.97,
       "release_date": "2026-09-03",
       "model_key": "openai/gpt-6-astra"
     },
@@ -14624,7 +14764,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 162,
-      "ttft_s": 23.05,
+      "ttft_s": 20.1,
       "release_date": "2026-10-07",
       "model_key": "anthropic/claude-haiku-5.5"
     },
@@ -14638,8 +14778,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 80,
-      "ttft_s": 3.41,
+      "output_tps": 93,
+      "ttft_s": 3.4,
       "release_date": "2026-09-21",
       "model_key": "x-ai/grok-4.7"
     },
@@ -14653,8 +14793,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 48,
-      "ttft_s": 2.26,
+      "output_tps": 49,
+      "ttft_s": 2.18,
       "release_date": "2026-07-24",
       "model_key": "anthropic/claude-opus-5"
     },
@@ -14668,8 +14808,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 166,
-      "ttft_s": 0.63,
+      "output_tps": 155,
+      "ttft_s": 0.6,
       "release_date": "2026-03-02",
       "model_key": "qwen/qwen3.5-9b"
     },
@@ -14698,8 +14838,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 372,
-      "ttft_s": 6.3,
+      "output_tps": 407,
+      "ttft_s": 6.47,
       "release_date": "2025-05-20",
       "model_key": "google/gemini-2.5-flash"
     },
@@ -14728,8 +14868,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 126,
-      "ttft_s": 2.25,
+      "output_tps": 127,
+      "ttft_s": 2.24,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-122b-a10b"
     },
@@ -14788,8 +14928,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 349,
-      "ttft_s": 0.38,
+      "output_tps": 354,
+      "ttft_s": 0.4,
       "release_date": "2025-12-15",
       "model_key": "nvidia/nemotron-3-nano-30b-a3b"
     },
@@ -14803,8 +14943,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 80,
-      "ttft_s": 174.55,
+      "output_tps": 78,
+      "ttft_s": 166.24,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -14863,8 +15003,8 @@
       "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 49,
-      "ttft_s": 2.46,
+      "output_tps": 43,
+      "ttft_s": 3.14,
       "release_date": "2026-09-21",
       "model_key": "xiaomi/mimo-v2.6-pro"
     },
@@ -14879,7 +15019,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 46,
-      "ttft_s": 17.08,
+      "ttft_s": 13.9,
       "release_date": "2025-11-24",
       "model_key": "anthropic/claude-opus-4.5"
     },
@@ -14893,8 +15033,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 91,
-      "ttft_s": 19.27,
+      "output_tps": 88,
+      "ttft_s": 20.17,
       "release_date": "2026-08-12",
       "model_key": "x-ai/grok-4.6"
     },
@@ -14908,8 +15048,8 @@
       "intelligence_index": 41,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 97,
-      "ttft_s": 9.83,
+      "output_tps": 98,
+      "ttft_s": 10.08,
       "release_date": "2026-09-28",
       "model_key": "anthropic/claude-sonnet-5.5"
     },
@@ -14923,8 +15063,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 179,
-      "ttft_s": 0.77,
+      "output_tps": 169,
+      "ttft_s": 0.75,
       "release_date": "2025-09-11",
       "model_key": "qwen/qwen3-next-80b-a3b-instruct"
     },
@@ -14953,8 +15093,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 95,
-      "ttft_s": 2.38,
+      "output_tps": 94,
+      "ttft_s": 2.37,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -14968,8 +15108,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 112,
-      "ttft_s": 29.03,
+      "output_tps": 116,
+      "ttft_s": 29.59,
       "release_date": "2025-06-05",
       "model_key": "google/gemini-2.5-pro"
     },
@@ -14983,8 +15123,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 82,
-      "ttft_s": 11.03,
+      "output_tps": 89,
+      "ttft_s": 13.64,
       "release_date": "2026-09-21",
       "model_key": "x-ai/grok-4.7"
     },
@@ -15013,8 +15153,8 @@
       "intelligence_index": 19,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 116,
-      "ttft_s": 1.26,
+      "output_tps": 100,
+      "ttft_s": 1.36,
       "release_date": "2026-06-01",
       "model_key": "minimax/minimax-m3"
     },
@@ -15058,8 +15198,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 104,
-      "ttft_s": 55,
+      "output_tps": 114,
+      "ttft_s": 58.39,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-mini"
     },
@@ -15073,8 +15213,8 @@
       "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 327,
-      "ttft_s": 0.68,
+      "output_tps": 329,
+      "ttft_s": 0.69,
       "release_date": "2026-08-11",
       "model_key": "nvidia/nemotron-3.5-lightning"
     },
@@ -15163,8 +15303,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 117,
-      "ttft_s": 1.1,
+      "output_tps": 99,
+      "ttft_s": 1.11,
       "release_date": "2026-01-19",
       "model_key": "z-ai/glm-4.7-flash"
     },
@@ -15223,8 +15363,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 78,
-      "ttft_s": 1.16,
+      "output_tps": 74,
+      "ttft_s": 1.22,
       "release_date": "2026-03-02",
       "model_key": "qwen/qwen3.5-9b"
     },
@@ -15269,7 +15409,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 43,
-      "ttft_s": 0.77,
+      "ttft_s": 0.76,
       "release_date": "2026-02-17",
       "model_key": "anthropic/claude-sonnet-4.6"
     },
@@ -15313,7 +15453,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 171,
+      "output_tps": 172,
       "ttft_s": 1.06,
       "release_date": "2025-08-18",
       "model_key": "name:nvidianemotronnano9bv2"
@@ -15328,8 +15468,8 @@
       "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 163,
-      "ttft_s": 0.52,
+      "output_tps": 157,
+      "ttft_s": 0.53,
       "release_date": "2026-05-20",
       "model_key": "cohere/command-a-plus"
     },
@@ -15343,8 +15483,8 @@
       "intelligence_index": 57,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 61,
-      "ttft_s": 304.96,
+      "output_tps": 51,
+      "ttft_s": 285.87,
       "release_date": "2026-09-03",
       "model_key": "openai/gpt-6-astra"
     },
@@ -15388,8 +15528,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 41,
-      "ttft_s": 0.92,
+      "output_tps": 45,
+      "ttft_s": 0.85,
       "release_date": "2026-04-16",
       "model_key": "anthropic/claude-opus-4.7"
     },
@@ -15449,7 +15589,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 59,
-      "ttft_s": 2.24,
+      "ttft_s": 2.17,
       "release_date": "2026-02-16",
       "model_key": "qwen/qwen3.5-397b-a17b"
     },
@@ -15478,8 +15618,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 57,
-      "ttft_s": 1.28,
+      "output_tps": 55,
+      "ttft_s": 1.27,
       "release_date": "2025-07-21",
       "model_key": "qwen/qwen3-235b-a22b-2507"
     },
@@ -15553,7 +15693,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 263,
+      "output_tps": 279,
       "ttft_s": 0.78,
       "release_date": "2024-12-03",
       "model_key": "name:novamicro"
@@ -15583,8 +15723,8 @@
       "intelligence_index": 25,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 124,
-      "ttft_s": 1.76,
+      "output_tps": 102,
+      "ttft_s": 1.86,
       "release_date": "2026-10-06",
       "model_key": "mistralai/mistral-large-4-0"
     },
@@ -15628,8 +15768,8 @@
       "intelligence_index": 10,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 74,
-      "ttft_s": 3.11,
+      "output_tps": 71,
+      "ttft_s": 3.02,
       "release_date": "2026-08-14",
       "model_key": "qwen/qwen3.8-27b"
     },
@@ -15658,7 +15798,7 @@
       "intelligence_index": 25,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 200,
+      "output_tps": 208,
       "ttft_s": 0.57,
       "release_date": "2026-10-15",
       "model_key": "meta/muse-spark-open"
@@ -15673,8 +15813,8 @@
       "intelligence_index": 18,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 166,
-      "ttft_s": 3.6,
+      "output_tps": 158,
+      "ttft_s": 3.51,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -15703,8 +15843,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 138,
-      "ttft_s": 0.7,
+      "output_tps": 146,
+      "ttft_s": 0.71,
       "release_date": "2025-08-05",
       "model_key": "openai/gpt-oss-20b"
     },
@@ -15733,8 +15873,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 193,
-      "ttft_s": 3.6,
+      "output_tps": 180,
+      "ttft_s": 3.42,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-mini"
     },
@@ -15763,8 +15903,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 55,
-      "ttft_s": 3.57,
+      "output_tps": 56,
+      "ttft_s": 3.59,
       "release_date": "2026-04-22",
       "model_key": "qwen/qwen3.6-27b"
     },
@@ -15793,8 +15933,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 187,
-      "ttft_s": 1.71,
+      "output_tps": 186,
+      "ttft_s": 1.73,
       "release_date": "2025-04-14",
       "model_key": "openai/gpt-4.1"
     },
@@ -15808,8 +15948,8 @@
       "intelligence_index": 43,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 50,
-      "ttft_s": 2.92,
+      "output_tps": 55,
+      "ttft_s": 2.52,
       "release_date": "2026-09-01",
       "model_key": "anthropic/claude-fable-5.1"
     },
@@ -15823,8 +15963,8 @@
       "intelligence_index": 50,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 60,
-      "ttft_s": 37.8,
+      "output_tps": 51,
+      "ttft_s": 37.63,
       "release_date": "2026-09-29",
       "model_key": "openai/gpt-6.1-sol"
     },
@@ -15838,8 +15978,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 62,
-      "ttft_s": 1.8,
+      "output_tps": 55,
+      "ttft_s": 1.78,
       "release_date": "2025-03-13",
       "model_key": "cohere/command-a-plus"
     },
@@ -15928,8 +16068,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 88,
-      "ttft_s": 0.56,
+      "output_tps": 108,
+      "ttft_s": 0.51,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-30b-a3b"
     },
@@ -15943,8 +16083,8 @@
       "intelligence_index": 49,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 70,
-      "ttft_s": 271.35,
+      "output_tps": 67,
+      "ttft_s": 252.28,
       "release_date": "2026-09-01",
       "model_key": "anthropic/claude-fable-5.1"
     },
@@ -15959,7 +16099,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 27,
-      "ttft_s": 1.06,
+      "ttft_s": 1.05,
       "release_date": "2023-12-11",
       "model_key": "name:mixtral8x7binstruct"
     },
@@ -15988,8 +16128,8 @@
       "intelligence_index": 4,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 167,
-      "ttft_s": 0.88,
+      "output_tps": 162,
+      "ttft_s": 0.75,
       "release_date": "2026-03-16",
       "model_key": "mistralai/mistral-small-2603"
     },
@@ -16018,8 +16158,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 65,
-      "ttft_s": 1.23,
+      "output_tps": 67,
+      "ttft_s": 1.18,
       "release_date": "2026-02-11",
       "model_key": "z-ai/glm-5"
     },
@@ -16033,8 +16173,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 44,
-      "ttft_s": 0.99,
+      "output_tps": 46,
+      "ttft_s": 1.15,
       "release_date": "2025-11-24",
       "model_key": "anthropic/claude-opus-4.5"
     },
@@ -16048,8 +16188,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 180,
-      "ttft_s": 58.75,
+      "output_tps": 179,
+      "ttft_s": 61.6,
       "release_date": "2026-10-07",
       "model_key": "anthropic/claude-haiku-5.5"
     },
@@ -16093,8 +16233,8 @@
       "intelligence_index": 24,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 123,
-      "ttft_s": 87.37,
+      "output_tps": 118,
+      "ttft_s": 87.47,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -16108,8 +16248,8 @@
       "intelligence_index": 19,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 148,
-      "ttft_s": 6.93,
+      "output_tps": 159,
+      "ttft_s": 7.2,
       "release_date": "2026-10-07",
       "model_key": "anthropic/claude-haiku-5.5"
     },
@@ -16214,7 +16354,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 36,
-      "ttft_s": 1.72,
+      "ttft_s": 1.79,
       "release_date": "2026-02-05",
       "model_key": "anthropic/claude-opus-4.6"
     },
@@ -16228,8 +16368,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 41,
-      "ttft_s": 0.88,
+      "output_tps": 51,
+      "ttft_s": 0.81,
       "release_date": "2025-06-20",
       "model_key": "name:mistralsmall32"
     },
@@ -16243,8 +16383,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 34,
-      "ttft_s": 0.74,
+      "output_tps": 30,
+      "ttft_s": 0.75,
       "release_date": "2024-12-26",
       "model_key": "name:deepseekv3dec24"
     },
@@ -16258,8 +16398,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 4.04,
+      "output_tps": 73,
+      "ttft_s": 3.43,
       "release_date": "2026-09-22",
       "model_key": "anthropic/claude-opus-5.5"
     },
@@ -16273,8 +16413,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 147,
-      "ttft_s": 0.7,
+      "output_tps": 144,
+      "ttft_s": 0.69,
       "release_date": "2025-07-11",
       "model_key": "moonshotai/kimi-k2"
     },
@@ -16333,8 +16473,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 47,
-      "ttft_s": 0.88,
+      "output_tps": 45,
+      "ttft_s": 0.98,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-14b"
     },
@@ -16348,8 +16488,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 324,
-      "ttft_s": 1.61,
+      "output_tps": 313,
+      "ttft_s": 1.59,
       "release_date": "2026-03-06",
       "model_key": "name:sarvam105b"
     },
@@ -16394,7 +16534,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 152,
-      "ttft_s": 1.94,
+      "ttft_s": 1.92,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-35b-a3b"
     },
@@ -16468,8 +16608,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 116,
-      "ttft_s": 39.65,
+      "output_tps": 107,
+      "ttft_s": 48.46,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5"
     },
@@ -16483,8 +16623,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 91,
-      "ttft_s": 1.18,
+      "output_tps": 88,
+      "ttft_s": 1.13,
       "release_date": "2025-12-02",
       "model_key": "name:mistrallarge3"
     },
@@ -16498,8 +16638,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 64,
-      "ttft_s": 1.57,
+      "output_tps": 63,
+      "ttft_s": 1.61,
       "release_date": "2026-03-05",
       "model_key": "openai/gpt-5.4"
     },
@@ -16513,8 +16653,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 79,
-      "ttft_s": 65.05,
+      "output_tps": 77,
+      "ttft_s": 96.91,
       "release_date": "2025-12-11",
       "model_key": "openai/gpt-5.2"
     },
@@ -16589,7 +16729,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 55,
-      "ttft_s": 2.35,
+      "ttft_s": 2.47,
       "release_date": "2026-03-18",
       "model_key": "minimax/minimax-m2.7"
     },
@@ -16633,8 +16773,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 105,
-      "ttft_s": 28.41,
+      "output_tps": 92,
+      "ttft_s": 26.65,
       "release_date": "2025-11-13",
       "model_key": "openai/gpt-5.1"
     },
@@ -16649,7 +16789,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 188,
-      "ttft_s": 11.34,
+      "ttft_s": 11.6,
       "release_date": "2026-05-19",
       "model_key": "google/gemini-3.5-flash"
     },
@@ -16694,7 +16834,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 22,
-      "ttft_s": 5.47,
+      "ttft_s": 5.44,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-27b"
     },
@@ -16723,8 +16863,8 @@
       "intelligence_index": 17,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 49,
-      "ttft_s": 3.33,
+      "output_tps": 52,
+      "ttft_s": 2.88,
       "release_date": "2026-07-16",
       "model_key": "moonshotai/kimi-k3"
     },
@@ -16753,8 +16893,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 51,
-      "ttft_s": 3.37,
+      "output_tps": null,
+      "ttft_s": null,
       "release_date": "2025-10-03",
       "model_key": "qwen/qwen3-vl-30b-a3b-instruct"
     },
@@ -16799,7 +16939,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 125,
-      "ttft_s": 7.3,
+      "ttft_s": 7.26,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-sol"
     },
@@ -16829,7 +16969,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 64,
-      "ttft_s": 2.6,
+      "ttft_s": 2.83,
       "release_date": "2026-03-05",
       "model_key": "openai/gpt-5.4"
     },
@@ -16859,7 +16999,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 39,
-      "ttft_s": 14.31,
+      "ttft_s": 16.94,
       "release_date": "2026-02-05",
       "model_key": "anthropic/claude-opus-4.6"
     },
@@ -16903,8 +17043,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 130,
-      "ttft_s": 1.05,
+      "output_tps": 124,
+      "ttft_s": 1.07,
       "release_date": "2024-12-03",
       "model_key": "name:novapro"
     },
@@ -16978,8 +17118,8 @@
       "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 108,
-      "ttft_s": 0.8,
+      "output_tps": 102,
+      "ttft_s": 0.82,
       "release_date": "2026-08-10",
       "model_key": "name:museglimmer"
     },
@@ -16993,8 +17133,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 119,
-      "ttft_s": 2.48,
+      "output_tps": 115,
+      "ttft_s": 2.58,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -17008,8 +17148,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 87,
-      "ttft_s": 30.6,
+      "output_tps": 101,
+      "ttft_s": 25.53,
       "release_date": "2026-09-21",
       "model_key": "x-ai/grok-4.7"
     },
@@ -17038,8 +17178,8 @@
       "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 314,
-      "ttft_s": 4.56,
+      "output_tps": 334,
+      "ttft_s": 4.49,
       "release_date": "2026-03-03",
       "model_key": "google/gemini-3.1-flash-lite"
     },
@@ -17098,8 +17238,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 89,
-      "ttft_s": 54.61,
+      "output_tps": 77,
+      "ttft_s": 56.9,
       "release_date": "2026-02-05",
       "model_key": "openai/gpt-5.3-codex"
     },
@@ -17113,8 +17253,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 47,
-      "ttft_s": 2.35,
+      "output_tps": 45,
+      "ttft_s": 2.44,
       "release_date": "2025-05-07",
       "model_key": "mistralai/mistral-medium-3"
     },
@@ -17159,7 +17299,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 79,
-      "ttft_s": 1.25,
+      "ttft_s": 1.24,
       "release_date": "2026-04-07",
       "model_key": "z-ai/glm-5.1"
     },
@@ -17203,7 +17343,7 @@
       "intelligence_index": 12,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 277,
+      "output_tps": 272,
       "ttft_s": 1.12,
       "release_date": "2026-06-04",
       "model_key": "nvidia/nemotron-3-ultra-550b-a55b"
@@ -17233,8 +17373,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 57,
-      "ttft_s": 2.85,
+      "output_tps": 59,
+      "ttft_s": 2.88,
       "release_date": "2026-06-29",
       "model_key": "meituan/longcat-2.0"
     },
@@ -17293,8 +17433,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 168,
-      "ttft_s": 5.28,
+      "output_tps": 176,
+      "ttft_s": 7.73,
       "release_date": "2025-09-23",
       "model_key": "name:gpt5codex"
     },
@@ -17308,8 +17448,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 79,
-      "ttft_s": 1.65,
+      "output_tps": 77,
+      "ttft_s": 1.7,
       "release_date": "2025-07-28",
       "model_key": "z-ai/glm-4.5-air"
     },
@@ -17428,7 +17568,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 42,
+      "output_tps": 43,
       "ttft_s": 3.04,
       "release_date": "2026-08-03",
       "model_key": "name:qwen38max"
@@ -17443,8 +17583,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 82,
-      "ttft_s": 12.72,
+      "output_tps": 85,
+      "ttft_s": 13.09,
       "release_date": "2026-04-30",
       "model_key": "x-ai/grok-4.3"
     },
@@ -17458,8 +17598,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 112,
-      "ttft_s": 20.95,
+      "output_tps": 110,
+      "ttft_s": 20.68,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5"
     },
@@ -17473,8 +17613,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 5.8,
+      "output_tps": 73,
+      "ttft_s": 5.75,
       "release_date": "2025-07-10",
       "model_key": "name:grok4"
     },
@@ -17578,8 +17718,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 164,
-      "ttft_s": 16.96,
+      "output_tps": 173,
+      "ttft_s": 16.5,
       "release_date": "2025-10-29",
       "model_key": "name:nova20lite"
     },
@@ -17608,8 +17748,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 291,
-      "ttft_s": 1.43,
+      "output_tps": 305,
+      "ttft_s": 1.58,
       "release_date": "2026-09-22",
       "model_key": "upstage/solar-mini4"
     },
@@ -17623,8 +17763,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 207,
-      "ttft_s": 0.49,
+      "output_tps": 209,
+      "ttft_s": 0.5,
       "release_date": "2026-03-11",
       "model_key": "nvidia/nemotron-3-super-120b-a12b"
     },
@@ -17638,8 +17778,8 @@
       "intelligence_index": 9,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 154,
-      "ttft_s": 1.48,
+      "output_tps": 153,
+      "ttft_s": 1.61,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -17668,8 +17808,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 153,
-      "ttft_s": 0.54,
+      "output_tps": 132,
+      "ttft_s": 0.55,
       "release_date": "2026-04-07",
       "model_key": "name:grok4200309v2"
     },
@@ -17713,7 +17853,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 146,
+      "output_tps": 147,
       "ttft_s": 0.67,
       "release_date": "2025-09-05",
       "model_key": "moonshotai/kimi-k2-0905"
@@ -17729,7 +17869,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 75,
-      "ttft_s": 3.2,
+      "ttft_s": 3.06,
       "release_date": "2026-08-14",
       "model_key": "qwen/qwen3.8-27b"
     },
@@ -17758,8 +17898,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 96,
-      "ttft_s": 1.97,
+      "output_tps": 101,
+      "ttft_s": 1.93,
       "release_date": "2026-04-16",
       "model_key": "qwen/qwen3.6-35b-a3b"
     },
@@ -17773,8 +17913,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 257,
-      "ttft_s": 0.97,
+      "output_tps": 259,
+      "ttft_s": 0.76,
       "release_date": "2025-12-02",
       "model_key": "name:ministral33b"
     },
@@ -17818,8 +17958,8 @@
       "intelligence_index": 18,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 374,
-      "ttft_s": 0.47,
+      "output_tps": 377,
+      "ttft_s": 0.49,
       "release_date": "2026-10-16",
       "model_key": "name:beam10"
     },
@@ -17833,8 +17973,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 195,
-      "ttft_s": 2.13,
+      "output_tps": 190,
+      "ttft_s": 2.09,
       "release_date": "2026-05-19",
       "model_key": "qwen/qwen3.7-max"
     },
@@ -17848,8 +17988,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 64,
-      "ttft_s": 1.1,
+      "output_tps": 63,
+      "ttft_s": 1.14,
       "release_date": "2025-09-30",
       "model_key": "z-ai/glm-4.6"
     },
@@ -17878,8 +18018,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 322,
-      "ttft_s": 0.42,
+      "output_tps": 331,
+      "ttft_s": 0.45,
       "release_date": "2025-05-20",
       "model_key": "google/gemini-2.5-flash"
     },
@@ -17908,8 +18048,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 67,
-      "ttft_s": 4.04,
+      "output_tps": 68,
+      "ttft_s": 3.73,
       "release_date": "2026-04-23",
       "model_key": "openai/gpt-5.5"
     },
@@ -17938,8 +18078,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 192,
-      "ttft_s": 2.44,
+      "output_tps": 199,
+      "ttft_s": 2.4,
       "release_date": "2026-05-29",
       "model_key": "stepfun/step-3.7-flash"
     },
@@ -17998,8 +18138,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 68,
-      "ttft_s": 1.59,
+      "output_tps": 66,
+      "ttft_s": 1.64,
       "release_date": "2025-12-11",
       "model_key": "openai/gpt-5.2"
     },
@@ -18014,7 +18154,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 121,
-      "ttft_s": 0.79,
+      "ttft_s": 0.82,
       "release_date": "2026-04-02",
       "model_key": "google/gemma-4-26b-a4b-it"
     },
@@ -18028,8 +18168,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 161,
-      "ttft_s": 1.38,
+      "output_tps": 157,
+      "ttft_s": 1.42,
       "release_date": "2026-04-24",
       "model_key": "name:deepseekv4pro0424"
     },
@@ -18058,8 +18198,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 112,
-      "ttft_s": 3.56,
+      "output_tps": 111,
+      "ttft_s": 3.23,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -18073,8 +18213,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 1.64,
+      "output_tps": 69,
+      "ttft_s": 1.65,
       "release_date": "2026-04-23",
       "model_key": "openai/gpt-5.5"
     },
@@ -18088,8 +18228,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 22,
-      "ttft_s": 1.74,
+      "output_tps": 21,
+      "ttft_s": 1.8,
       "release_date": "2026-03-30",
       "model_key": "name:qwen35omniflash"
     },
@@ -18103,8 +18243,8 @@
       "intelligence_index": 28,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 169,
-      "ttft_s": 61.74,
+      "output_tps": 167,
+      "ttft_s": 62.56,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -18118,8 +18258,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 99,
-      "ttft_s": 1.21,
+      "output_tps": 79,
+      "ttft_s": 1.32,
       "release_date": "2025-12-22",
       "model_key": "z-ai/glm-4.7"
     },
@@ -18133,8 +18273,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 166,
-      "ttft_s": 9.16,
+      "output_tps": 163,
+      "ttft_s": 9.49,
       "release_date": "2025-10-29",
       "model_key": "name:nova20lite"
     },
@@ -18148,8 +18288,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 106,
-      "ttft_s": 1.18,
+      "output_tps": 108,
+      "ttft_s": 1.13,
       "release_date": "2025-09-17",
       "model_key": "name:magistralsmall12"
     },
@@ -18163,8 +18303,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 131,
-      "ttft_s": 0.87,
+      "output_tps": 133,
+      "ttft_s": 0.91,
       "release_date": "2026-04-02",
       "model_key": "google/gemma-4-26b-a4b-it"
     },
@@ -18178,8 +18318,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 47,
-      "ttft_s": 8.53,
+      "output_tps": 49,
+      "ttft_s": 11.26,
       "release_date": "2026-07-24",
       "model_key": "anthropic/claude-opus-5"
     },
@@ -18193,8 +18333,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 84,
-      "ttft_s": 1.04,
+      "output_tps": 70,
+      "ttft_s": 0.99,
       "release_date": "2025-12-02",
       "model_key": "name:ministral314b"
     },
@@ -18253,8 +18393,8 @@
       "intelligence_index": 13,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 184,
-      "ttft_s": 2.26,
+      "output_tps": 179,
+      "ttft_s": 2.41,
       "release_date": "2026-07-30",
       "model_key": "thinkingmachines/inkling-small"
     },
@@ -18268,8 +18408,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 333,
-      "ttft_s": 0.92,
+      "output_tps": 295,
+      "ttft_s": 0.97,
       "release_date": "2025-04-14",
       "model_key": "openai/gpt-4.1-nano"
     },
@@ -18299,7 +18439,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 142,
-      "ttft_s": 0.8,
+      "ttft_s": 0.81,
       "release_date": "2024-07-23",
       "model_key": "name:llama31instruct8b"
     },
@@ -18328,8 +18468,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 270,
-      "ttft_s": 0.63,
+      "output_tps": 272,
+      "ttft_s": 0.64,
       "release_date": "2026-09-10",
       "model_key": "deepseek/deepseek-v4.1-flash"
     },
@@ -18343,8 +18483,8 @@
       "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 114,
-      "ttft_s": 12.19,
+      "output_tps": 121,
+      "ttft_s": 14.44,
       "release_date": "2026-09-02",
       "model_key": "google/gemini-3.8-flash"
     },
@@ -18433,8 +18573,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 636,
-      "ttft_s": 3.14,
+      "output_tps": 672,
+      "ttft_s": 2.79,
       "release_date": "2026-09-08",
       "model_key": "inception/mercury-2.5"
     },
@@ -18448,8 +18588,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 129,
-      "ttft_s": 1.4,
+      "output_tps": 124,
+      "ttft_s": 1.56,
       "release_date": "2023-11-06",
       "model_key": "openai/gpt-4-turbo"
     },
@@ -18463,8 +18603,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 153,
-      "ttft_s": 1.03,
+      "output_tps": 162,
+      "ttft_s": 1,
       "release_date": "2025-10-29",
       "model_key": "name:nova20lite"
     },
@@ -18478,7 +18618,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 315,
+      "output_tps": 327,
       "ttft_s": 0.92,
       "release_date": "2025-12-15",
       "model_key": "nvidia/nemotron-3-nano-30b-a3b"
@@ -18493,8 +18633,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 181,
-      "ttft_s": 1.43,
+      "output_tps": 178,
+      "ttft_s": 1.53,
       "release_date": "2026-08-21",
       "model_key": "name:deepseekv4flashvision"
     },
@@ -18568,8 +18708,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 200,
-      "ttft_s": 13.54,
+      "output_tps": 203,
+      "ttft_s": 13.64,
       "release_date": "2026-07-21",
       "model_key": "google/gemini-3.6-flash"
     },
@@ -18583,8 +18723,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 189,
-      "ttft_s": 0.82,
+      "output_tps": 203,
+      "ttft_s": 0.8,
       "release_date": "2025-12-17",
       "model_key": "google/gemini-3-flash-preview"
     },
@@ -18613,8 +18753,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 64,
-      "ttft_s": 4.71,
+      "output_tps": 68,
+      "ttft_s": 5.23,
       "release_date": "2026-07-08",
       "model_key": "x-ai/grok-4.5"
     },
@@ -18688,8 +18828,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 116,
-      "ttft_s": 1.67,
+      "output_tps": 118,
+      "ttft_s": 1.8,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -18703,8 +18843,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 199,
-      "ttft_s": 5.39,
+      "output_tps": 194,
+      "ttft_s": 5.54,
       "release_date": "2025-12-17",
       "model_key": "google/gemini-3-flash-preview"
     },
@@ -18718,8 +18858,8 @@
       "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 235,
-      "ttft_s": 297.5,
+      "output_tps": 230,
+      "ttft_s": 303.5,
       "release_date": "2026-10-07",
       "model_key": "anthropic/claude-haiku-5.5"
     },
@@ -18733,8 +18873,8 @@
       "intelligence_index": 21,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 169,
-      "ttft_s": 7.58,
+      "output_tps": 160,
+      "ttft_s": 7.23,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -18778,8 +18918,8 @@
       "intelligence_index": 16,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 76,
-      "ttft_s": 3.23,
+      "output_tps": 73,
+      "ttft_s": 3.09,
       "release_date": "2026-08-14",
       "model_key": "qwen/qwen3.8-27b"
     },
@@ -18808,8 +18948,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 188,
-      "ttft_s": 1.93,
+      "output_tps": 185,
+      "ttft_s": 2.12,
       "release_date": "2026-08-06",
       "model_key": "name:ling30tiny"
     },
@@ -18823,8 +18963,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 45,
-      "ttft_s": 0.99,
+      "output_tps": 46,
+      "ttft_s": 1.04,
       "release_date": "2025-07-29",
       "model_key": "name:qwen330ba3b2507instruct"
     },
@@ -18838,8 +18978,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 100,
-      "ttft_s": 5.67,
+      "output_tps": 89,
+      "ttft_s": 6.14,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5"
     },
@@ -18853,8 +18993,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 1417,
-      "ttft_s": 0.54,
+      "output_tps": 1446,
+      "ttft_s": 0.55,
       "release_date": "2026-07-24",
       "model_key": "name:celeris1"
     },
@@ -18913,8 +19053,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 98,
-      "ttft_s": 2.96,
+      "output_tps": 99,
+      "ttft_s": 3.23,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -18928,8 +19068,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 98,
-      "ttft_s": 1.26,
+      "output_tps": 82,
+      "ttft_s": 1.27,
       "release_date": "2025-12-22",
       "model_key": "z-ai/glm-4.7"
     },
@@ -18989,7 +19129,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 43,
-      "ttft_s": 2.25,
+      "ttft_s": 2.26,
       "release_date": "2025-08-27",
       "model_key": "name:hermes4llama31405b"
     },
@@ -19033,8 +19173,8 @@
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 100,
-      "ttft_s": 1.72,
+      "output_tps": 95,
+      "ttft_s": 1.63,
       "release_date": "2026-08-13",
       "model_key": "deepseek/deepseek-v4-pro-0813"
     },
@@ -19124,7 +19264,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 91,
-      "ttft_s": 1.94,
+      "ttft_s": 1.93,
       "release_date": "2026-04-16",
       "model_key": "qwen/qwen3.6-35b-a3b"
     },
@@ -19138,8 +19278,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 124,
-      "ttft_s": 36.05,
+      "output_tps": 116,
+      "ttft_s": 35.16,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -19198,8 +19338,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 154,
-      "ttft_s": 3.78,
+      "output_tps": 152,
+      "ttft_s": 3.89,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-nano"
     },
@@ -19273,7 +19413,7 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 121,
+      "output_tps": 116,
       "ttft_s": 26.59,
       "release_date": "2026-09-02",
       "model_key": "google/gemini-3.8-flash"
@@ -19288,8 +19428,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 114,
-      "ttft_s": 5.52,
+      "output_tps": 110,
+      "ttft_s": 6.21,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -19318,8 +19458,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 158,
-      "ttft_s": 1.74,
+      "output_tps": 133,
+      "ttft_s": 1.8,
       "release_date": "2024-08-06",
       "model_key": "name:gpt4oaug24"
     },
@@ -19334,7 +19474,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 54,
-      "ttft_s": 3.53,
+      "ttft_s": 3.49,
       "release_date": "2026-04-22",
       "model_key": "qwen/qwen3.6-27b"
     },
@@ -19378,8 +19518,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 105,
-      "ttft_s": 2.69,
+      "output_tps": 104,
+      "ttft_s": 2.76,
       "release_date": "2026-06-12",
       "model_key": "moonshotai/kimi-k2.7-code"
     },
@@ -19409,7 +19549,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 42,
-      "ttft_s": 3.44,
+      "ttft_s": 3.41,
       "release_date": "2026-08-12",
       "model_key": "qwen/qwen3.8-2.4t-a95b"
     },
@@ -19438,7 +19578,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 268,
+      "output_tps": 266,
       "ttft_s": 14.07,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-nano"
@@ -19498,8 +19638,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
-      "ttft_s": 0.73,
+      "output_tps": 77,
+      "ttft_s": 0.8,
       "release_date": "2026-04-30",
       "model_key": "x-ai/grok-4.3"
     },
@@ -19513,8 +19653,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 59,
-      "ttft_s": 11.02,
+      "output_tps": 61,
+      "ttft_s": 12.25,
       "release_date": "2025-09-29",
       "model_key": "anthropic/claude-sonnet-4.5"
     },
@@ -19528,8 +19668,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 52,
-      "ttft_s": 1.1,
+      "output_tps": 54,
+      "ttft_s": 1.11,
       "release_date": "2025-09-29",
       "model_key": "anthropic/claude-sonnet-4.5"
     },
@@ -19573,8 +19713,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 205,
-      "ttft_s": 1,
+      "output_tps": 190,
+      "ttft_s": 0.99,
       "release_date": "2025-04-05",
       "model_key": "meta-llama/llama-4-maverick"
     },
@@ -19603,8 +19743,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 1.15,
+      "output_tps": 65,
+      "ttft_s": 1.16,
       "release_date": "2026-04-07",
       "model_key": "z-ai/glm-5.1"
     },
@@ -19648,8 +19788,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 60,
-      "ttft_s": 1.21,
+      "output_tps": 61,
+      "ttft_s": 1.2,
       "release_date": "2025-09-30",
       "model_key": "z-ai/glm-4.6"
     },
@@ -19663,8 +19803,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 81,
-      "ttft_s": 18.71,
+      "output_tps": 85,
+      "ttft_s": 21.01,
       "release_date": "2026-04-30",
       "model_key": "x-ai/grok-4.3"
     },
@@ -19708,8 +19848,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 130,
-      "ttft_s": 0.75,
+      "output_tps": 116,
+      "ttft_s": 0.8,
       "release_date": "2025-12-02",
       "model_key": "name:ministral38b"
     },
@@ -19723,8 +19863,8 @@
       "intelligence_index": 50,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 93,
-      "ttft_s": 27.81,
+      "output_tps": 100,
+      "ttft_s": 24.64,
       "release_date": "2026-09-28",
       "model_key": "anthropic/claude-sonnet-5.5"
     },
@@ -19739,7 +19879,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 94,
-      "ttft_s": 1.38,
+      "ttft_s": 1.37,
       "release_date": "2024-12-06",
       "model_key": "name:llama33instruct70b"
     },
@@ -19783,8 +19923,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 53,
-      "ttft_s": 25.42,
+      "output_tps": 54,
+      "ttft_s": 21.34,
       "release_date": "2026-05-28",
       "model_key": "anthropic/claude-opus-4.8"
     },
@@ -19798,8 +19938,8 @@
       "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 147,
-      "ttft_s": 43.2,
+      "output_tps": 148,
+      "ttft_s": 47.8,
       "release_date": "2026-09-02",
       "model_key": "meta/muse-spark-1.3"
     },
@@ -19813,8 +19953,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 61,
-      "ttft_s": 13.4,
+      "output_tps": 67,
+      "ttft_s": 15.08,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -19828,7 +19968,7 @@
       "intelligence_index": 28,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 85,
+      "output_tps": 92,
       "ttft_s": 2.19,
       "release_date": "2026-08-26",
       "model_key": "name:qwen38flashnext"
@@ -19844,7 +19984,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 57,
-      "ttft_s": 89.11,
+      "ttft_s": 84.21,
       "release_date": "2026-09-01",
       "model_key": "anthropic/claude-fable-5.1"
     },
@@ -19858,8 +19998,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 95,
-      "ttft_s": 1.48,
+      "output_tps": 93,
+      "ttft_s": 1.55,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -19918,8 +20058,8 @@
       "intelligence_index": 47,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 50,
-      "ttft_s": 12.46,
+      "output_tps": 54,
+      "ttft_s": 3.82,
       "release_date": "2026-09-01",
       "model_key": "anthropic/claude-fable-5.1"
     },
@@ -19963,8 +20103,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 97,
-      "ttft_s": 8.3,
+      "output_tps": 95,
+      "ttft_s": 8.18,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -20023,8 +20163,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 83,
-      "ttft_s": 1.76,
+      "output_tps": 79,
+      "ttft_s": 1.71,
       "release_date": "2025-04-14",
       "model_key": "openai/gpt-4.1-mini"
     },
@@ -20039,7 +20179,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 39,
-      "ttft_s": 0.87,
+      "ttft_s": 0.88,
       "release_date": "2025-02-26",
       "model_key": "name:phi4miniinstruct"
     },
@@ -20083,8 +20223,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 111,
-      "ttft_s": 1.04,
+      "output_tps": 119,
+      "ttft_s": 0.98,
       "release_date": "2025-11-27",
       "model_key": "name:nova20propreview"
     },
@@ -20128,8 +20268,8 @@
       "intelligence_index": 46,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 54,
-      "ttft_s": 4.3,
+      "output_tps": 50,
+      "ttft_s": 4.52,
       "release_date": "2026-09-29",
       "model_key": "openai/gpt-6.1-sol"
     },
@@ -20174,7 +20314,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 45,
-      "ttft_s": 3.3,
+      "ttft_s": 2.99,
       "release_date": "2026-09-03",
       "model_key": "openai/gpt-6-astra"
     },
@@ -20218,8 +20358,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 1.3,
+      "output_tps": 54,
+      "ttft_s": 1.25,
       "release_date": "2026-01-27",
       "model_key": "moonshotai/kimi-k2.5"
     },
@@ -20234,7 +20374,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 45,
-      "ttft_s": 3.39,
+      "ttft_s": 3.75,
       "release_date": "2026-10-01",
       "model_key": "inclusionai/ling-3.1-flash"
     },
@@ -20248,8 +20388,8 @@
       "intelligence_index": 7,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 85,
-      "ttft_s": 18.65,
+      "output_tps": 84,
+      "ttft_s": 17.1,
       "release_date": "2025-10-15",
       "model_key": "anthropic/claude-haiku-4.5"
     },
@@ -20353,8 +20493,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 46,
-      "ttft_s": 1.05,
+      "output_tps": 42,
+      "ttft_s": 1.02,
       "release_date": "2025-05-28",
       "model_key": "name:deepseekr10528may25"
     },
@@ -20369,7 +20509,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 59,
-      "ttft_s": 2.29,
+      "ttft_s": 2.18,
       "release_date": "2026-06-01",
       "model_key": "qwen/qwen3.7-plus"
     },
@@ -20384,7 +20524,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 95,
-      "ttft_s": 133.63,
+      "ttft_s": 135.99,
       "release_date": "2026-03-05",
       "model_key": "openai/gpt-5.4"
     },
@@ -20443,8 +20583,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 119,
-      "ttft_s": 9.03,
+      "output_tps": 116,
+      "ttft_s": 7.79,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -20473,8 +20613,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 210,
-      "ttft_s": 1.04,
+      "output_tps": 208,
+      "ttft_s": 1.06,
       "release_date": "2025-10-28",
       "model_key": "name:nvidianemotronnano12bv2vl"
     },
@@ -20593,7 +20733,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 136,
+      "output_tps": 137,
       "ttft_s": 0.73,
       "release_date": "2025-04-05",
       "model_key": "meta-llama/llama-4-scout"
@@ -20608,8 +20748,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 32,
-      "ttft_s": 0.81,
+      "output_tps": 44,
+      "ttft_s": 0.78,
       "release_date": "2026-08-25",
       "model_key": "ibm-granite/granite-4.2-8b"
     },
@@ -20623,8 +20763,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 208,
-      "ttft_s": 1.46,
+      "output_tps": 198,
+      "ttft_s": 1.48,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-mini"
     },
@@ -20668,8 +20808,8 @@
       "intelligence_index": 25,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 152,
-      "ttft_s": 9.93,
+      "output_tps": 157,
+      "ttft_s": 10.33,
       "release_date": "2026-10-07",
       "model_key": "anthropic/claude-haiku-5.5"
     },
@@ -20698,8 +20838,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 32,
-      "ttft_s": 1.54,
+      "output_tps": 28,
+      "ttft_s": 1.53,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-32b"
     },
@@ -20713,8 +20853,8 @@
       "intelligence_index": 20,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 70,
-      "ttft_s": 3.19,
+      "output_tps": 66,
+      "ttft_s": 3.16,
       "release_date": "2026-08-14",
       "model_key": "qwen/qwen3.8-27b"
     },
@@ -20774,7 +20914,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 41,
-      "ttft_s": 3,
+      "ttft_s": 3.01,
       "release_date": "2026-09-02",
       "model_key": "qwen/qwen3.8-max-0902"
     },
@@ -20788,7 +20928,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
+      "output_tps": 73,
       "ttft_s": 18.09,
       "release_date": "2026-04-23",
       "model_key": "openai/gpt-5.5"
@@ -20803,8 +20943,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 134,
-      "ttft_s": 415.5,
+      "output_tps": 128,
+      "ttft_s": 393.88,
       "release_date": "2026-09-28",
       "model_key": "anthropic/claude-sonnet-5.5"
     },
@@ -20848,8 +20988,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 66,
-      "ttft_s": 2.73,
+      "output_tps": 65,
+      "ttft_s": 2.74,
       "release_date": "2026-07-06",
       "model_key": "tencent/hy3"
     },
@@ -20863,8 +21003,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 67,
-      "ttft_s": 271.94,
+      "output_tps": 59,
+      "ttft_s": 272.57,
       "release_date": "2026-09-29",
       "model_key": "openai/gpt-6.1-sol"
     },
@@ -21013,8 +21153,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 33,
-      "ttft_s": 3.2,
+      "output_tps": 32,
+      "ttft_s": 3.49,
       "release_date": "2024-09-19",
       "model_key": "name:qwen25instruct72b"
     },
@@ -21059,7 +21199,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 86,
-      "ttft_s": 1.79,
+      "ttft_s": 1.78,
       "release_date": "2024-07-18",
       "model_key": "openai/gpt-4o-mini"
     },
@@ -21118,8 +21258,8 @@
       "intelligence_index": 44,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 49,
-      "ttft_s": 45.59,
+      "output_tps": 50,
+      "ttft_s": 44.97,
       "release_date": "2026-07-24",
       "model_key": "anthropic/claude-opus-5"
     },
@@ -21134,7 +21274,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 102,
-      "ttft_s": 1.91,
+      "ttft_s": 1.84,
       "release_date": "2025-09-22",
       "model_key": "name:qwen3omni30ba3b"
     },
@@ -21163,8 +21303,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 62,
-      "ttft_s": 4.34,
+      "output_tps": 64,
+      "ttft_s": 3.51,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -21178,8 +21318,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 196,
-      "ttft_s": 1.41,
+      "output_tps": 209,
+      "ttft_s": 1.46,
       "release_date": "2026-01-27",
       "model_key": "moonshotai/kimi-k2.5"
     },
@@ -21193,8 +21333,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 235,
-      "ttft_s": 111.9,
+      "output_tps": 228,
+      "ttft_s": 121.28,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-mini"
     },
@@ -21209,7 +21349,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 929,
-      "ttft_s": 2.16,
+      "ttft_s": 3.02,
       "release_date": "2026-09-03",
       "model_key": "name:k2horizon375ba23b"
     },
@@ -21223,8 +21363,8 @@
       "intelligence_index": 26,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 91,
-      "ttft_s": 1.05,
+      "output_tps": 100,
+      "ttft_s": 1.11,
       "release_date": "2026-09-28",
       "model_key": "anthropic/claude-sonnet-5.5"
     },
@@ -21238,8 +21378,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 134,
-      "ttft_s": 15.38,
+      "output_tps": 141,
+      "ttft_s": 16.11,
       "release_date": "2026-02-19",
       "model_key": "google/gemini-3.1-pro-preview"
     },
@@ -21268,8 +21408,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 101,
-      "ttft_s": 1.84,
+      "output_tps": 105,
+      "ttft_s": 1.97,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-mini"
     },
@@ -21313,8 +21453,8 @@
       "intelligence_index": 32,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 116,
-      "ttft_s": 114.9,
+      "output_tps": 105,
+      "ttft_s": 112.2,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -21343,8 +21483,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 132,
-      "ttft_s": 1.42,
+      "output_tps": 123,
+      "ttft_s": 1.39,
       "release_date": "2025-11-06",
       "model_key": "moonshotai/kimi-k2-thinking"
     },
@@ -21373,8 +21513,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 86,
-      "ttft_s": 1.27,
+      "output_tps": 85,
+      "ttft_s": 1.37,
       "release_date": "2026-04-24",
       "model_key": "name:deepseekv4pro0424"
     },
@@ -21388,8 +21528,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 107,
-      "ttft_s": 1.12,
+      "output_tps": 105,
+      "ttft_s": 1.14,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-32b"
     },
@@ -21403,8 +21543,8 @@
       "intelligence_index": 10,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 153,
-      "ttft_s": 2.11,
+      "output_tps": 150,
+      "ttft_s": 2.1,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-luna"
     },
@@ -21418,8 +21558,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 82,
-      "ttft_s": 5.35,
+      "output_tps": 90,
+      "ttft_s": 5.24,
       "release_date": "2026-08-12",
       "model_key": "x-ai/grok-4.6"
     },
@@ -21433,8 +21573,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 203,
-      "ttft_s": 1.71,
+      "output_tps": 201,
+      "ttft_s": 1.68,
       "release_date": "2024-11-20",
       "model_key": "name:gpt4onov24"
     },
@@ -21463,7 +21603,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 165,
+      "output_tps": 164,
       "ttft_s": 1.46,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-nano"
@@ -21478,7 +21618,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 81,
+      "output_tps": 80,
       "ttft_s": 0.73,
       "release_date": "2025-10-15",
       "model_key": "anthropic/claude-haiku-4.5"
@@ -21494,7 +21634,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 111,
-      "ttft_s": 11.12,
+      "ttft_s": 10.88,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-mini"
     },
@@ -21508,8 +21648,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 109,
-      "ttft_s": 1.95,
+      "output_tps": 88,
+      "ttft_s": 2.12,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5"
     },
@@ -21538,8 +21678,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 170,
-      "ttft_s": 1.58,
+      "output_tps": 168,
+      "ttft_s": 1.61,
       "release_date": "2026-06-25",
       "model_key": "name:gpt55instantjune2026"
     },
@@ -21583,7 +21723,7 @@
       "intelligence_index": 44,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 139,
+      "output_tps": 138,
       "ttft_s": 71.48,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-sol"
@@ -21613,8 +21753,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 148,
-      "ttft_s": 10.32,
+      "output_tps": 143,
+      "ttft_s": 10.74,
       "release_date": "2026-04-07",
       "model_key": "name:grok4200309v2"
     },
@@ -21673,8 +21813,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 69,
-      "ttft_s": 2.32,
+      "output_tps": 66,
+      "ttft_s": 2.37,
       "release_date": "2026-04-23",
       "model_key": "openai/gpt-5.5"
     },
@@ -21688,8 +21828,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 129,
-      "ttft_s": 3.43,
+      "output_tps": 128,
+      "ttft_s": 3.45,
       "release_date": "2026-02-02",
       "model_key": "stepfun/step-3.5-flash"
     },
@@ -21703,8 +21843,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 136,
-      "ttft_s": 1.02,
+      "output_tps": 91,
+      "ttft_s": 1.04,
       "release_date": "2026-01-19",
       "model_key": "z-ai/glm-4.7-flash"
     },
@@ -21749,7 +21889,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 85,
-      "ttft_s": 22.96,
+      "ttft_s": 20.12,
       "release_date": "2026-08-12",
       "model_key": "x-ai/grok-4.6"
     },
@@ -21764,7 +21904,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 267,
-      "ttft_s": 0.66,
+      "ttft_s": 0.68,
       "release_date": "2025-08-05",
       "model_key": "openai/gpt-oss-120b"
     },
@@ -21823,8 +21963,8 @@
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 83,
-      "ttft_s": 1.54,
+      "output_tps": 85,
+      "ttft_s": 1.94,
       "release_date": "2026-08-18",
       "model_key": "z-ai/glm-5.3"
     },
@@ -21853,8 +21993,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 93,
-      "ttft_s": 2.4,
+      "output_tps": 94,
+      "ttft_s": 2.48,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-terra"
     },
@@ -21884,7 +22024,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 36,
-      "ttft_s": 1.07,
+      "ttft_s": 1.05,
       "release_date": "2026-04-02",
       "model_key": "google/gemma-4-31b-it"
     },
@@ -21898,8 +22038,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 65,
-      "ttft_s": 102.29,
+      "output_tps": 66,
+      "ttft_s": 98.99,
       "release_date": "2026-06-09",
       "model_key": "anthropic/claude-fable-5"
     },
@@ -21913,8 +22053,8 @@
       "intelligence_index": 32,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 91,
-      "ttft_s": 1.41,
+      "output_tps": 92,
+      "ttft_s": 1.68,
       "release_date": "2026-08-18",
       "model_key": "z-ai/glm-5.3"
     },
@@ -22018,8 +22158,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 100,
-      "ttft_s": 1.82,
+      "output_tps": 91,
+      "ttft_s": 1.89,
       "release_date": "2025-11-13",
       "model_key": "openai/gpt-5.1"
     },
@@ -22109,7 +22249,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 68,
-      "ttft_s": 62.17,
+      "ttft_s": 49.38,
       "release_date": "2026-09-30",
       "model_key": "google/gemini-4-argon"
     },
@@ -22138,8 +22278,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 42,
-      "ttft_s": 2.21,
+      "output_tps": 41,
+      "ttft_s": 2.22,
       "release_date": "2025-08-27",
       "model_key": "name:hermes4llama31405b"
     },
@@ -22153,8 +22293,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 132,
-      "ttft_s": 1.52,
+      "output_tps": 129,
+      "ttft_s": 1.6,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-sol"
     },
@@ -22168,8 +22308,8 @@
       "intelligence_index": 29,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 132,
-      "ttft_s": 1.14,
+      "output_tps": 117,
+      "ttft_s": 1.21,
       "release_date": "2026-10-19",
       "model_key": "minimax/minimax-m3.1-flash"
     },
@@ -22198,8 +22338,8 @@
       "intelligence_index": 13,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 94,
-      "ttft_s": 1.62,
+      "output_tps": 92,
+      "ttft_s": 1.61,
       "release_date": "2026-08-13",
       "model_key": "deepseek/deepseek-v4-pro-0813"
     },
@@ -22213,7 +22353,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 165,
+      "output_tps": 163,
       "ttft_s": 53.31,
       "release_date": "2026-03-17",
       "model_key": "openai/gpt-5.4-nano"
@@ -22228,8 +22368,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 243,
-      "ttft_s": 17.92,
+      "output_tps": 242,
+      "ttft_s": 20.94,
       "release_date": "2026-09-02",
       "model_key": "meta/muse-spark-1.3"
     },
@@ -22243,8 +22383,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 58,
-      "ttft_s": 0.92,
+      "output_tps": 63,
+      "ttft_s": 0.88,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -22258,8 +22398,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 55,
-      "ttft_s": 0.89,
+      "output_tps": 49,
+      "ttft_s": 0.96,
       "release_date": "2025-09-23",
       "model_key": "qwen/qwen3-vl-235b-a22b-instruct"
     },
@@ -22273,8 +22413,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 278,
-      "ttft_s": 8.72,
+      "output_tps": 323,
+      "ttft_s": 8.13,
       "release_date": "2026-07-09",
       "model_key": "meta/muse-spark-1.1"
     },
@@ -22303,8 +22443,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 78,
-      "ttft_s": 24.55,
+      "output_tps": 87,
+      "ttft_s": 17.89,
       "release_date": "2026-08-12",
       "model_key": "x-ai/grok-4.6"
     },
@@ -22348,8 +22488,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 145,
-      "ttft_s": 1.01,
+      "output_tps": 149,
+      "ttft_s": 0.97,
       "release_date": "2026-04-24",
       "model_key": "name:deepseekv4flash0420"
     },
@@ -22378,8 +22518,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 123,
-      "ttft_s": 59.44,
+      "output_tps": 118,
+      "ttft_s": 57.78,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -22408,8 +22548,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 125,
-      "ttft_s": 19.49,
+      "output_tps": 118,
+      "ttft_s": 16.97,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-sol"
     },
@@ -22423,8 +22563,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 127,
-      "ttft_s": 25.85,
+      "output_tps": 123,
+      "ttft_s": 25.33,
       "release_date": "2026-09-22",
       "model_key": "openai/gpt-6-sol"
     },
@@ -22438,8 +22578,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 201,
-      "ttft_s": 1.01,
+      "output_tps": 210,
+      "ttft_s": 1.03,
       "release_date": "2025-07-31",
       "model_key": "qwen/qwen3-coder-30b-a3b-instruct"
     },
@@ -22483,8 +22623,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 156,
-      "ttft_s": 1.08,
+      "output_tps": 155,
+      "ttft_s": 1.09,
       "release_date": "2025-03-10",
       "model_key": "rekaai/reka-flash-3"
     },
@@ -22498,7 +22638,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 227,
+      "output_tps": 225,
       "ttft_s": 0.64,
       "release_date": "2026-09-10",
       "model_key": "deepseek/deepseek-v4.1-flash"
@@ -22513,8 +22653,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 115,
-      "ttft_s": 1.45,
+      "output_tps": 111,
+      "ttft_s": 1.51,
       "release_date": "2026-07-09",
       "model_key": "openai/gpt-5.6-luna"
     },
@@ -22528,8 +22668,8 @@
       "intelligence_index": 5,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 173,
-      "ttft_s": 2.37,
+      "output_tps": 170,
+      "ttft_s": 2.34,
       "release_date": "2026-04-29",
       "model_key": "mistralai/mistral-medium-3-5"
     },
@@ -22649,7 +22789,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 79,
-      "ttft_s": 99.82,
+      "ttft_s": 102.16,
       "release_date": "2026-09-22",
       "model_key": "anthropic/claude-opus-5.5"
     },
@@ -22663,8 +22803,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 48,
-      "ttft_s": 92.97,
+      "output_tps": 44,
+      "ttft_s": 88.79,
       "release_date": "2026-02-17",
       "model_key": "anthropic/claude-sonnet-4.6"
     },
@@ -22738,8 +22878,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 47,
-      "ttft_s": 52.22,
+      "output_tps": 46,
+      "ttft_s": 50.84,
       "release_date": "2026-09-03",
       "model_key": "openai/gpt-6-astra"
     },
@@ -22753,8 +22893,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 277,
-      "ttft_s": 35.36,
+      "output_tps": 273,
+      "ttft_s": 29.41,
       "release_date": "2025-08-07",
       "model_key": "openai/gpt-5-nano"
     },
@@ -22813,8 +22953,8 @@
       "intelligence_index": 14,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 434,
-      "ttft_s": 0.64,
+      "output_tps": 416,
+      "ttft_s": 0.63,
       "release_date": "2026-10-15",
       "model_key": "nvidia/nemotron-3.5-super-vl"
     },
@@ -22858,8 +22998,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 240,
-      "ttft_s": 1.84,
+      "output_tps": 126,
+      "ttft_s": 2.3,
       "release_date": "2026-08-04",
       "model_key": "inclusionai/ling-3.0-flash"
     },
@@ -22933,8 +23073,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 92,
-      "ttft_s": 0.91,
+      "output_tps": 83,
+      "ttft_s": 0.89,
       "release_date": "2025-01-30",
       "model_key": "mistralai/mistral-small-24b-instruct-2501"
     },
@@ -22948,8 +23088,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 52,
-      "ttft_s": 2.47,
+      "output_tps": 51,
+      "ttft_s": 2.77,
       "release_date": "2026-09-29",
       "model_key": "openai/gpt-6.1-sol"
     },
@@ -22963,8 +23103,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 196,
-      "ttft_s": 1.08,
+      "output_tps": 184,
+      "ttft_s": 1.09,
       "release_date": "2026-06-16",
       "model_key": "z-ai/glm-5.2"
     },
@@ -23008,8 +23148,8 @@
       "intelligence_index": 52,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 49,
-      "ttft_s": 5.36,
+      "output_tps": 43,
+      "ttft_s": 5.09,
       "release_date": "2026-09-03",
       "model_key": "openai/gpt-6-astra"
     },
@@ -23023,8 +23163,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 136,
-      "ttft_s": 1.84,
+      "output_tps": 128,
+      "ttft_s": 1.93,
       "release_date": "2024-05-13",
       "model_key": "name:gpt4omay24"
     },
@@ -23054,7 +23194,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 48,
-      "ttft_s": 20.19,
+      "ttft_s": 11.86,
       "release_date": "2026-04-16",
       "model_key": "anthropic/claude-opus-4.7"
     },
@@ -23084,7 +23224,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 75,
-      "ttft_s": 10.13,
+      "ttft_s": 9.99,
       "release_date": "2026-09-22",
       "model_key": "anthropic/claude-opus-5.5"
     },
@@ -23203,7 +23343,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 50,
+      "output_tps": 58,
       "ttft_s": 0.83,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-14b"
@@ -23219,7 +23359,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 42,
-      "ttft_s": 2.43,
+      "ttft_s": 2.45,
       "release_date": "2024-12-12",
       "model_key": "microsoft/phi-4"
     },
@@ -23233,8 +23373,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 170,
-      "ttft_s": 1.96,
+      "output_tps": 172,
+      "ttft_s": 1.92,
       "release_date": "2026-02-24",
       "model_key": "qwen/qwen3.5-35b-a3b"
     },
@@ -23248,8 +23388,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 57,
-      "ttft_s": 1.34,
+      "output_tps": 59,
+      "ttft_s": 1.24,
       "release_date": "2026-06-30",
       "model_key": "anthropic/claude-sonnet-5"
     },
@@ -23263,8 +23403,8 @@
       "intelligence_index": 4,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 245,
-      "ttft_s": 0.67,
+      "output_tps": 250,
+      "ttft_s": 0.7,
       "release_date": "2025-08-05",
       "model_key": "openai/gpt-oss-120b"
     },
@@ -23278,7 +23418,7 @@
       "intelligence_index": 32,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 220,
+      "output_tps": 223,
       "ttft_s": 0.76,
       "release_date": "2026-10-17",
       "model_key": "deepseek/deepseek-v4.1-flash-1017"
@@ -23293,8 +23433,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 67,
-      "ttft_s": 1.27,
+      "output_tps": 63,
+      "ttft_s": 1.26,
       "release_date": "2026-02-11",
       "model_key": "z-ai/glm-5"
     },
@@ -23309,7 +23449,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 171,
-      "ttft_s": 1.06,
+      "ttft_s": 1.07,
       "release_date": "2025-08-18",
       "model_key": "name:nvidianemotronnano9bv2"
     },
@@ -23324,7 +23464,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 42,
-      "ttft_s": 0.89,
+      "ttft_s": 0.86,
       "release_date": "2026-02-17",
       "model_key": "anthropic/claude-sonnet-4.6"
     },
@@ -23353,8 +23493,8 @@
       "intelligence_index": 52,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
-      "ttft_s": 24.39,
+      "output_tps": 77,
+      "ttft_s": 28.29,
       "release_date": "2026-09-22",
       "model_key": "anthropic/claude-opus-5.5"
     },
@@ -23368,8 +23508,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 86,
-      "ttft_s": 0.55,
+      "output_tps": 122,
+      "ttft_s": 0.52,
       "release_date": "2025-04-28",
       "model_key": "qwen/qwen3-30b-a3b"
     },
@@ -23384,7 +23524,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 56,
-      "ttft_s": 1.98,
+      "ttft_s": 1.92,
       "release_date": "2026-04-02",
       "model_key": "qwen/qwen3.6-plus"
     },
@@ -23413,8 +23553,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 114,
-      "ttft_s": 7.34,
+      "output_tps": 116,
+      "ttft_s": 7.36,
       "release_date": "2025-11-27",
       "model_key": "name:nova20propreview"
     },
@@ -23428,8 +23568,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 326,
-      "ttft_s": 18.33,
+      "output_tps": 342,
+      "ttft_s": 18.99,
       "release_date": "2025-06-17",
       "model_key": "google/gemini-2.5-flash-lite"
     },
@@ -23474,7 +23614,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 114,
-      "ttft_s": 1.4,
+      "ttft_s": 1.41,
       "release_date": "2026-09-02",
       "model_key": "google/gemini-3.8-flash"
     },
@@ -23533,8 +23673,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 67,
-      "ttft_s": 1.32,
+      "output_tps": 68,
+      "ttft_s": 1.87,
       "release_date": "2026-06-16",
       "model_key": "z-ai/glm-5.2"
     },
@@ -23548,8 +23688,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 52,
-      "ttft_s": 3.43,
+      "output_tps": 54,
+      "ttft_s": 2.63,
       "release_date": "2026-07-16",
       "model_key": "moonshotai/kimi-k3"
     },
@@ -23624,7 +23764,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 104,
-      "ttft_s": 1.33,
+      "ttft_s": 1.36,
       "release_date": "2025-08-21",
       "model_key": "deepseek/deepseek-chat-v3.1"
     },
@@ -23653,8 +23793,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 163,
-      "ttft_s": 12.86,
+      "output_tps": 172,
+      "ttft_s": 15.99,
       "release_date": "2025-10-29",
       "model_key": "name:nova20lite"
     },
@@ -23683,7 +23823,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 68,
+      "output_tps": 71,
       "ttft_s": 0.96,
       "release_date": "2026-02-03",
       "model_key": "qwen/qwen3-coder-next"
@@ -23699,7 +23839,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 176,
-      "ttft_s": 5.36,
+      "ttft_s": 6.18,
       "release_date": "2025-11-13",
       "model_key": "openai/gpt-5.1-codex-mini"
     },
@@ -23743,8 +23883,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 86,
-      "ttft_s": 5,
+      "output_tps": 87,
+      "ttft_s": 4.83,
       "release_date": "2026-04-30",
       "model_key": "x-ai/grok-4.3"
     },
@@ -23758,8 +23898,8 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 146,
-      "ttft_s": 0.94,
+      "output_tps": 164,
+      "ttft_s": 1.01,
       "release_date": "2026-07-31",
       "model_key": "deepseek/deepseek-v4-flash-0731"
     },
@@ -23788,8 +23928,8 @@
       "intelligence_index": 44,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 96,
-      "ttft_s": 32.09,
+      "output_tps": 97,
+      "ttft_s": 36.2,
       "release_date": "2026-10-12",
       "model_key": "meta/muse-wonder"
     },
@@ -23803,7 +23943,7 @@
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 48,
+      "output_tps": 50,
       "ttft_s": 2.7,
       "release_date": "2026-07-24",
       "model_key": "anthropic/claude-opus-5"
@@ -23863,8 +24003,8 @@
       "intelligence_index": 47,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 137,
-      "ttft_s": 1.37,
+      "output_tps": 74,
+      "ttft_s": 1.54,
       "release_date": "2026-12-03",
       "model_key": "minimax/minimax-m4"
     },
@@ -23893,8 +24033,8 @@
       "intelligence_index": 44,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 115,
-      "ttft_s": 19.99,
+      "output_tps": 122,
+      "ttft_s": 21.96,
       "release_date": "2026-11-18",
       "model_key": "google/gemini-4-neon"
     },
@@ -23908,8 +24048,8 @@
       "intelligence_index": 56,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
-      "ttft_s": 7.76,
+      "output_tps": 75,
+      "ttft_s": 7.42,
       "release_date": "2026-11-09",
       "model_key": "anthropic/claude-fable-5.2"
     },
@@ -23923,8 +24063,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 231,
-      "ttft_s": 3.22,
+      "output_tps": 243,
+      "ttft_s": 2.94,
       "release_date": "2026-11-23",
       "model_key": "baidu/ernie-5.5-flash-preview"
     },
@@ -23938,8 +24078,8 @@
       "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
-      "ttft_s": 1.73,
+      "output_tps": 67,
+      "ttft_s": 1.93,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -23953,8 +24093,8 @@
       "intelligence_index": 58,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 82,
-      "ttft_s": 28.55,
+      "output_tps": 92,
+      "ttft_s": 3.24,
       "release_date": "2026-10-28",
       "model_key": "google/gemini-4-carbon"
     },
@@ -23968,8 +24108,8 @@
       "intelligence_index": 40,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 136,
-      "ttft_s": 1.45,
+      "output_tps": 139,
+      "ttft_s": 1.49,
       "release_date": "2026-11-30",
       "model_key": "stepfun/step-5"
     },
@@ -23983,8 +24123,8 @@
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 98,
-      "ttft_s": 1.92,
+      "output_tps": 133,
+      "ttft_s": 1.44,
       "release_date": "2026-10-07",
       "model_key": "name:quasar12358b"
     },
@@ -23998,8 +24138,8 @@
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 124,
-      "ttft_s": 1.83,
+      "output_tps": 102,
+      "ttft_s": 1.93,
       "release_date": "2026-10-29",
       "model_key": "mistralai/mistral-large-4-0"
     },
@@ -24013,8 +24153,8 @@
       "intelligence_index": 56,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 71,
-      "ttft_s": 64.52,
+      "output_tps": 63,
+      "ttft_s": 69.28,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-sol"
     },
@@ -24028,8 +24168,8 @@
       "intelligence_index": 2,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 436,
-      "ttft_s": 0.3,
+      "output_tps": 392,
+      "ttft_s": 0.36,
       "release_date": "2026-10-27",
       "model_key": "name:lfm3vl2b"
     },
@@ -24043,8 +24183,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 110,
-      "ttft_s": 31.37,
+      "output_tps": 122,
+      "ttft_s": 26.69,
       "release_date": "2026-11-18",
       "model_key": "google/gemini-4-neon"
     },
@@ -24073,8 +24213,8 @@
       "intelligence_index": 41,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 93,
-      "ttft_s": 16.26,
+      "output_tps": 102,
+      "ttft_s": 15.88,
       "release_date": "2026-10-12",
       "model_key": "meta/muse-wonder"
     },
@@ -24088,8 +24228,8 @@
       "intelligence_index": 48,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 68,
-      "ttft_s": 5.32,
+      "output_tps": 69,
+      "ttft_s": 4.63,
       "release_date": "2026-09-30",
       "model_key": "google/gemini-4-argon"
     },
@@ -24118,8 +24258,8 @@
       "intelligence_index": 19,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 212,
-      "ttft_s": 0.8,
+      "output_tps": 208,
+      "ttft_s": 0.78,
       "release_date": "2026-10-17",
       "model_key": "deepseek/deepseek-v4.1-flash-1017"
     },
@@ -24148,7 +24288,7 @@
       "intelligence_index": 62,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 39,
+      "output_tps": 38,
       "ttft_s": 49.19,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-astra"
@@ -24163,8 +24303,8 @@
       "intelligence_index": 65,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 94,
-      "ttft_s": 184.28,
+      "output_tps": 95,
+      "ttft_s": 131.92,
       "release_date": "2026-11-09",
       "model_key": "anthropic/claude-fable-5.2"
     },
@@ -24208,8 +24348,8 @@
       "intelligence_index": 47,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 32,
-      "ttft_s": 2.45,
+      "output_tps": 30,
+      "ttft_s": 2.51,
       "release_date": "2026-10-23",
       "model_key": "moonshotai/kimi-k3.1-pro"
     },
@@ -24224,7 +24364,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 49,
-      "ttft_s": 332.58,
+      "ttft_s": 298.99,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-astra"
     },
@@ -24238,8 +24378,8 @@
       "intelligence_index": 62,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 80,
-      "ttft_s": 84.28,
+      "output_tps": 81,
+      "ttft_s": 69.97,
       "release_date": "2026-11-09",
       "model_key": "anthropic/claude-fable-5.2"
     },
@@ -24253,8 +24393,8 @@
       "intelligence_index": 34,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 343,
-      "ttft_s": 5.77,
+      "output_tps": 358,
+      "ttft_s": 6.25,
       "release_date": "2026-11-09",
       "model_key": "meta/muse-ember"
     },
@@ -24268,8 +24408,8 @@
       "intelligence_index": 62,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 122,
-      "ttft_s": 85.96,
+      "output_tps": 130,
+      "ttft_s": 82.33,
       "release_date": "2026-11-18",
       "model_key": "google/gemini-4-neon"
     },
@@ -24283,8 +24423,8 @@
       "intelligence_index": 52,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 74,
-      "ttft_s": 2.36,
+      "output_tps": 62,
+      "ttft_s": 2.18,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-sol"
     },
@@ -24313,8 +24453,8 @@
       "intelligence_index": 27,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 239,
-      "ttft_s": 9,
+      "output_tps": 250,
+      "ttft_s": 7.84,
       "release_date": "2026-11-12",
       "model_key": "google/gemini-4-hydrogen"
     },
@@ -24328,8 +24468,8 @@
       "intelligence_index": 57,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 36,
-      "ttft_s": 3.18,
+      "output_tps": 35,
+      "ttft_s": 3.26,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-astra"
     },
@@ -24343,8 +24483,8 @@
       "intelligence_index": 11,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 168,
-      "ttft_s": 2.25,
+      "output_tps": 166,
+      "ttft_s": 2.24,
       "release_date": "2026-12-03",
       "model_key": "name:minicpm515ba25b"
     },
@@ -24373,8 +24513,8 @@
       "intelligence_index": 60,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 87,
-      "ttft_s": 116.11,
+      "output_tps": 92,
+      "ttft_s": 79.65,
       "release_date": "2026-10-28",
       "model_key": "google/gemini-4-carbon"
     },
@@ -24388,8 +24528,8 @@
       "intelligence_index": 60,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 114,
-      "ttft_s": 39.35,
+      "output_tps": 123,
+      "ttft_s": 32.88,
       "release_date": "2026-11-18",
       "model_key": "google/gemini-4-neon"
     },
@@ -24403,8 +24543,8 @@
       "intelligence_index": 57,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 83,
-      "ttft_s": 184.23,
+      "output_tps": 77,
+      "ttft_s": 177.73,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-sol"
     },
@@ -24418,8 +24558,8 @@
       "intelligence_index": 24,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 171,
-      "ttft_s": 2.94,
+      "output_tps": 177,
+      "ttft_s": 2.88,
       "release_date": "2026-11-16",
       "model_key": "tencent/hy4-flash"
     },
@@ -24433,8 +24573,8 @@
       "intelligence_index": 41,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 73,
-      "ttft_s": 1.75,
+      "output_tps": 58,
+      "ttft_s": 1.81,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-sol"
     },
@@ -24448,8 +24588,8 @@
       "intelligence_index": 51,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 87,
-      "ttft_s": 358.71,
+      "output_tps": 85,
+      "ttft_s": 331.88,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -24478,8 +24618,8 @@
       "intelligence_index": 54,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 81,
-      "ttft_s": 2.33,
+      "output_tps": 89,
+      "ttft_s": 2.37,
       "release_date": "2026-10-28",
       "model_key": "google/gemini-4-carbon"
     },
@@ -24494,7 +24634,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 128,
-      "ttft_s": 2.56,
+      "ttft_s": 3.08,
       "release_date": "2026-07-15",
       "model_key": "thinkingmachines/inkling"
     },
@@ -24508,7 +24648,7 @@
       "intelligence_index": 29,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 219,
+      "output_tps": 216,
       "ttft_s": 0.77,
       "release_date": "2026-10-17",
       "model_key": "deepseek/deepseek-v4.1-flash-1017"
@@ -24523,8 +24663,8 @@
       "intelligence_index": 38,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 74,
-      "ttft_s": 3.73,
+      "output_tps": 64,
+      "ttft_s": 4.12,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -24538,8 +24678,8 @@
       "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 431,
-      "ttft_s": 0.21,
+      "output_tps": 388,
+      "ttft_s": 0.22,
       "release_date": "2026-10-27",
       "model_key": "liquid/lfm-3-1.7b"
     },
@@ -24553,8 +24693,8 @@
       "intelligence_index": 29,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 73,
-      "ttft_s": 2.17,
+      "output_tps": 66,
+      "ttft_s": 2.44,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -24569,7 +24709,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 34,
-      "ttft_s": 2.64,
+      "ttft_s": 2.67,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-astra"
     },
@@ -24583,8 +24723,8 @@
       "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 67,
-      "ttft_s": 11.78,
+      "output_tps": 58,
+      "ttft_s": 13.39,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-sol"
     },
@@ -24598,8 +24738,8 @@
       "intelligence_index": 54,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
-      "ttft_s": 4.8,
+      "output_tps": 74,
+      "ttft_s": 3.98,
       "release_date": "2026-11-09",
       "model_key": "anthropic/claude-fable-5.2"
     },
@@ -24613,8 +24753,8 @@
       "intelligence_index": 38,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 438,
-      "ttft_s": 16.79,
+      "output_tps": 434,
+      "ttft_s": 15.77,
       "release_date": "2026-12-01",
       "model_key": "amazon/ergo-1.0"
     },
@@ -24628,8 +24768,8 @@
       "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 99,
-      "ttft_s": 2.45,
+      "output_tps": 101,
+      "ttft_s": 2.34,
       "release_date": "2026-11-03",
       "model_key": "tencent/hy4"
     },
@@ -24644,7 +24784,7 @@
       "coding_index": null,
       "agentic_index": null,
       "output_tps": 178,
-      "ttft_s": 1.58,
+      "ttft_s": 1.59,
       "release_date": "2026-11-07",
       "model_key": "name:agnes25protheta"
     },
@@ -24658,8 +24798,8 @@
       "intelligence_index": 20,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 167,
-      "ttft_s": 2.24,
+      "output_tps": 132,
+      "ttft_s": 2.42,
       "release_date": "2026-11-20",
       "model_key": "thinkingmachines/inkling-2-mini"
     },
@@ -24673,8 +24813,8 @@
       "intelligence_index": 54,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 220,
-      "ttft_s": 67.54,
+      "output_tps": 230,
+      "ttft_s": 57.4,
       "release_date": "2026-11-12",
       "model_key": "google/gemini-4-hydrogen"
     },
@@ -24688,8 +24828,8 @@
       "intelligence_index": 51,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 210,
-      "ttft_s": 20.04,
+      "output_tps": 222,
+      "ttft_s": 18.32,
       "release_date": "2026-11-12",
       "model_key": "google/gemini-4-hydrogen"
     },
@@ -24703,8 +24843,8 @@
       "intelligence_index": 36,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 331,
-      "ttft_s": 8.99,
+      "output_tps": 278,
+      "ttft_s": 10.11,
       "release_date": "2026-11-09",
       "model_key": "meta/muse-ember"
     },
@@ -24718,7 +24858,7 @@
       "intelligence_index": 25,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 231,
+      "output_tps": 133,
       "ttft_s": 1.95,
       "release_date": "2026-12-04",
       "model_key": "qwen/qwen4-35b-a3b"
@@ -24733,8 +24873,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 102,
-      "ttft_s": 1.19,
+      "output_tps": 103,
+      "ttft_s": 1.31,
       "release_date": "2026-11-05",
       "model_key": "thinkingmachines/inkling-2-small"
     },
@@ -24748,8 +24888,8 @@
       "intelligence_index": 45,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 74,
-      "ttft_s": 55.13,
+      "output_tps": 66,
+      "ttft_s": 57.22,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -24763,8 +24903,8 @@
       "intelligence_index": 21,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 103,
-      "ttft_s": 1.88,
+      "output_tps": 85,
+      "ttft_s": 1.56,
       "release_date": "2026-08-13",
       "model_key": "deepseek/deepseek-v4-pro-0813"
     },
@@ -24778,8 +24918,8 @@
       "intelligence_index": 43,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 69,
-      "ttft_s": 11.99,
+      "output_tps": 63,
+      "ttft_s": 12.39,
       "release_date": "2026-10-26",
       "model_key": "openai/gpt-6.1-terra"
     },
@@ -24793,8 +24933,8 @@
       "intelligence_index": 26,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 113,
-      "ttft_s": 1.69,
+      "output_tps": 100,
+      "ttft_s": 2,
       "release_date": "2026-10-29",
       "model_key": "mistralai/mistral-large-4-0"
     },
@@ -24808,8 +24948,8 @@
       "intelligence_index": 41,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 216,
-      "ttft_s": 14.53,
+      "output_tps": 237,
+      "ttft_s": 13.9,
       "release_date": "2026-11-12",
       "model_key": "google/gemini-4-hydrogen"
     },
@@ -24838,8 +24978,8 @@
       "intelligence_index": 10,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 180,
-      "ttft_s": 2.18,
+      "output_tps": 173,
+      "ttft_s": 2.23,
       "release_date": "2026-07-30",
       "model_key": "thinkingmachines/inkling-small"
     },
@@ -24853,8 +24993,8 @@
       "intelligence_index": 42,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 108,
-      "ttft_s": 1.76,
+      "output_tps": 105,
+      "ttft_s": 2.26,
       "release_date": "2026-12-02",
       "model_key": "z-ai/glm-5.4"
     },
@@ -24868,7 +25008,7 @@
       "intelligence_index": 62,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 72,
+      "output_tps": 74,
       "ttft_s": 20.12,
       "release_date": "2026-11-09",
       "model_key": "anthropic/claude-fable-5.2"
@@ -24883,8 +25023,8 @@
       "intelligence_index": 60,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 35,
-      "ttft_s": 13.25,
+      "output_tps": 34,
+      "ttft_s": 12.52,
       "release_date": "2026-11-17",
       "model_key": "openai/gpt-6.2-astra"
     },
@@ -24898,8 +25038,8 @@
       "intelligence_index": 43,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 88,
-      "ttft_s": 2.98,
+      "output_tps": 89,
+      "ttft_s": 2.94,
       "release_date": "2026-11-16",
       "model_key": "qwen/qwen4-max"
     },
@@ -24913,8 +25053,8 @@
       "intelligence_index": 33,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 105,
-      "ttft_s": 2.36,
+      "output_tps": 134,
+      "ttft_s": 2.72,
       "release_date": "2026-12-05",
       "model_key": "inclusionai/ling-3.2-flash"
     },
@@ -24928,8 +25068,8 @@
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 86,
-      "ttft_s": 4.05,
+      "output_tps": 102,
+      "ttft_s": 2.95,
       "release_date": "2026-12-02",
       "model_key": "z-ai/glm-5.4"
     },
@@ -24943,21 +25083,66 @@
       "intelligence_index": 36,
       "coding_index": null,
       "agentic_index": null,
-      "output_tps": 100,
-      "ttft_s": 2.76,
+      "output_tps": 111,
+      "ttft_s": 2.75,
       "release_date": "2026-12-02",
       "model_key": "z-ai/glm-5.4"
+    },
+    {
+      "aa_id": "61b01ef1-bf47-428f-927a-9863c1a63598",
+      "canonical_id": null,
+      "alias_method": null,
+      "name": "Nanbeige4.3-3B",
+      "effort": null,
+      "creator": "Nanbeige",
+      "intelligence_index": 15,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-10",
+      "model_key": "name:nanbeige433b"
+    },
+    {
+      "aa_id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+      "canonical_id": null,
+      "alias_method": null,
+      "name": "Muse Ember 1.1 (Max)",
+      "effort": "max",
+      "creator": "Meta",
+      "intelligence_index": 41,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": 415,
+      "ttft_s": 16.52,
+      "release_date": "2026-12-08",
+      "model_key": "name:museember11"
+    },
+    {
+      "aa_id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
+      "canonical_id": "upstage/solar-mini-4-5",
+      "alias_method": "exact",
+      "name": "Solar Mini 4.5",
+      "effort": null,
+      "creator": "Upstage",
+      "intelligence_index": 24,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": 213,
+      "ttft_s": 1.91,
+      "release_date": "2026-12-08",
+      "model_key": "upstage/solar-mini-4-5"
     }
   ],
   "data_quality": {
     "counts": {
-      "catalog_models": 590,
-      "livebench_models": 45,
+      "catalog_models": 596,
+      "livebench_models": 46,
       "livebench_matched": 40,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
-      "artificial_analysis_models": 780,
-      "artificial_analysis_matched": 407
+      "artificial_analysis_models": 783,
+      "artificial_analysis_matched": 408
     },
     "unmatched": {
       "livebench": [
@@ -24965,7 +25150,8 @@
         "muse-wonder-1.0",
         "nemotron-super-vl-3.5",
         "nemotron-super-vl-3.5-nvfp4",
-        "smaug-nemotron-3.5-nvfp4"
+        "smaug-nemotron-3.5-nvfp4",
+        "muse-ember-1.1"
       ],
       "terminal_bench": [],
       "artificial_analysis": [
@@ -25341,7 +25527,9 @@
         "MiniCPM5-15B-A2.5B",
         "K2 Horizon 32B",
         "JT-4.1 Flash 236B A21B",
-        "Agnes 2.5 Pro Theta"
+        "Agnes 2.5 Pro Theta",
+        "Nanbeige4.3-3B",
+        "Muse Ember 1.1 (Max)"
       ]
     }
   }
