@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:10:19.599Z",
+  "generated_at": "2026-12-13T16:26:37.350Z",
   "release": "LiveBench 2026-11-06 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-12T17:10:19.045Z"
+      "fetched_at": "2026-12-13T16:26:36.909Z"
     }
   },
   "catalog": [
@@ -257,8 +257,8 @@
       "title": "MoonshotAI: Kimi Pro Latest",
       "vendor": "moonshot",
       "context_length": 1048576,
-      "input_per_million": 0.2403,
-      "output_per_million": 8.1523,
+      "input_per_million": 0.253,
+      "output_per_million": 8.1,
       "supported_efforts": [
         "max",
         "high",
@@ -390,7 +390,7 @@
       "vendor": "other",
       "context_length": 1048576,
       "input_per_million": 0.0356,
-      "output_per_million": 0.0784,
+      "output_per_million": 0.0815,
       "supported_efforts": [
         "max",
         "high",
@@ -509,8 +509,8 @@
       "title": "Amazon Ergo (TEE)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.765,
-      "output_per_million": 2.385,
+      "input_per_million": 0.6375,
+      "output_per_million": 1.9875,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -4546,8 +4546,8 @@
       "title": "OpenAI: GPT-5.6 Sol",
       "vendor": "openai",
       "context_length": 1050000,
-      "input_per_million": 5,
-      "output_per_million": 30,
+      "input_per_million": 5.5,
+      "output_per_million": 33,
       "supported_efforts": [
         "max",
         "xhigh",
@@ -5868,8 +5868,8 @@
       "title": "Qwen: Qwen3 VL 235B A22B Instruct",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.21,
-      "output_per_million": 1.9,
+      "input_per_million": 0.2,
+      "output_per_million": 0.88,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -5978,8 +5978,8 @@
       "title": "Qwen: Qwen3.5 397B A17B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.45,
-      "output_per_million": 3,
+      "input_per_million": 0.6,
+      "output_per_million": 3.6,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6284,8 +6284,8 @@
       "title": "Qwen: Qwen4 35B A3B (TEE)",
       "vendor": "qwen",
       "context_length": 1048576,
-      "input_per_million": 0.039,
-      "output_per_million": 0.29,
+      "input_per_million": 0.029,
+      "output_per_million": 0.175,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -7310,8 +7310,8 @@
       "title": "Z.ai: GLM 4.7",
       "vendor": "other",
       "context_length": 202752,
-      "input_per_million": 0.4,
-      "output_per_million": 1.75,
+      "input_per_million": 0.6,
+      "output_per_million": 2.2,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7370,8 +7370,8 @@
       "title": "Z.ai: GLM 5.2",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.007,
-      "output_per_million": 5.8,
+      "input_per_million": 0.62,
+      "output_per_million": 2.42,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -10186,35 +10186,6 @@
       "on_livebench": false
     },
     {
-      "benchmark_name": "glm-5.2",
-      "display_name": "GLM-5.2",
-      "canonical_id": "z-ai/glm-5.2",
-      "model_key": "z-ai/glm-5.2",
-      "alias_method": null,
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "z-ai/glm-5.2",
-      "effort": null,
-      "thinking": false,
-      "overall": null,
-      "tasks": {},
-      "categories": {},
-      "cost": null,
-      "pricing": {
-        "input_per_million": 0.007,
-        "output_per_million": 5.8,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "none"
-      ],
-      "default_effort": "high",
-      "on_livebench": false
-    },
-    {
       "benchmark_name": "glm-5.3",
       "display_name": "GLM-5.3",
       "canonical_id": "z-ai/glm-5.3",
@@ -10291,8 +10262,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 5,
-        "output_per_million": 30,
+        "input_per_million": 5.5,
+        "output_per_million": 33,
         "source": "openrouter"
       },
       "context_length": 1050000,
@@ -16049,7 +16020,7 @@
       "alias_method": null,
       "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
       "effort": null,
-      "creator": "Nex AGI",
+      "creator": "Shanghai Innovation Institute",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -25454,7 +25425,7 @@
       "alias_method": null,
       "name": "Nex N3-Flash-Preview (max)",
       "effort": "max",
-      "creator": "MOSS AI",
+      "creator": "Shanghai Innovation Institute",
       "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
