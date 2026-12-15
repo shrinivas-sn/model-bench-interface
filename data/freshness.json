@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-14T17:51:30.208Z",
+  "generated_at": "2026-12-15T21:58:50.465Z",
   "sources": {
     "openrouter": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 469,
-        "parsed": 469,
-        "fresh": 3,
-        "changed": 22,
-        "unchanged": 444,
-        "written": 25
+        "fetched": 472,
+        "parsed": 472,
+        "fresh": 4,
+        "changed": 15,
+        "unchanged": 453,
+        "written": 19
       },
-      "fetched_at": "2026-12-14T17:51:30.401Z"
+      "fetched_at": "2026-12-15T21:58:50.807Z"
     },
     "livebench-scores": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 329,
-        "parsed": 329,
-        "fresh": 0,
+        "fetched": 336,
+        "parsed": 336,
+        "fresh": 7,
         "changed": 0,
         "unchanged": 329,
-        "written": 0
+        "written": 7
       },
-      "fetched_at": "2026-12-14T17:51:30.505Z",
+      "fetched_at": "2026-12-15T21:58:50.944Z",
       "release": "2026-11-06"
     },
     "livebench-cost": {
@@ -35,14 +35,14 @@
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 47,
-        "parsed": 47,
-        "fresh": 0,
+        "fetched": 48,
+        "parsed": 48,
+        "fresh": 1,
         "changed": 0,
         "unchanged": 47,
-        "written": 0
+        "written": 1
       },
-      "fetched_at": "2026-12-14T17:51:30.535Z",
+      "fetched_at": "2026-12-15T21:58:51.069Z",
       "release": "2026-11-06"
     },
     "terminal-bench": {
@@ -57,21 +57,21 @@
         "unchanged": 72,
         "written": 0
       },
-      "fetched_at": "2026-12-14T17:51:32.332Z"
+      "fetched_at": "2026-12-15T21:58:52.842Z"
     },
     "artificial-analysis": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 800,
-        "parsed": 800,
-        "fresh": 0,
-        "changed": 3,
-        "unchanged": 797,
+        "fetched": 801,
+        "parsed": 801,
+        "fresh": 1,
+        "changed": 2,
+        "unchanged": 798,
         "written": 3
       },
-      "fetched_at": "2026-12-14T17:51:33.305Z"
+      "fetched_at": "2026-12-15T21:58:54.109Z"
     }
   }
 }
