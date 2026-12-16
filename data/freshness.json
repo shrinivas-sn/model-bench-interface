@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-15T21:58:50.465Z",
+  "generated_at": "2026-12-16T13:39:31.546Z",
   "sources": {
     "openrouter": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 472,
-        "parsed": 472,
-        "fresh": 4,
-        "changed": 15,
-        "unchanged": 453,
-        "written": 19
+        "fetched": 473,
+        "parsed": 473,
+        "fresh": 2,
+        "changed": 16,
+        "unchanged": 455,
+        "written": 18
       },
-      "fetched_at": "2026-12-15T21:58:50.807Z"
+      "fetched_at": "2026-12-16T13:39:31.834Z"
     },
     "livebench-scores": {
       "outcome": "ok",
@@ -22,12 +22,12 @@
       "stages": {
         "fetched": 336,
         "parsed": 336,
-        "fresh": 7,
+        "fresh": 0,
         "changed": 0,
-        "unchanged": 329,
-        "written": 7
+        "unchanged": 336,
+        "written": 0
       },
-      "fetched_at": "2026-12-15T21:58:50.944Z",
+      "fetched_at": "2026-12-16T13:39:31.977Z",
       "release": "2026-11-06"
     },
     "livebench-cost": {
@@ -37,12 +37,12 @@
       "stages": {
         "fetched": 48,
         "parsed": 48,
-        "fresh": 1,
+        "fresh": 0,
         "changed": 0,
-        "unchanged": 47,
-        "written": 1
+        "unchanged": 48,
+        "written": 0
       },
-      "fetched_at": "2026-12-15T21:58:51.069Z",
+      "fetched_at": "2026-12-16T13:39:32.028Z",
       "release": "2026-11-06"
     },
     "terminal-bench": {
@@ -57,7 +57,7 @@
         "unchanged": 72,
         "written": 0
       },
-      "fetched_at": "2026-12-15T21:58:52.842Z"
+      "fetched_at": "2026-12-16T13:39:33.587Z"
     },
     "artificial-analysis": {
       "outcome": "ok",
@@ -66,12 +66,12 @@
       "stages": {
         "fetched": 801,
         "parsed": 801,
-        "fresh": 1,
-        "changed": 2,
-        "unchanged": 798,
-        "written": 3
+        "fresh": 0,
+        "changed": 1,
+        "unchanged": 800,
+        "written": 1
       },
-      "fetched_at": "2026-12-15T21:58:54.109Z"
+      "fetched_at": "2026-12-16T13:39:34.664Z"
     }
   }
 }

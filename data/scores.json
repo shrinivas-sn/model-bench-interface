@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:58:54.844Z",
+  "generated_at": "2026-12-16T13:39:35.241Z",
   "release": "LiveBench 2026-11-06 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-15T21:58:54.109Z"
+      "fetched_at": "2026-12-16T13:39:34.664Z"
     }
   },
   "catalog": [
@@ -139,8 +139,8 @@
       "title": "DeepSeek: DeepSeek Pro Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.55,
-      "output_per_million": 2,
+      "input_per_million": 0.66,
+      "output_per_million": 1.98,
       "supported_efforts": [
         "max",
         "high",
@@ -1357,8 +1357,8 @@
       "title": "DeepSeek: DeepSeek V3",
       "vendor": "deepseek",
       "context_length": 163840,
-      "input_per_million": 0.32,
-      "output_per_million": 0.89,
+      "input_per_million": 0.2574,
+      "output_per_million": 1.0287,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1506,8 +1506,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0423",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.6829,
-      "output_per_million": 1.5592,
+      "input_per_million": 0.8882,
+      "output_per_million": 1.5082,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -1520,8 +1520,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0813",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.55,
-      "output_per_million": 2,
+      "input_per_million": 0.66,
+      "output_per_million": 1.98,
       "supported_efforts": [
         "max",
         "high",
@@ -1550,8 +1550,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.036,
-      "output_per_million": 0.5,
+      "input_per_million": 0.045,
+      "output_per_million": 0.25,
       "supported_efforts": [
         "max",
         "high",
@@ -2323,8 +2323,8 @@
       "title": "Google: Gemma 4 26B A4B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.0765,
-      "output_per_million": 0.2295,
+      "input_per_million": 0.09,
+      "output_per_million": 0.27,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2391,6 +2391,16 @@
     {
       "id": "google/lyria-3-pro-preview",
       "title": "Google: Lyria 3 Pro Preview",
+      "vendor": "google",
+      "context_length": 1048576,
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
+      "id": "google/lyria-4",
+      "title": "Google: Lyria 4",
       "vendor": "google",
       "context_length": 1048576,
       "input_per_million": 0,
@@ -2785,6 +2795,23 @@
       "default_effort": "max"
     },
     {
+      "id": "meta/muse-ember-1.1",
+      "title": "Meta: Muse Ember 1.1",
+      "vendor": "meta",
+      "context_length": 1048576,
+      "input_per_million": 0.07,
+      "output_per_million": 0.35,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "max"
+    },
+    {
       "id": "meta/muse-ember-1.1:free",
       "title": "Meta: Muse Ember 1.1 (free)",
       "vendor": "meta",
@@ -3060,8 +3087,8 @@
       "title": "MiniMax: MiniMax M3.1 Flash",
       "vendor": "minimax",
       "context_length": 1048576,
-      "input_per_million": 0.075,
-      "output_per_million": 0.3,
+      "input_per_million": 0.15,
+      "output_per_million": 0.6,
       "supported_efforts": [
         "max",
         "xhigh",
@@ -6022,8 +6049,8 @@
       "title": "Qwen: Qwen3.5-35B-A3B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.14,
-      "output_per_million": 1,
+      "input_per_million": 0.065,
+      "output_per_million": 0.75,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6042,8 +6069,8 @@
       "title": "Qwen: Qwen3.5-9B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.074,
-      "output_per_million": 0.108,
+      "input_per_million": 0.085,
+      "output_per_million": 0.125,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6102,8 +6129,8 @@
       "title": "Qwen: Qwen3.6 35B A3B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.117,
-      "output_per_million": 0.878,
+      "input_per_million": 0.12,
+      "output_per_million": 0.9,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6873,8 +6900,8 @@
       "title": "Thinking Machines: Inkling 2 Small",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.3,
-      "output_per_million": 1,
+      "input_per_million": 0.15,
+      "output_per_million": 0.5,
       "supported_efforts": [
         "max",
         "high",
@@ -7027,8 +7054,8 @@
       "title": "Upstage: Solar Mini 4.5",
       "vendor": "other",
       "context_length": 524288,
-      "input_per_million": 0.01,
-      "output_per_million": 0.04,
+      "input_per_million": 0.03,
+      "output_per_million": 0.12,
       "supported_efforts": [
         "max",
         "xhigh",
@@ -7424,8 +7451,8 @@
       "title": "Z.ai: GLM 5.1",
       "vendor": "other",
       "context_length": 204800,
-      "input_per_million": 0.9394,
-      "output_per_million": 2.9524,
+      "input_per_million": 1.4,
+      "output_per_million": 4.4,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -8897,8 +8924,8 @@
         "avg_output_tokens": 87676
       },
       "pricing": {
-        "input_per_million": 0.036,
-        "output_per_million": 0.5,
+        "input_per_million": 0.045,
+        "output_per_million": 0.25,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -8948,8 +8975,8 @@
         "avg_output_tokens": 81357
       },
       "pricing": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
+        "input_per_million": 0.15,
+        "output_per_million": 0.6,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9510,8 +9537,8 @@
         "avg_output_tokens": 59431
       },
       "pricing": {
-        "input_per_million": 0.3,
-        "output_per_million": 1,
+        "input_per_million": 0.15,
+        "output_per_million": 0.5,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9872,11 +9899,11 @@
     },
     {
       "benchmark_name": "muse-ember-1.1",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "other",
-      "family_id": "muse-ember-1-1",
+      "canonical_id": "meta/muse-ember-1.1",
+      "alias_method": "exact",
+      "vendor": "meta",
+      "display_vendor": "meta",
+      "family_id": "meta/muse-ember-1.1",
       "effort": null,
       "thinking": false,
       "overall": 69.88,
@@ -9908,11 +9935,19 @@
       "pricing": {
         "input_per_million": 0.07,
         "output_per_million": 0.35,
-        "source": "livebench"
+        "source": "openrouter"
       },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:museember11",
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "max",
+      "model_key": "meta/muse-ember-1.1",
       "on_livebench": true
     },
     {
@@ -10191,8 +10226,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.55,
-        "output_per_million": 2,
+        "input_per_million": 0.66,
+        "output_per_million": 1.98,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11071,8 +11106,8 @@
         "avg_output_tokens": 87676
       },
       "pricing": {
-        "input_per_million": 0.036,
-        "output_per_million": 0.5,
+        "input_per_million": 0.045,
+        "output_per_million": 0.25,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12221,8 +12256,8 @@
         "avg_output_tokens": 59431
       },
       "pricing": {
-        "input_per_million": 0.3,
-        "output_per_million": 1,
+        "input_per_million": 0.15,
+        "output_per_million": 0.5,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12417,8 +12452,8 @@
         "avg_output_tokens": 81357
       },
       "pricing": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
+        "input_per_million": 0.15,
+        "output_per_million": 0.6,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12581,11 +12616,11 @@
     },
     {
       "benchmark_name": "muse-ember-1.1",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "other",
-      "family_id": "muse-ember-1-1",
+      "canonical_id": "meta/muse-ember-1.1",
+      "alias_method": "exact",
+      "vendor": "meta",
+      "display_vendor": "meta",
+      "family_id": "meta/muse-ember-1.1",
       "effort": null,
       "thinking": false,
       "overall": 69.88,
@@ -12617,11 +12652,19 @@
       "pricing": {
         "input_per_million": 0.07,
         "output_per_million": 0.35,
-        "source": "livebench"
+        "source": "openrouter"
       },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:museember11"
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "max",
+      "model_key": "meta/muse-ember-1.1"
     },
     {
       "benchmark_name": "muse-spark-1.3",
@@ -25425,8 +25468,8 @@
     },
     {
       "aa_id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
-      "canonical_id": null,
-      "alias_method": null,
+      "canonical_id": "meta/muse-ember-1.1",
+      "alias_method": "exact",
       "name": "Muse Ember 1.1 (Max)",
       "effort": "max",
       "creator": "Meta",
@@ -25436,7 +25479,7 @@
       "output_tps": null,
       "ttft_s": null,
       "release_date": "2026-12-08",
-      "model_key": "name:museember11"
+      "model_key": "meta/muse-ember-1.1"
     },
     {
       "aa_id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
@@ -25726,13 +25769,13 @@
   ],
   "data_quality": {
     "counts": {
-      "catalog_models": 605,
+      "catalog_models": 607,
       "livebench_models": 48,
-      "livebench_matched": 42,
+      "livebench_matched": 43,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
       "artificial_analysis_models": 801,
-      "artificial_analysis_matched": 422
+      "artificial_analysis_matched": 423
     },
     "unmatched": {
       "livebench": [
@@ -25740,8 +25783,7 @@
         "muse-wonder-1.0",
         "nemotron-super-vl-3.5",
         "nemotron-super-vl-3.5-nvfp4",
-        "smaug-nemotron-3.5-nvfp4",
-        "muse-ember-1.1"
+        "smaug-nemotron-3.5-nvfp4"
       ],
       "terminal_bench": [],
       "artificial_analysis": [
@@ -26118,7 +26160,6 @@
         "JT-4.1 Flash 236B A21B",
         "Agnes 2.5 Pro Theta",
         "Nanbeige4.3-3B",
-        "Muse Ember 1.1 (Max)",
         "MAI Code 2",
         "MAI Code 2.1 (Max)",
         "Nex N3-Flash-Preview (max)",
