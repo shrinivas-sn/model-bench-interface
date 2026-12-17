@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:39:35.241Z",
-  "release": "LiveBench 2026-11-06 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
+  "generated_at": "2026-12-17T08:43:47.031Z",
+  "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -25,7 +25,7 @@
   ],
   "sources": {
     "livebench": {
-      "release": "2026-11-06",
+      "release": "2026-12-16",
       "url": "https://livebench.ai/"
     },
     "terminal_bench": {
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-16T13:39:34.664Z"
+      "fetched_at": "2026-12-17T08:43:46.581Z"
     }
   },
   "catalog": [
@@ -109,8 +109,8 @@
       "title": "DeepSeek: DeepSeek Flash Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.15,
-      "output_per_million": 0.6,
+      "input_per_million": 0.034,
+      "output_per_million": 0.46,
       "supported_efforts": [
         "max",
         "high",
@@ -139,8 +139,8 @@
       "title": "DeepSeek: DeepSeek Pro Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.66,
-      "output_per_million": 1.98,
+      "input_per_million": 1.32,
+      "output_per_million": 3.96,
       "supported_efforts": [
         "max",
         "high",
@@ -257,7 +257,7 @@
       "title": "MoonshotAI: Kimi Pro Latest",
       "vendor": "moonshot",
       "context_length": 1048576,
-      "input_per_million": 0.21,
+      "input_per_million": 0.207,
       "output_per_million": 8.1,
       "supported_efforts": [
         "max",
@@ -1520,8 +1520,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0813",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.66,
-      "output_per_million": 1.98,
+      "input_per_million": 1.32,
+      "output_per_million": 3.96,
       "supported_efforts": [
         "max",
         "high",
@@ -1595,8 +1595,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.15,
-      "output_per_million": 0.6,
+      "input_per_million": 0.034,
+      "output_per_million": 0.46,
       "supported_efforts": [
         "max",
         "high",
@@ -1611,7 +1611,7 @@
       "vendor": "deepseek",
       "context_length": 1048576,
       "input_per_million": 0.05,
-      "output_per_million": 0.2,
+      "output_per_million": 0.15,
       "supported_efforts": [
         "max",
         "high",
@@ -2612,8 +2612,8 @@
       "title": "MagicPath: Juice 1",
       "vendor": "other",
       "context_length": 32000,
-      "input_per_million": 4,
-      "output_per_million": 22,
+      "input_per_million": 3.2,
+      "output_per_million": 17.6,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -3530,7 +3530,7 @@
       "title": "MoonshotAI: Kimi K3.1 Pro",
       "vendor": "moonshot",
       "context_length": 1048576,
-      "input_per_million": 0.21,
+      "input_per_million": 0.207,
       "output_per_million": 8.1,
       "supported_efforts": [
         "max",
@@ -3716,8 +3716,8 @@
       "title": "NVIDIA: Nemotron 3 Ultra",
       "vendor": "other",
       "context_length": 262144,
-      "input_per_million": 0.5,
-      "output_per_million": 2.2,
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
       "supported_efforts": [
         "high",
         "medium",
@@ -5929,7 +5929,7 @@
       "title": "Qwen: Qwen3 Next 80B A3B Instruct",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.09,
+      "input_per_million": 0.1,
       "output_per_million": 1.1,
       "supported_efforts": null,
       "default_effort": null
@@ -5949,8 +5949,8 @@
       "title": "Qwen: Qwen3 VL 235B A22B Instruct",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.2,
-      "output_per_million": 0.88,
+      "input_per_million": 0.21,
+      "output_per_million": 1.9,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6059,8 +6059,8 @@
       "title": "Qwen: Qwen3.5 397B A17B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.6,
-      "output_per_million": 3.6,
+      "input_per_million": 0.45,
+      "output_per_million": 3,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6129,8 +6129,8 @@
       "title": "Qwen: Qwen3.6 35B A3B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.12,
-      "output_per_million": 0.9,
+      "input_per_million": 0.117,
+      "output_per_million": 0.878,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6360,8 +6360,8 @@
       "title": "Qwen: Qwen4 35B A3B",
       "vendor": "qwen",
       "context_length": 1048576,
-      "input_per_million": 0.024,
-      "output_per_million": 0.144,
+      "input_per_million": 0.02,
+      "output_per_million": 0.15,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -6440,8 +6440,8 @@
       "title": "Reflection: Beam 1.0 501B A23B",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.3,
-      "output_per_million": 1,
+      "input_per_million": 0.125,
+      "output_per_million": 0.4,
       "supported_efforts": [
         "max",
         "xhigh",
@@ -7633,104 +7633,6 @@
   ],
   "models": [
     {
-      "benchmark_name": "gpt-5.6-terra",
-      "canonical_id": "openai/gpt-5.6-terra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-5.6-terra",
-      "effort": null,
-      "thinking": false,
-      "overall": 67.15,
-      "tasks": {
-        "research": 79.7,
-        "browser": 70.3,
-        "coding": 84.2,
-        "data_analysis": 79.3,
-        "reasoning": 90.6,
-        "long_agentic": 25.9,
-        "design": 70.9
-      },
-      "categories": {
-        "Long Agentic": 25.9,
-        "Reasoning": 90.6,
-        "Coding": 84.2,
-        "Browser": 70.3,
-        "Data Analysis": 79.3,
-        "Research": 79.7,
-        "Design": 70.9
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 12,
-        "cost_per_question": null,
-        "avg_input_tokens": 4461950,
-        "avg_output_tokens": 44309
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 12,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "none"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-5.6-terra",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "qwen3.8-max",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "qwen",
-      "family_id": "qwen3-8-max",
-      "effort": null,
-      "thinking": false,
-      "overall": 60.92,
-      "tasks": {
-        "research": 72.8,
-        "browser": 49.4,
-        "coding": 60.9,
-        "data_analysis": 78.4,
-        "reasoning": 88.2,
-        "long_agentic": 26.6,
-        "design": 76.6
-      },
-      "categories": {
-        "Long Agentic": 26.6,
-        "Reasoning": 88.2,
-        "Coding": 60.9,
-        "Browser": 49.4,
-        "Data Analysis": 78.4,
-        "Research": 72.8,
-        "Design": 76.6
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 6,
-        "cost_per_question": null,
-        "avg_input_tokens": 2453853,
-        "avg_output_tokens": 109571
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 6,
-        "source": "livebench"
-      },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:qwen38max",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "glm-5.3-flash",
       "canonical_id": "z-ai/glm-5.3-flash",
       "alias_method": "exact",
@@ -7739,11 +7641,11 @@
       "family_id": "z-ai/glm-5.3-flash",
       "effort": null,
       "thinking": false,
-      "overall": 60.67,
+      "overall": 59.42,
       "tasks": {
         "research": 73.9,
         "browser": 59.8,
-        "coding": 70.9,
+        "coding": 63.4,
         "data_analysis": 76.4,
         "reasoning": 77.6,
         "long_agentic": 20.7,
@@ -7752,7 +7654,7 @@
       "categories": {
         "Long Agentic": 20.7,
         "Reasoning": 77.6,
-        "Coding": 70.9,
+        "Coding": 63.4,
         "Browser": 59.8,
         "Data Analysis": 76.4,
         "Research": 73.9,
@@ -7781,262 +7683,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "grok-4.6",
-      "canonical_id": "x-ai/grok-4.6",
-      "alias_method": "exact",
-      "vendor": "xai",
-      "display_vendor": "xai",
-      "family_id": "x-ai/grok-4.6",
-      "effort": null,
-      "thinking": false,
-      "overall": 63.51,
-      "tasks": {
-        "research": 88.8,
-        "browser": 49.4,
-        "coding": 76.7,
-        "data_analysis": 75.3,
-        "reasoning": 91.2,
-        "long_agentic": 18.7,
-        "design": 76.3
-      },
-      "categories": {
-        "Long Agentic": 18.7,
-        "Reasoning": 91.2,
-        "Coding": 76.7,
-        "Browser": 49.4,
-        "Data Analysis": 75.3,
-        "Research": 88.8,
-        "Design": 76.3
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 6,
-        "cost_per_question": null,
-        "avg_input_tokens": 3410517,
-        "avg_output_tokens": 34611
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 6,
-        "source": "openrouter"
-      },
-      "context_length": 500000,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "high",
-      "model_key": "x-ai/grok-4.6",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "kimi-k3",
-      "canonical_id": "moonshotai/kimi-k3",
-      "alias_method": "exact",
-      "vendor": "moonshot",
-      "display_vendor": "moonshot",
-      "family_id": "moonshotai/kimi-k3",
-      "effort": null,
-      "thinking": false,
-      "overall": 64.98,
-      "tasks": {
-        "research": 79.8,
-        "browser": 75.2,
-        "coding": 53.1,
-        "data_analysis": 78.7,
-        "reasoning": 90.7,
-        "long_agentic": 36,
-        "design": 72.5
-      },
-      "categories": {
-        "Long Agentic": 36,
-        "Reasoning": 90.7,
-        "Coding": 53.1,
-        "Browser": 75.2,
-        "Data Analysis": 78.7,
-        "Research": 79.8,
-        "Design": 72.5
-      },
-      "cost": {
-        "input_price_per_million": 3,
-        "output_price_per_million": 15,
-        "cost_per_question": null,
-        "avg_input_tokens": 2549070,
-        "avg_output_tokens": 22491
-      },
-      "pricing": {
-        "input_per_million": 0.192,
-        "output_per_million": 15.9,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "high",
-        "low",
-        "none"
-      ],
-      "default_effort": "max",
-      "model_key": "moonshotai/kimi-k3",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "claude-fable-5.1",
-      "canonical_id": "anthropic/claude-fable-5.1",
-      "alias_method": "exact",
-      "vendor": "anthropic",
-      "display_vendor": "anthropic",
-      "family_id": "anthropic/claude-fable-5.1",
-      "effort": null,
-      "thinking": false,
-      "overall": 83.96,
-      "tasks": {
-        "research": 88.5,
-        "browser": 89.8,
-        "coding": 89.7,
-        "data_analysis": 80.3,
-        "reasoning": 91.7,
-        "long_agentic": 74.2,
-        "design": 81.6
-      },
-      "categories": {
-        "Long Agentic": 74.2,
-        "Reasoning": 91.7,
-        "Coding": 89.7,
-        "Browser": 89.8,
-        "Data Analysis": 80.3,
-        "Research": 88.5,
-        "Design": 81.6
-      },
-      "cost": {
-        "input_price_per_million": 10,
-        "output_price_per_million": 50,
-        "cost_per_question": null,
-        "avg_input_tokens": 5149271,
-        "avg_output_tokens": 52458
-      },
-      "pricing": {
-        "input_per_million": 10,
-        "output_per_million": 50,
-        "source": "openrouter"
-      },
-      "context_length": 1000000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "high",
-      "model_key": "anthropic/claude-fable-5.1",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "gemini-3.8-flash",
-      "canonical_id": "google/gemini-3.8-flash",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemini-3.8-flash",
-      "effort": null,
-      "thinking": false,
-      "overall": 57.26,
-      "tasks": {
-        "research": 79.4,
-        "browser": 45.1,
-        "coding": 73.3,
-        "data_analysis": 54,
-        "reasoning": 89.3,
-        "long_agentic": 16.5,
-        "design": 69.7
-      },
-      "categories": {
-        "Long Agentic": 16.5,
-        "Reasoning": 89.3,
-        "Coding": 73.3,
-        "Browser": 45.1,
-        "Data Analysis": 54,
-        "Research": 79.4,
-        "Design": 69.7
-      },
-      "cost": {
-        "input_price_per_million": 0.75,
-        "output_price_per_million": 3.75,
-        "cost_per_question": null,
-        "avg_input_tokens": 7448652,
-        "avg_output_tokens": 87397
-      },
-      "pricing": {
-        "input_per_million": 0.825,
-        "output_per_million": 4.125,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "google/gemini-3.8-flash",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "gpt-6-astra",
-      "canonical_id": "openai/gpt-6-astra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6-astra",
-      "effort": null,
-      "thinking": false,
-      "overall": 84.25,
-      "tasks": {
-        "research": 90.6,
-        "browser": 91.3,
-        "coding": 87.5,
-        "data_analysis": 83,
-        "reasoning": 92.7,
-        "long_agentic": 74.7,
-        "design": 80
-      },
-      "categories": {
-        "Long Agentic": 74.7,
-        "Reasoning": 92.7,
-        "Coding": 87.5,
-        "Browser": 91.3,
-        "Data Analysis": 83,
-        "Research": 90.6,
-        "Design": 80
-      },
-      "cost": {
-        "input_price_per_million": 10,
-        "output_price_per_million": 50,
-        "cost_per_question": null,
-        "avg_input_tokens": 2762821,
-        "avg_output_tokens": 25603
-      },
-      "pricing": {
-        "input_per_million": 10,
-        "output_per_million": 50,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6-astra",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "muse-spark-1.3",
       "canonical_id": "meta/muse-spark-1.3",
       "alias_method": "exact",
@@ -8045,24 +7691,24 @@
       "family_id": "meta/muse-spark-1.3",
       "effort": null,
       "thinking": false,
-      "overall": 68.59,
+      "overall": 65.32,
       "tasks": {
         "research": 82.5,
         "browser": 30.9,
-        "coding": 84.4,
+        "coding": 64,
         "data_analysis": 79.6,
         "reasoning": 89.7,
         "long_agentic": 47.9,
-        "design": 74.8
+        "design": 75.6
       },
       "categories": {
         "Long Agentic": 47.9,
         "Reasoning": 89.7,
-        "Coding": 84.4,
+        "Coding": 64,
         "Browser": 30.9,
         "Data Analysis": 79.6,
         "Research": 82.5,
-        "Design": 74.8
+        "Design": 75.6
       },
       "cost": {
         "input_price_per_million": 1.25,
@@ -8098,31 +7744,31 @@
       "family_id": "muse-wonder-1-0",
       "effort": null,
       "thinking": false,
-      "overall": 70.7,
+      "overall": 67.77,
       "tasks": {
         "research": 93,
         "browser": 60,
-        "coding": 74.9,
+        "coding": 56.9,
         "data_analysis": 81.6,
         "reasoning": 90.6,
         "long_agentic": 46.2,
-        "design": 70.9
+        "design": 71.3
       },
       "categories": {
         "Long Agentic": 46.2,
         "Reasoning": 90.6,
-        "Coding": 74.9,
+        "Coding": 56.9,
         "Browser": 60,
         "Data Analysis": 81.6,
         "Research": 93,
-        "Design": 70.9
+        "Design": 71.3
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 3205935,
-        "avg_output_tokens": 23042
+        "avg_input_tokens": 4141411,
+        "avg_output_tokens": 25543
       },
       "pricing": {
         "input_per_million": 4,
@@ -8143,31 +7789,31 @@
       "family_id": "anthropic/claude-opus-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 83.44,
+      "overall": 82.34,
       "tasks": {
         "research": 88.9,
         "browser": 88.4,
-        "coding": 87.1,
+        "coding": 79.3,
         "data_analysis": 80.3,
         "reasoning": 92.2,
         "long_agentic": 72.8,
-        "design": 83.3
+        "design": 84.5
       },
       "categories": {
         "Long Agentic": 72.8,
         "Reasoning": 92.2,
-        "Coding": 87.1,
+        "Coding": 79.3,
         "Browser": 88.4,
         "Data Analysis": 80.3,
         "Research": 88.9,
-        "Design": 83.3
+        "Design": 84.5
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 8716791,
-        "avg_output_tokens": 106235
+        "avg_input_tokens": 9691983,
+        "avg_output_tokens": 108802
       },
       "pricing": {
         "input_per_million": 4,
@@ -8195,11 +7841,11 @@
       "family_id": "anthropic/claude-sonnet-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 76.79,
+      "overall": 75.38,
       "tasks": {
         "research": 88,
         "browser": 89.3,
-        "coding": 77.2,
+        "coding": 68.7,
         "data_analysis": 59.5,
         "reasoning": 91.6,
         "long_agentic": 62.5,
@@ -8208,7 +7854,7 @@
       "categories": {
         "Long Agentic": 62.5,
         "Reasoning": 91.6,
-        "Coding": 77.2,
+        "Coding": 68.7,
         "Browser": 89.3,
         "Data Analysis": 59.5,
         "Research": 88,
@@ -8218,8 +7864,8 @@
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 13046624,
-        "avg_output_tokens": 163554
+        "avg_input_tokens": 15184218,
+        "avg_output_tokens": 175396
       },
       "pricing": {
         "input_per_million": 2,
@@ -8239,58 +7885,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "gpt-6.1-sol",
-      "canonical_id": "openai/gpt-6.1-sol",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6.1-sol",
-      "effort": null,
-      "thinking": false,
-      "overall": 81.17,
-      "tasks": {
-        "research": 90,
-        "browser": 93.3,
-        "coding": 82.1,
-        "data_analysis": 82.7,
-        "reasoning": 92.6,
-        "long_agentic": 64.7,
-        "design": 79.6
-      },
-      "categories": {
-        "Long Agentic": 64.7,
-        "Reasoning": 92.6,
-        "Coding": 82.1,
-        "Browser": 93.3,
-        "Data Analysis": 82.7,
-        "Research": 90,
-        "Design": 79.6
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 10,
-        "cost_per_question": null,
-        "avg_input_tokens": 3229066,
-        "avg_output_tokens": 23537
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 10,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6.1-sol",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "gpt-6-luna",
       "canonical_id": "openai/gpt-6-luna",
       "alias_method": "exact",
@@ -8299,11 +7893,11 @@
       "family_id": "openai/gpt-6-luna",
       "effort": null,
       "thinking": false,
-      "overall": 60.42,
+      "overall": 58.3,
       "tasks": {
         "research": 48.5,
         "browser": 70.3,
-        "coding": 70.8,
+        "coding": 58.1,
         "data_analysis": 73.4,
         "reasoning": 81.8,
         "long_agentic": 24.7,
@@ -8312,7 +7906,7 @@
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 81.8,
-        "Coding": 70.8,
+        "Coding": 58.1,
         "Browser": 70.3,
         "Data Analysis": 73.4,
         "Research": 48.5,
@@ -8322,8 +7916,8 @@
         "input_price_per_million": 0.1,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 5982822,
-        "avg_output_tokens": 91461
+        "avg_input_tokens": 6187928,
+        "avg_output_tokens": 88683
       },
       "pricing": {
         "input_per_million": 0.1,
@@ -8352,31 +7946,31 @@
       "family_id": "x-ai/grok-4.7",
       "effort": null,
       "thinking": false,
-      "overall": 67.91,
+      "overall": 64.17,
       "tasks": {
         "research": 89.5,
         "browser": 49.3,
-        "coding": 73.1,
+        "coding": 50.3,
         "data_analysis": 76.9,
         "reasoning": 82.7,
         "long_agentic": 45.3,
-        "design": 75
+        "design": 75.4
       },
       "categories": {
         "Long Agentic": 45.3,
         "Reasoning": 82.7,
-        "Coding": 73.1,
+        "Coding": 50.3,
         "Browser": 49.3,
         "Data Analysis": 76.9,
         "Research": 89.5,
-        "Design": 75
+        "Design": 75.4
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 6,
         "cost_per_question": null,
-        "avg_input_tokens": 7292410,
-        "avg_output_tokens": 81300
+        "avg_input_tokens": 9403571,
+        "avg_output_tokens": 86889
       },
       "pricing": {
         "input_per_million": 2,
@@ -8403,31 +7997,31 @@
       "family_id": "anthropic/claude-haiku-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 68.94,
+      "overall": 67.54,
       "tasks": {
         "research": 84.3,
         "browser": 69.5,
-        "coding": 77.6,
+        "coding": 68.8,
         "data_analysis": 53.1,
         "reasoning": 82.4,
         "long_agentic": 47.9,
-        "design": 79.3
+        "design": 79.7
       },
       "categories": {
         "Long Agentic": 47.9,
         "Reasoning": 82.4,
-        "Coding": 77.6,
+        "Coding": 68.8,
         "Browser": 69.5,
         "Data Analysis": 53.1,
         "Research": 84.3,
-        "Design": 79.3
+        "Design": 79.7
       },
       "cost": {
         "input_price_per_million": 0.1,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 8997262,
-        "avg_output_tokens": 165503
+        "avg_input_tokens": 11391243,
+        "avg_output_tokens": 170385
       },
       "pricing": {
         "input_per_million": 0.1,
@@ -8448,209 +8042,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "gemini-4-argon",
-      "canonical_id": "google/gemini-4-argon",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemini-4-argon",
-      "effort": null,
-      "thinking": false,
-      "overall": 77.69,
-      "tasks": {
-        "research": 86.8,
-        "browser": 82.8,
-        "coding": 85.7,
-        "data_analysis": 85.2,
-        "reasoning": 95.1,
-        "long_agentic": 58.5,
-        "design": 69.2
-      },
-      "categories": {
-        "Long Agentic": 58.5,
-        "Reasoning": 95.1,
-        "Coding": 85.7,
-        "Browser": 82.8,
-        "Data Analysis": 85.2,
-        "Research": 86.8,
-        "Design": 69.2
-      },
-      "cost": {
-        "input_price_per_million": 4,
-        "output_price_per_million": 20,
-        "cost_per_question": null,
-        "avg_input_tokens": 6244559,
-        "avg_output_tokens": 85082
-      },
-      "pricing": {
-        "input_per_million": 4,
-        "output_per_million": 20,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "google/gemini-4-argon",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "inkling",
-      "canonical_id": "thinkingmachines/inkling",
-      "alias_method": "exact",
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "thinkingmachines/inkling",
-      "effort": null,
-      "thinking": false,
-      "overall": 44.32,
-      "tasks": {
-        "research": 60.3,
-        "browser": 12,
-        "coding": 48.7,
-        "data_analysis": 72.8,
-        "reasoning": 78.3,
-        "long_agentic": 9.8,
-        "design": 55.2
-      },
-      "categories": {
-        "Long Agentic": 9.8,
-        "Reasoning": 78.3,
-        "Coding": 48.7,
-        "Browser": 12,
-        "Data Analysis": 72.8,
-        "Research": 60.3,
-        "Design": 55.2
-      },
-      "cost": {
-        "input_price_per_million": 1,
-        "output_price_per_million": 4.05,
-        "cost_per_question": null,
-        "avg_input_tokens": 4467118,
-        "avg_output_tokens": 32751
-      },
-      "pricing": {
-        "input_per_million": 1.2,
-        "output_per_million": 5,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "high",
-        "medium",
-        "low",
-        "minimal",
-        "none"
-      ],
-      "default_effort": "high",
-      "model_key": "thinkingmachines/inkling",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "qwen3.8-27b",
-      "canonical_id": "qwen/qwen3.8-27b",
-      "alias_method": "exact",
-      "vendor": "qwen",
-      "display_vendor": "qwen",
-      "family_id": "qwen/qwen3.8-27b",
-      "effort": null,
-      "thinking": false,
-      "overall": 54.05,
-      "tasks": {
-        "research": 61.3,
-        "browser": 24.2,
-        "coding": 69.3,
-        "data_analysis": 76.6,
-        "reasoning": 80,
-        "long_agentic": 15.9,
-        "design": 72.4
-      },
-      "categories": {
-        "Long Agentic": 15.9,
-        "Reasoning": 80,
-        "Coding": 69.3,
-        "Browser": 24.2,
-        "Data Analysis": 76.6,
-        "Research": 61.3,
-        "Design": 72.4
-      },
-      "cost": {
-        "input_price_per_million": 0.5,
-        "output_price_per_million": 3,
-        "cost_per_question": null,
-        "avg_input_tokens": 4986973,
-        "avg_output_tokens": 66794
-      },
-      "pricing": {
-        "input_per_million": 0.035,
-        "output_per_million": 1.5,
-        "source": "openrouter"
-      },
-      "context_length": 1024000,
-      "supported_efforts": [
-        "xhigh",
-        "medium",
-        "low",
-        "none"
-      ],
-      "default_effort": "xhigh",
-      "model_key": "qwen/qwen3.8-27b",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "mistral-large-4",
-      "canonical_id": "mistralai/mistral-large-4-0",
-      "alias_method": "exact",
-      "vendor": "mistral",
-      "display_vendor": "mistral",
-      "family_id": "mistralai/mistral-large-4-0",
-      "effort": null,
-      "thinking": false,
-      "overall": 40.87,
-      "tasks": {
-        "research": 30.8,
-        "browser": 0.6,
-        "coding": 44.4,
-        "data_analysis": 76.5,
-        "reasoning": 83.9,
-        "long_agentic": 9.2,
-        "design": 60.7
-      },
-      "categories": {
-        "Long Agentic": 9.2,
-        "Reasoning": 83.9,
-        "Coding": 44.4,
-        "Browser": 0.6,
-        "Data Analysis": 76.5,
-        "Research": 30.8,
-        "Design": 60.7
-      },
-      "cost": {
-        "input_price_per_million": 0.68,
-        "output_price_per_million": 2.09,
-        "cost_per_question": null,
-        "avg_input_tokens": 5390362,
-        "avg_output_tokens": 96374
-      },
-      "pricing": {
-        "input_per_million": 0.7,
-        "output_per_million": 2.1,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "none"
-      ],
-      "default_effort": "high",
-      "model_key": "mistralai/mistral-large-4-0",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "mimo-v2.6-pro",
       "canonical_id": "xiaomi/mimo-v2.6-pro",
       "alias_method": "exact",
@@ -8659,31 +8050,31 @@
       "family_id": "xiaomi/mimo-v2.6-pro",
       "effort": null,
       "thinking": false,
-      "overall": 66.11,
+      "overall": 62.23,
       "tasks": {
         "research": 84.8,
         "browser": 77.3,
-        "coding": 64.5,
+        "coding": 42,
         "data_analysis": 72.3,
         "reasoning": 79.6,
         "long_agentic": 36.4,
-        "design": 74.3
+        "design": 73.5
       },
       "categories": {
         "Long Agentic": 36.4,
         "Reasoning": 79.6,
-        "Coding": 64.5,
+        "Coding": 42,
         "Browser": 77.3,
         "Data Analysis": 72.3,
         "Research": 84.8,
-        "Design": 74.3
+        "Design": 73.5
       },
       "cost": {
         "input_price_per_million": 0.435,
         "output_price_per_million": 0.87,
         "cost_per_question": null,
-        "avg_input_tokens": 4047281,
-        "avg_output_tokens": 65123
+        "avg_input_tokens": 4774706,
+        "avg_output_tokens": 68003
       },
       "pricing": {
         "input_per_million": 0.435,
@@ -8697,102 +8088,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "gemma-4-31b",
-      "canonical_id": "google/gemma-4-31b-it",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemma-4-31b-it",
-      "effort": null,
-      "thinking": false,
-      "overall": 32.43,
-      "tasks": {
-        "research": 38.1,
-        "browser": 0,
-        "coding": 20.3,
-        "data_analysis": 53.3,
-        "reasoning": 68.3,
-        "long_agentic": 8.5,
-        "design": 56.5
-      },
-      "categories": {
-        "Long Agentic": 8.5,
-        "Reasoning": 68.3,
-        "Coding": 20.3,
-        "Browser": 0,
-        "Data Analysis": 53.3,
-        "Research": 38.1,
-        "Design": 56.5
-      },
-      "cost": {
-        "input_price_per_million": 0.14,
-        "output_price_per_million": 0.4,
-        "cost_per_question": null,
-        "avg_input_tokens": 955443,
-        "avg_output_tokens": 30325
-      },
-      "pricing": {
-        "input_per_million": 0.2,
-        "output_per_million": 0.4,
-        "source": "openrouter"
-      },
-      "context_length": 262144,
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "google/gemma-4-31b-it",
-      "on_livebench": true
-    },
-    {
-      "benchmark_name": "step-5-preview",
-      "canonical_id": "stepfun/step-5-preview",
-      "alias_method": "exact",
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "stepfun/step-5-preview",
-      "effort": null,
-      "thinking": false,
-      "overall": 54.89,
-      "tasks": {
-        "research": 75.5,
-        "browser": 24.8,
-        "coding": 67.6,
-        "data_analysis": 63.5,
-        "reasoning": 83.8,
-        "long_agentic": 19.4,
-        "design": 70.8
-      },
-      "categories": {
-        "Long Agentic": 19.4,
-        "Reasoning": 83.8,
-        "Coding": 67.6,
-        "Browser": 24.8,
-        "Data Analysis": 63.5,
-        "Research": 75.5,
-        "Design": 70.8
-      },
-      "cost": {
-        "input_price_per_million": 1,
-        "output_price_per_million": 2.7,
-        "cost_per_question": null,
-        "avg_input_tokens": 6422759,
-        "avg_output_tokens": 90882
-      },
-      "pricing": {
-        "input_per_million": 1,
-        "output_per_million": 2.7,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "stepfun/step-5-preview",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "nemotron-super-vl-3.5",
       "canonical_id": null,
       "alias_method": null,
@@ -8801,31 +8096,31 @@
       "family_id": "nemotron-super-vl-3-5",
       "effort": null,
       "thinking": false,
-      "overall": 47.01,
+      "overall": 43.67,
       "tasks": {
         "research": 67.1,
         "browser": 21.6,
-        "coding": 54.1,
+        "coding": 33.7,
         "data_analysis": 64.6,
         "reasoning": 74.6,
         "long_agentic": 12,
-        "design": 60
+        "design": 60.4
       },
       "categories": {
         "Long Agentic": 12,
         "Reasoning": 74.6,
-        "Coding": 54.1,
+        "Coding": 33.7,
         "Browser": 21.6,
         "Data Analysis": 64.6,
         "Research": 67.1,
-        "Design": 60
+        "Design": 60.4
       },
       "cost": {
         "input_price_per_million": 0.225,
         "output_price_per_million": 0.575,
         "cost_per_question": null,
-        "avg_input_tokens": 3830925,
-        "avg_output_tokens": 47942
+        "avg_input_tokens": 3924561,
+        "avg_output_tokens": 48416
       },
       "pricing": {
         "input_per_million": 0.225,
@@ -8838,57 +8133,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "muse-spark-open",
-      "canonical_id": "meta/muse-spark-open",
-      "alias_method": "exact",
-      "vendor": "meta",
-      "display_vendor": "meta",
-      "family_id": "meta/muse-spark-open",
-      "effort": null,
-      "thinking": false,
-      "overall": 48.53,
-      "tasks": {
-        "research": 82.7,
-        "browser": 26.2,
-        "coding": 55.1,
-        "data_analysis": 60.2,
-        "reasoning": 73.7,
-        "long_agentic": 12.1,
-        "design": 58.1
-      },
-      "categories": {
-        "Long Agentic": 12.1,
-        "Reasoning": 73.7,
-        "Coding": 55.1,
-        "Browser": 26.2,
-        "Data Analysis": 60.2,
-        "Research": 82.7,
-        "Design": 58.1
-      },
-      "cost": {
-        "input_price_per_million": 1.25,
-        "output_price_per_million": 4.25,
-        "cost_per_question": null,
-        "avg_input_tokens": 3331250,
-        "avg_output_tokens": 29494
-      },
-      "pricing": {
-        "input_per_million": 1.25,
-        "output_per_million": 4.25,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "meta/muse-spark-open",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "deepseek-v4.1-flash-1017",
       "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
       "alias_method": "exact",
@@ -8897,31 +8141,31 @@
       "family_id": "deepseek/deepseek-v4.1-flash-1017",
       "effort": null,
       "thinking": false,
-      "overall": 70.26,
+      "overall": 67.61,
       "tasks": {
         "research": 78.6,
         "browser": 67.2,
-        "coding": 80.4,
+        "coding": 64.1,
         "data_analysis": 79.5,
         "reasoning": 89.1,
         "long_agentic": 38.8,
-        "design": 79.8
+        "design": 80.2
       },
       "categories": {
         "Long Agentic": 38.8,
         "Reasoning": 89.1,
-        "Coding": 80.4,
+        "Coding": 64.1,
         "Browser": 67.2,
         "Data Analysis": 79.5,
         "Research": 78.6,
-        "Design": 79.8
+        "Design": 80.2
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1.2,
         "cost_per_question": null,
-        "avg_input_tokens": 9428630,
-        "avg_output_tokens": 87676
+        "avg_input_tokens": 11427751,
+        "avg_output_tokens": 91985
       },
       "pricing": {
         "input_per_million": 0.045,
@@ -8948,31 +8192,31 @@
       "family_id": "minimax/minimax-m3.1-flash",
       "effort": null,
       "thinking": false,
-      "overall": 63.67,
+      "overall": 61.22,
       "tasks": {
         "long_agentic": 25.7,
         "reasoning": 82.9,
-        "coding": 68.8,
+        "coding": 53.7,
         "browser": 80.6,
         "data_analysis": 71.4,
         "research": 76.7,
-        "design": 71.2
+        "design": 71.6
       },
       "categories": {
         "Long Agentic": 25.7,
         "Reasoning": 82.9,
-        "Coding": 68.8,
+        "Coding": 53.7,
         "Browser": 80.6,
         "Data Analysis": 71.4,
         "Research": 76.7,
-        "Design": 71.2
+        "Design": 71.6
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.6,
         "cost_per_question": null,
-        "avg_input_tokens": 7783784,
-        "avg_output_tokens": 81357
+        "avg_input_tokens": 9138323,
+        "avg_output_tokens": 84272
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -9000,7 +8244,7 @@
       "family_id": "anthropic/claude-fable-5.2",
       "effort": null,
       "thinking": false,
-      "overall": 84.88,
+      "overall": 85.12,
       "tasks": {
         "long_agentic": 82.9,
         "reasoning": 88.8,
@@ -9008,7 +8252,7 @@
         "browser": 86.9,
         "data_analysis": 81.5,
         "research": 94.5,
-        "design": 85.1
+        "design": 86.5
       },
       "categories": {
         "Long Agentic": 82.9,
@@ -9017,14 +8261,14 @@
         "Browser": 86.9,
         "Data Analysis": 81.5,
         "Research": 94.5,
-        "Design": 85.1
+        "Design": 86.5
       },
       "cost": {
         "input_price_per_million": 8,
         "output_price_per_million": 40,
         "cost_per_question": null,
-        "avg_input_tokens": 7417350,
-        "avg_output_tokens": 89147
+        "avg_input_tokens": 9196427,
+        "avg_output_tokens": 100396
       },
       "pricing": {
         "input_per_million": 8,
@@ -9052,31 +8296,31 @@
       "family_id": "amazon/ergo-1.0",
       "effort": null,
       "thinking": false,
-      "overall": 63.13,
+      "overall": 60.45,
       "tasks": {
         "long_agentic": 43.9,
         "reasoning": 87.7,
-        "coding": 84.4,
+        "coding": 65.6,
         "browser": 0,
         "data_analysis": 79.1,
         "research": 81.7,
-        "design": 70.2
+        "design": 72.9
       },
       "categories": {
         "Long Agentic": 43.9,
         "Reasoning": 87.7,
-        "Coding": 84.4,
+        "Coding": 65.6,
         "Browser": 0,
         "Data Analysis": 79.1,
         "Research": 81.7,
-        "Design": 70.2
+        "Design": 72.9
       },
       "cost": {
         "input_price_per_million": 1,
         "output_price_per_million": 3,
         "cost_per_question": null,
-        "avg_input_tokens": 6078616,
-        "avg_output_tokens": 66690
+        "avg_input_tokens": 7079406,
+        "avg_output_tokens": 67463
       },
       "pricing": {
         "input_per_million": 1,
@@ -9098,31 +8342,31 @@
       "family_id": "google/gemini-4-carbon",
       "effort": null,
       "thinking": false,
-      "overall": 83.33,
+      "overall": 82.15,
       "tasks": {
         "long_agentic": 71.8,
         "reasoning": 90.6,
-        "coding": 91,
+        "coding": 83.3,
         "browser": 80,
         "data_analysis": 86.5,
         "research": 92.5,
-        "design": 80.2
+        "design": 80.8
       },
       "categories": {
         "Long Agentic": 71.8,
         "Reasoning": 90.6,
-        "Coding": 91,
+        "Coding": 83.3,
         "Browser": 80,
         "Data Analysis": 86.5,
         "Research": 92.5,
-        "Design": 80.2
+        "Design": 80.8
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 8651737,
-        "avg_output_tokens": 79895
+        "avg_input_tokens": 10168865,
+        "avg_output_tokens": 82543
       },
       "pricing": {
         "input_per_million": 4,
@@ -9148,31 +8392,31 @@
       "family_id": "google/gemini-4-hydrogen",
       "effort": null,
       "thinking": false,
-      "overall": 77,
+      "overall": 75.43,
       "tasks": {
         "long_agentic": 61.8,
         "reasoning": 88.6,
-        "coding": 78.5,
+        "coding": 68.6,
         "browser": 77.1,
         "data_analysis": 83.2,
         "research": 86.8,
-        "design": 77.3
+        "design": 77.8
       },
       "categories": {
         "Long Agentic": 61.8,
         "Reasoning": 88.6,
-        "Coding": 78.5,
+        "Coding": 68.6,
         "Browser": 77.1,
         "Data Analysis": 83.2,
         "Research": 86.8,
-        "Design": 77.3
+        "Design": 77.8
       },
       "cost": {
         "input_price_per_million": 1.5,
         "output_price_per_million": 7.5,
         "cost_per_question": null,
-        "avg_input_tokens": 11510831,
-        "avg_output_tokens": 88241
+        "avg_input_tokens": 15030436,
+        "avg_output_tokens": 96262
       },
       "pricing": {
         "input_per_million": 1.5,
@@ -9199,31 +8443,31 @@
       "family_id": "google/gemini-4-neon",
       "effort": null,
       "thinking": false,
-      "overall": 87.44,
+      "overall": 85.69,
       "tasks": {
         "long_agentic": 82.6,
         "reasoning": 89.6,
-        "coding": 89.7,
+        "coding": 79,
         "browser": 95.6,
         "data_analysis": 85.3,
         "research": 94.5,
-        "design": 81.5
+        "design": 81.7
       },
       "categories": {
         "Long Agentic": 82.6,
         "Reasoning": 89.6,
-        "Coding": 89.7,
+        "Coding": 79,
         "Browser": 95.6,
         "Data Analysis": 85.3,
         "Research": 94.5,
-        "Design": 81.5
+        "Design": 81.7
       },
       "cost": {
         "input_price_per_million": 3,
         "output_price_per_million": 15,
         "cost_per_question": null,
-        "avg_input_tokens": 7990324,
-        "avg_output_tokens": 83234
+        "avg_input_tokens": 9790705,
+        "avg_output_tokens": 89282
       },
       "pricing": {
         "input_per_million": 3,
@@ -9250,31 +8494,31 @@
       "family_id": "z-ai/glm-5.4",
       "effort": null,
       "thinking": false,
-      "overall": 68.17,
+      "overall": 66.09,
       "tasks": {
         "long_agentic": 41.3,
         "reasoning": 85.2,
-        "coding": 74.5,
+        "coding": 60.4,
         "browser": 64.5,
         "data_analysis": 72.2,
         "research": 86,
-        "design": 74.2
+        "design": 75.8
       },
       "categories": {
         "Long Agentic": 41.3,
         "Reasoning": 85.2,
-        "Coding": 74.5,
+        "Coding": 60.4,
         "Browser": 64.5,
         "Data Analysis": 72.2,
         "Research": 86,
-        "Design": 74.2
+        "Design": 75.8
       },
       "cost": {
         "input_price_per_million": 1.4,
         "output_price_per_million": 4.4,
         "cost_per_question": null,
-        "avg_input_tokens": 6607953,
-        "avg_output_tokens": 63741
+        "avg_input_tokens": 7345440,
+        "avg_output_tokens": 65702
       },
       "pricing": {
         "input_per_million": 1.4,
@@ -9300,31 +8544,31 @@
       "family_id": "openai/gpt-6.1-terra",
       "effort": null,
       "thinking": false,
-      "overall": 78.57,
+      "overall": 76.87,
       "tasks": {
         "long_agentic": 55.3,
         "reasoning": 88.7,
-        "coding": 89.2,
+        "coding": 77.7,
         "browser": 93.1,
         "data_analysis": 82.3,
         "research": 79.1,
-        "design": 79.7
+        "design": 81
       },
       "categories": {
         "Long Agentic": 55.3,
         "Reasoning": 88.7,
-        "Coding": 89.2,
+        "Coding": 77.7,
         "Browser": 93.1,
         "Data Analysis": 82.3,
         "Research": 79.1,
-        "Design": 79.7
+        "Design": 81
       },
       "cost": {
         "input_price_per_million": 1,
         "output_price_per_million": 5,
         "cost_per_question": null,
-        "avg_input_tokens": 5686313,
-        "avg_output_tokens": 33422
+        "avg_input_tokens": 6839848,
+        "avg_output_tokens": 36201
       },
       "pricing": {
         "input_per_million": 1,
@@ -9345,58 +8589,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "gpt-6.2-astra",
-      "canonical_id": "openai/gpt-6.2-astra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6.2-astra",
-      "effort": null,
-      "thinking": false,
-      "overall": 84.87,
-      "tasks": {
-        "long_agentic": 70.8,
-        "reasoning": 91.6,
-        "coding": 91.9,
-        "browser": 93,
-        "data_analysis": 84.1,
-        "research": 91.5,
-        "design": 82.8
-      },
-      "categories": {
-        "Long Agentic": 70.8,
-        "Reasoning": 91.6,
-        "Coding": 91.9,
-        "Browser": 93,
-        "Data Analysis": 84.1,
-        "Research": 91.5,
-        "Design": 82.8
-      },
-      "cost": {
-        "input_price_per_million": 8,
-        "output_price_per_million": 40,
-        "cost_per_question": null,
-        "avg_input_tokens": 3858280,
-        "avg_output_tokens": 25305
-      },
-      "pricing": {
-        "input_per_million": 8,
-        "output_per_million": 40,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6.2-astra",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "gpt-6.2-sol",
       "canonical_id": "openai/gpt-6.2-sol",
       "alias_method": "exact",
@@ -9405,31 +8597,31 @@
       "family_id": "openai/gpt-6.2-sol",
       "effort": null,
       "thinking": false,
-      "overall": 80.31,
+      "overall": 79.96,
       "tasks": {
         "long_agentic": 63.6,
         "reasoning": 90.6,
-        "coding": 83.7,
+        "coding": 77.8,
         "browser": 88.2,
         "data_analysis": 81.1,
         "research": 90.1,
-        "design": 80
+        "design": 83.8
       },
       "categories": {
         "Long Agentic": 63.6,
         "Reasoning": 90.6,
-        "Coding": 83.7,
+        "Coding": 77.8,
         "Browser": 88.2,
         "Data Analysis": 81.1,
         "Research": 90.1,
-        "Design": 80
+        "Design": 83.8
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 4265249,
-        "avg_output_tokens": 23121
+        "avg_input_tokens": 5091677,
+        "avg_output_tokens": 29177
       },
       "pricing": {
         "input_per_million": 2,
@@ -9457,31 +8649,31 @@
       "family_id": "thinkingmachines/inkling-2-mini",
       "effort": null,
       "thinking": false,
-      "overall": 54.93,
+      "overall": 52.9,
       "tasks": {
         "long_agentic": 18.9,
         "reasoning": 78.9,
-        "coding": 59,
+        "coding": 46.4,
         "browser": 35.7,
         "data_analysis": 71.6,
         "research": 71.8,
-        "design": 73.4
+        "design": 73.8
       },
       "categories": {
         "Long Agentic": 18.9,
         "Reasoning": 78.9,
-        "Coding": 59,
+        "Coding": 46.4,
         "Browser": 35.7,
         "Data Analysis": 71.6,
         "Research": 71.8,
-        "Design": 73.4
+        "Design": 73.8
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 7079270,
-        "avg_output_tokens": 64091
+        "avg_input_tokens": 7972580,
+        "avg_output_tokens": 66704
       },
       "pricing": {
         "input_per_million": 0.075,
@@ -9510,31 +8702,31 @@
       "family_id": "thinkingmachines/inkling-2-small",
       "effort": null,
       "thinking": false,
-      "overall": 62.82,
+      "overall": 61.34,
       "tasks": {
         "long_agentic": 28.8,
         "reasoning": 87.1,
-        "coding": 78.9,
+        "coding": 69.8,
         "browser": 37.1,
         "data_analysis": 78.2,
         "research": 88.5,
-        "design": 65.7
+        "design": 65.9
       },
       "categories": {
         "Long Agentic": 28.8,
         "Reasoning": 87.1,
-        "Coding": 78.9,
+        "Coding": 69.8,
         "Browser": 37.1,
         "Data Analysis": 78.2,
         "Research": 88.5,
-        "Design": 65.7
+        "Design": 65.9
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1,
         "cost_per_question": null,
-        "avg_input_tokens": 6569683,
-        "avg_output_tokens": 59431
+        "avg_input_tokens": 8250466,
+        "avg_output_tokens": 63791
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -9562,34 +8754,34 @@
       "family_id": "moonshotai/kimi-k3.1-pro",
       "effort": null,
       "thinking": false,
-      "overall": 68.65,
+      "overall": 66.28,
       "tasks": {
         "long_agentic": 38.7,
         "reasoning": 91.1,
-        "coding": 67.8,
+        "coding": 51,
         "browser": 75.9,
         "data_analysis": 79.1,
         "research": 82.1,
-        "design": 73.7
+        "design": 76.3
       },
       "categories": {
         "Long Agentic": 38.7,
         "Reasoning": 91.1,
-        "Coding": 67.8,
+        "Coding": 51,
         "Browser": 75.9,
         "Data Analysis": 79.1,
         "Research": 82.1,
-        "Design": 73.7
+        "Design": 76.3
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 4565574,
-        "avg_output_tokens": 32595
+        "avg_input_tokens": 4821527,
+        "avg_output_tokens": 32614
       },
       "pricing": {
-        "input_per_million": 0.21,
+        "input_per_million": 0.207,
         "output_per_million": 8.1,
         "source": "openrouter"
       },
@@ -9613,31 +8805,31 @@
       "family_id": "minimax/minimax-m4",
       "effort": null,
       "thinking": false,
-      "overall": 72.96,
+      "overall": 69.89,
       "tasks": {
         "long_agentic": 50.9,
         "reasoning": 85.8,
-        "coding": 79.3,
+        "coding": 60.2,
         "browser": 68.5,
         "data_analysis": 78.8,
         "research": 86.8,
-        "design": 77.3
+        "design": 78
       },
       "categories": {
         "Long Agentic": 50.9,
         "Reasoning": 85.8,
-        "Coding": 79.3,
+        "Coding": 60.2,
         "Browser": 68.5,
         "Data Analysis": 78.8,
         "Research": 86.8,
-        "Design": 77.3
+        "Design": 78
       },
       "cost": {
         "input_price_per_million": 0.8,
         "output_price_per_million": 3.1,
         "cost_per_question": null,
-        "avg_input_tokens": 5876384,
-        "avg_output_tokens": 59873
+        "avg_input_tokens": 6739562,
+        "avg_output_tokens": 64207
       },
       "pricing": {
         "input_per_million": 0.8,
@@ -9665,31 +8857,31 @@
       "family_id": "mistralai/mistral-large-4-0",
       "effort": null,
       "thinking": false,
-      "overall": 60.27,
+      "overall": 57.01,
       "tasks": {
         "long_agentic": 24.7,
         "reasoning": 85.2,
-        "coding": 79.4,
+        "coding": 56,
         "browser": 17.4,
         "data_analysis": 76.6,
         "research": 80.3,
-        "design": 76.3
+        "design": 80.1
       },
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 85.2,
-        "Coding": 79.4,
+        "Coding": 56,
         "Browser": 17.4,
         "Data Analysis": 76.6,
         "Research": 80.3,
-        "Design": 76.3
+        "Design": 80.1
       },
       "cost": {
         "input_price_per_million": 0.7,
         "output_price_per_million": 2.1,
         "cost_per_question": null,
-        "avg_input_tokens": 4246242,
-        "avg_output_tokens": 52339
+        "avg_input_tokens": 4748553,
+        "avg_output_tokens": 53577
       },
       "pricing": {
         "input_per_million": 0.7,
@@ -9714,31 +8906,31 @@
       "family_id": "nemotron-super-vl-3-5-nvfp4",
       "effort": null,
       "thinking": false,
-      "overall": 42.27,
+      "overall": 39.28,
       "tasks": {
         "long_agentic": 11,
         "reasoning": 71.7,
-        "coding": 34.8,
+        "coding": 16.7,
         "browser": 18,
         "data_analysis": 65.7,
         "research": 67.4,
-        "design": 55.6
+        "design": 55.8
       },
       "categories": {
         "Long Agentic": 11,
         "Reasoning": 71.7,
-        "Coding": 34.8,
+        "Coding": 16.7,
         "Browser": 18,
         "Data Analysis": 65.7,
         "Research": 67.4,
-        "Design": 55.6
+        "Design": 55.8
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 2609463,
-        "avg_output_tokens": 41796
+        "avg_input_tokens": 2817117,
+        "avg_output_tokens": 43906
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -9759,35 +8951,35 @@
       "family_id": "qwen/qwen4-35b-a3b",
       "effort": null,
       "thinking": false,
-      "overall": 61.13,
+      "overall": 57.36,
       "tasks": {
         "long_agentic": 24.7,
         "reasoning": 75.8,
-        "coding": 77.8,
+        "coding": 53.1,
         "browser": 49.9,
         "data_analysis": 74.2,
         "research": 77.5,
-        "design": 71.1
+        "design": 73.2
       },
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 75.8,
-        "Coding": 77.8,
+        "Coding": 53.1,
         "Browser": 49.9,
         "Data Analysis": 74.2,
         "Research": 77.5,
-        "Design": 71.1
+        "Design": 73.2
       },
       "cost": {
         "input_price_per_million": 0.057,
         "output_price_per_million": 0.339,
         "cost_per_question": null,
-        "avg_input_tokens": 5702320,
-        "avg_output_tokens": 66022
+        "avg_input_tokens": 6611004,
+        "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.024,
-        "output_per_million": 0.144,
+        "input_per_million": 0.02,
+        "output_per_million": 0.15,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9810,31 +9002,31 @@
       "family_id": "qwen/qwen4-max",
       "effort": null,
       "thinking": false,
-      "overall": 73.06,
+      "overall": 69.33,
       "tasks": {
         "long_agentic": 46.6,
         "reasoning": 92.2,
-        "coding": 69.8,
+        "coding": 47.1,
         "browser": 80.7,
         "data_analysis": 83.4,
         "research": 84.7,
-        "design": 79.1
+        "design": 79.4
       },
       "categories": {
         "Long Agentic": 46.6,
         "Reasoning": 92.2,
-        "Coding": 69.8,
+        "Coding": 47.1,
         "Browser": 80.7,
         "Data Analysis": 83.4,
         "Research": 84.7,
-        "Design": 79.1
+        "Design": 79.4
       },
       "cost": {
         "input_price_per_million": 1.413,
         "output_price_per_million": 4.24,
         "cost_per_question": null,
-        "avg_input_tokens": 4370355,
-        "avg_output_tokens": 55254
+        "avg_input_tokens": 4998503,
+        "avg_output_tokens": 57981
       },
       "pricing": {
         "input_per_million": 1.425,
@@ -9853,51 +9045,6 @@
       "on_livebench": true
     },
     {
-      "benchmark_name": "smaug-nemotron-3.5-nvfp4",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "other",
-      "family_id": "smaug-nemotron-3-5-nvfp4",
-      "effort": null,
-      "thinking": false,
-      "overall": 47.04,
-      "tasks": {
-        "long_agentic": 11.3,
-        "reasoning": 75.1,
-        "coding": 51.5,
-        "browser": 25.6,
-        "data_analysis": 65.1,
-        "research": 66.8,
-        "design": 60.6
-      },
-      "categories": {
-        "Long Agentic": 11.3,
-        "Reasoning": 75.1,
-        "Coding": 51.5,
-        "Browser": 25.6,
-        "Data Analysis": 65.1,
-        "Research": 66.8,
-        "Design": 60.6
-      },
-      "cost": {
-        "input_price_per_million": 0.15,
-        "output_price_per_million": 0.5,
-        "cost_per_question": null,
-        "avg_input_tokens": 3105230,
-        "avg_output_tokens": 48887
-      },
-      "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.5,
-        "source": "livebench"
-      },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:smaugnemotron35nvfp4",
-      "on_livebench": true
-    },
-    {
       "benchmark_name": "muse-ember-1.1",
       "canonical_id": "meta/muse-ember-1.1",
       "alias_method": "exact",
@@ -9906,31 +9053,31 @@
       "family_id": "meta/muse-ember-1.1",
       "effort": null,
       "thinking": false,
-      "overall": 69.88,
+      "overall": 66.29,
       "tasks": {
         "long_agentic": 40.1,
         "reasoning": 90.6,
-        "coding": 78.2,
+        "coding": 56.8,
         "browser": 63.7,
         "data_analysis": 80,
         "research": 90.9,
-        "design": 70.8
+        "design": 70.7
       },
       "categories": {
         "Long Agentic": 40.1,
         "Reasoning": 90.6,
-        "Coding": 78.2,
+        "Coding": 56.8,
         "Browser": 63.7,
         "Data Analysis": 80,
         "Research": 90.9,
-        "Design": 70.8
+        "Design": 70.7
       },
       "cost": {
         "input_price_per_million": 0.07,
         "output_price_per_million": 0.35,
         "cost_per_question": null,
-        "avg_input_tokens": 3727511,
-        "avg_output_tokens": 32974
+        "avg_input_tokens": 4285878,
+        "avg_output_tokens": 34916
       },
       "pricing": {
         "input_per_million": 0.07,
@@ -9963,27 +9110,27 @@
       "tasks": {
         "long_agentic": 74.4,
         "reasoning": 90.1,
-        "coding": 89.1,
+        "coding": 88.6,
         "browser": 96.6,
         "data_analysis": 82.9,
         "research": 86.8,
-        "design": 84.3
+        "design": 84.8
       },
       "categories": {
         "Long Agentic": 74.4,
         "Reasoning": 90.1,
-        "Coding": 89.1,
+        "Coding": 88.6,
         "Browser": 96.6,
         "Data Analysis": 82.9,
         "Research": 86.8,
-        "Design": 84.3
+        "Design": 84.8
       },
       "cost": {
         "input_price_per_million": 8,
         "output_price_per_million": 40,
         "cost_per_question": null,
-        "avg_input_tokens": 6044656,
-        "avg_output_tokens": 50353
+        "avg_input_tokens": 7866613,
+        "avg_output_tokens": 73109
       },
       "pricing": {
         "input_per_million": 8,
@@ -10011,35 +9158,35 @@
       "family_id": "deepseek/deepseek-v4.1-flash-1214",
       "effort": null,
       "thinking": false,
-      "overall": 72.56,
+      "overall": 70.24,
       "tasks": {
         "long_agentic": 45.8,
         "reasoning": 91.1,
-        "coding": 81.1,
+        "coding": 67.3,
         "browser": 70.8,
         "data_analysis": 79.4,
         "research": 82.4,
-        "design": 77.4
+        "design": 77.3
       },
       "categories": {
         "Long Agentic": 45.8,
         "Reasoning": 91.1,
-        "Coding": 81.1,
+        "Coding": 67.3,
         "Browser": 70.8,
         "Data Analysis": 79.4,
         "Research": 82.4,
-        "Design": 77.4
+        "Design": 77.3
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1.2,
         "cost_per_question": null,
-        "avg_input_tokens": 8804163,
-        "avg_output_tokens": 82072
+        "avg_input_tokens": 9942139,
+        "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.034,
+        "output_per_million": 0.46,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -10062,6 +9209,37 @@
       "vendor": "anthropic",
       "display_vendor": "anthropic",
       "family_id": "anthropic/claude-fable-5",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 10,
+        "output_per_million": 50,
+        "source": "openrouter"
+      },
+      "context_length": 1000000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "high",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "claude-fable-5.1",
+      "display_name": "Claude Fable 5.1",
+      "canonical_id": "anthropic/claude-fable-5.1",
+      "model_key": "anthropic/claude-fable-5.1",
+      "alias_method": null,
+      "vendor": "anthropic",
+      "display_vendor": "anthropic",
+      "family_id": "anthropic/claude-fable-5.1",
       "effort": null,
       "thinking": false,
       "overall": null,
@@ -10226,8 +9404,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.66,
-        "output_per_million": 1.98,
+        "input_per_million": 1.32,
+        "output_per_million": 3.96,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -10360,6 +9538,64 @@
       "on_livebench": false
     },
     {
+      "benchmark_name": "gemini-3.8-flash",
+      "display_name": "Gemini 3.8 Flash",
+      "canonical_id": "google/gemini-3.8-flash",
+      "model_key": "google/gemini-3.8-flash",
+      "alias_method": null,
+      "vendor": "google",
+      "display_vendor": "google",
+      "family_id": "google/gemini-3.8-flash",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 0.825,
+        "output_per_million": 4.125,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "gemini-4-argon",
+      "display_name": "Gemini 4 Argon",
+      "canonical_id": "google/gemini-4-argon",
+      "model_key": "google/gemini-4-argon",
+      "alias_method": null,
+      "vendor": "google",
+      "display_vendor": "google",
+      "family_id": "google/gemini-4-argon",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 4,
+        "output_per_million": 20,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
       "benchmark_name": "glm-5.3",
       "display_name": "GLM-5.3",
       "canonical_id": "z-ai/glm-5.3",
@@ -10453,6 +9689,69 @@
       "on_livebench": false
     },
     {
+      "benchmark_name": "gpt-5.6-terra",
+      "display_name": "GPT-5.6 Terra",
+      "canonical_id": "openai/gpt-5.6-terra",
+      "model_key": "openai/gpt-5.6-terra",
+      "alias_method": null,
+      "vendor": "openai",
+      "display_vendor": "openai",
+      "family_id": "openai/gpt-5.6-terra",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 2,
+        "output_per_million": 12,
+        "source": "openrouter"
+      },
+      "context_length": 1050000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "none"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "gpt-6-astra",
+      "display_name": "GPT-6 Astra",
+      "canonical_id": "openai/gpt-6-astra",
+      "model_key": "openai/gpt-6-astra",
+      "alias_method": null,
+      "vendor": "openai",
+      "display_vendor": "openai",
+      "family_id": "openai/gpt-6-astra",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 10,
+        "output_per_million": 50,
+        "source": "openrouter"
+      },
+      "context_length": 1050000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
       "benchmark_name": "gpt-6-sol",
       "display_name": "GPT-6 Sol",
       "canonical_id": "openai/gpt-6-sol",
@@ -10480,6 +9779,68 @@
         "medium",
         "low",
         "none"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "gpt-6.1-sol",
+      "display_name": "GPT-6.1 Sol",
+      "canonical_id": "openai/gpt-6.1-sol",
+      "model_key": "openai/gpt-6.1-sol",
+      "alias_method": null,
+      "vendor": "openai",
+      "display_vendor": "openai",
+      "family_id": "openai/gpt-6.1-sol",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 2,
+        "output_per_million": 10,
+        "source": "openrouter"
+      },
+      "context_length": 1050000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "gpt-6.2-astra",
+      "display_name": "GPT-6.2 Astra",
+      "canonical_id": "openai/gpt-6.2-astra",
+      "model_key": "openai/gpt-6.2-astra",
+      "alias_method": null,
+      "vendor": "openai",
+      "display_vendor": "openai",
+      "family_id": "openai/gpt-6.2-astra",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 8,
+        "output_per_million": 40,
+        "source": "openrouter"
+      },
+      "context_length": 1050000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
       ],
       "default_effort": "medium",
       "on_livebench": false
@@ -10514,6 +9875,68 @@
       "on_livebench": false
     },
     {
+      "benchmark_name": "grok-4.6",
+      "display_name": "Grok 4.6",
+      "canonical_id": "x-ai/grok-4.6",
+      "model_key": "x-ai/grok-4.6",
+      "alias_method": null,
+      "vendor": "xai",
+      "display_vendor": "xai",
+      "family_id": "x-ai/grok-4.6",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 2,
+        "output_per_million": 6,
+        "source": "openrouter"
+      },
+      "context_length": 500000,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "high",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "inkling",
+      "display_name": "Inkling",
+      "canonical_id": "thinkingmachines/inkling",
+      "model_key": "thinkingmachines/inkling",
+      "alias_method": null,
+      "vendor": "other",
+      "display_vendor": "other",
+      "family_id": "thinkingmachines/inkling",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 1.2,
+        "output_per_million": 5,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "high",
+        "medium",
+        "low",
+        "minimal",
+        "none"
+      ],
+      "default_effort": "high",
+      "on_livebench": false
+    },
+    {
       "benchmark_name": "inkling-small",
       "display_name": "Inkling Small",
       "canonical_id": "thinkingmachines/inkling-small",
@@ -10543,6 +9966,36 @@
         "none"
       ],
       "default_effort": "high",
+      "on_livebench": false
+    },
+    {
+      "benchmark_name": "kimi-k3",
+      "display_name": "Kimi K3",
+      "canonical_id": "moonshotai/kimi-k3",
+      "model_key": "moonshotai/kimi-k3",
+      "alias_method": null,
+      "vendor": "moonshot",
+      "display_vendor": "moonshot",
+      "family_id": "moonshotai/kimi-k3",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 0.192,
+        "output_per_million": 15.9,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max",
       "on_livebench": false
     },
     {
@@ -10665,6 +10118,36 @@
       "on_livebench": false
     },
     {
+      "benchmark_name": "muse-spark-open",
+      "display_name": "Muse Spark Open",
+      "canonical_id": "meta/muse-spark-open",
+      "model_key": "meta/muse-spark-open",
+      "alias_method": null,
+      "vendor": "meta",
+      "display_vendor": "meta",
+      "family_id": "meta/muse-spark-open",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 1.25,
+        "output_per_million": 4.25,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "on_livebench": false
+    },
+    {
       "benchmark_name": "muse-wonder",
       "display_name": "Muse Wonder",
       "canonical_id": "meta/muse-wonder",
@@ -10726,6 +10209,36 @@
       "on_livebench": false
     },
     {
+      "benchmark_name": "qwen3.8-27b",
+      "display_name": "Qwen3.8 27B",
+      "canonical_id": "qwen/qwen3.8-27b",
+      "model_key": "qwen/qwen3.8-27b",
+      "alias_method": null,
+      "vendor": "qwen",
+      "display_vendor": "qwen",
+      "family_id": "qwen/qwen3.8-27b",
+      "effort": null,
+      "thinking": false,
+      "overall": null,
+      "tasks": {},
+      "categories": {},
+      "cost": null,
+      "pricing": {
+        "input_per_million": 0.035,
+        "output_per_million": 1.5,
+        "source": "openrouter"
+      },
+      "context_length": 1024000,
+      "supported_efforts": [
+        "xhigh",
+        "medium",
+        "low",
+        "none"
+      ],
+      "default_effort": "xhigh",
+      "on_livebench": false
+    },
+    {
       "benchmark_name": "qwen3.8-flash-next",
       "display_name": "Qwen3.8-Flash-Next",
       "canonical_id": "qwen/qwen3.8-flash-next",
@@ -10780,91 +10293,9 @@
       ],
       "default_effort": "xhigh",
       "on_livebench": false
-    },
-    {
-      "benchmark_name": "step-5",
-      "display_name": "Step 5",
-      "canonical_id": "stepfun/step-5",
-      "model_key": "stepfun/step-5",
-      "alias_method": null,
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "stepfun/step-5",
-      "effort": null,
-      "thinking": false,
-      "overall": null,
-      "tasks": {},
-      "categories": {},
-      "cost": null,
-      "pricing": {
-        "input_per_million": 1,
-        "output_per_million": 2.7,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "max",
-      "on_livebench": false
     }
   ],
   "livebench": [
-    {
-      "benchmark_name": "claude-fable-5.1",
-      "canonical_id": "anthropic/claude-fable-5.1",
-      "alias_method": "exact",
-      "vendor": "anthropic",
-      "display_vendor": "anthropic",
-      "family_id": "anthropic/claude-fable-5.1",
-      "effort": null,
-      "thinking": false,
-      "overall": 83.96,
-      "tasks": {
-        "research": 88.5,
-        "browser": 89.8,
-        "coding": 89.7,
-        "data_analysis": 80.3,
-        "reasoning": 91.7,
-        "long_agentic": 74.2,
-        "design": 81.6
-      },
-      "categories": {
-        "Long Agentic": 74.2,
-        "Reasoning": 91.7,
-        "Coding": 89.7,
-        "Browser": 89.8,
-        "Data Analysis": 80.3,
-        "Research": 88.5,
-        "Design": 81.6
-      },
-      "cost": {
-        "input_price_per_million": 10,
-        "output_price_per_million": 50,
-        "cost_per_question": null,
-        "avg_input_tokens": 5149271,
-        "avg_output_tokens": 52458
-      },
-      "pricing": {
-        "input_per_million": 10,
-        "output_per_million": 50,
-        "source": "openrouter"
-      },
-      "context_length": 1000000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "high",
-      "model_key": "anthropic/claude-fable-5.1"
-    },
     {
       "benchmark_name": "claude-fable-5.2",
       "canonical_id": "anthropic/claude-fable-5.2",
@@ -10874,7 +10305,7 @@
       "family_id": "anthropic/claude-fable-5.2",
       "effort": null,
       "thinking": false,
-      "overall": 84.88,
+      "overall": 85.12,
       "tasks": {
         "long_agentic": 82.9,
         "reasoning": 88.8,
@@ -10882,7 +10313,7 @@
         "browser": 86.9,
         "data_analysis": 81.5,
         "research": 94.5,
-        "design": 85.1
+        "design": 86.5
       },
       "categories": {
         "Long Agentic": 82.9,
@@ -10891,14 +10322,14 @@
         "Browser": 86.9,
         "Data Analysis": 81.5,
         "Research": 94.5,
-        "Design": 85.1
+        "Design": 86.5
       },
       "cost": {
         "input_price_per_million": 8,
         "output_price_per_million": 40,
         "cost_per_question": null,
-        "avg_input_tokens": 7417350,
-        "avg_output_tokens": 89147
+        "avg_input_tokens": 9196427,
+        "avg_output_tokens": 100396
       },
       "pricing": {
         "input_per_million": 8,
@@ -10925,31 +10356,31 @@
       "family_id": "anthropic/claude-haiku-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 68.94,
+      "overall": 67.54,
       "tasks": {
         "research": 84.3,
         "browser": 69.5,
-        "coding": 77.6,
+        "coding": 68.8,
         "data_analysis": 53.1,
         "reasoning": 82.4,
         "long_agentic": 47.9,
-        "design": 79.3
+        "design": 79.7
       },
       "categories": {
         "Long Agentic": 47.9,
         "Reasoning": 82.4,
-        "Coding": 77.6,
+        "Coding": 68.8,
         "Browser": 69.5,
         "Data Analysis": 53.1,
         "Research": 84.3,
-        "Design": 79.3
+        "Design": 79.7
       },
       "cost": {
         "input_price_per_million": 0.1,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 8997262,
-        "avg_output_tokens": 165503
+        "avg_input_tokens": 11391243,
+        "avg_output_tokens": 170385
       },
       "pricing": {
         "input_per_million": 0.1,
@@ -10977,31 +10408,31 @@
       "family_id": "anthropic/claude-opus-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 83.44,
+      "overall": 82.34,
       "tasks": {
         "research": 88.9,
         "browser": 88.4,
-        "coding": 87.1,
+        "coding": 79.3,
         "data_analysis": 80.3,
         "reasoning": 92.2,
         "long_agentic": 72.8,
-        "design": 83.3
+        "design": 84.5
       },
       "categories": {
         "Long Agentic": 72.8,
         "Reasoning": 92.2,
-        "Coding": 87.1,
+        "Coding": 79.3,
         "Browser": 88.4,
         "Data Analysis": 80.3,
         "Research": 88.9,
-        "Design": 83.3
+        "Design": 84.5
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 8716791,
-        "avg_output_tokens": 106235
+        "avg_input_tokens": 9691983,
+        "avg_output_tokens": 108802
       },
       "pricing": {
         "input_per_million": 4,
@@ -11028,11 +10459,11 @@
       "family_id": "anthropic/claude-sonnet-5.5",
       "effort": null,
       "thinking": false,
-      "overall": 76.79,
+      "overall": 75.38,
       "tasks": {
         "research": 88,
         "browser": 89.3,
-        "coding": 77.2,
+        "coding": 68.7,
         "data_analysis": 59.5,
         "reasoning": 91.6,
         "long_agentic": 62.5,
@@ -11041,7 +10472,7 @@
       "categories": {
         "Long Agentic": 62.5,
         "Reasoning": 91.6,
-        "Coding": 77.2,
+        "Coding": 68.7,
         "Browser": 89.3,
         "Data Analysis": 59.5,
         "Research": 88,
@@ -11051,8 +10482,8 @@
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 13046624,
-        "avg_output_tokens": 163554
+        "avg_input_tokens": 15184218,
+        "avg_output_tokens": 175396
       },
       "pricing": {
         "input_per_million": 2,
@@ -11079,31 +10510,31 @@
       "family_id": "deepseek/deepseek-v4.1-flash-1017",
       "effort": null,
       "thinking": false,
-      "overall": 70.26,
+      "overall": 67.61,
       "tasks": {
         "research": 78.6,
         "browser": 67.2,
-        "coding": 80.4,
+        "coding": 64.1,
         "data_analysis": 79.5,
         "reasoning": 89.1,
         "long_agentic": 38.8,
-        "design": 79.8
+        "design": 80.2
       },
       "categories": {
         "Long Agentic": 38.8,
         "Reasoning": 89.1,
-        "Coding": 80.4,
+        "Coding": 64.1,
         "Browser": 67.2,
         "Data Analysis": 79.5,
         "Research": 78.6,
-        "Design": 79.8
+        "Design": 80.2
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1.2,
         "cost_per_question": null,
-        "avg_input_tokens": 9428630,
-        "avg_output_tokens": 87676
+        "avg_input_tokens": 11427751,
+        "avg_output_tokens": 91985
       },
       "pricing": {
         "input_per_million": 0.045,
@@ -11129,35 +10560,35 @@
       "family_id": "deepseek/deepseek-v4.1-flash-1214",
       "effort": null,
       "thinking": false,
-      "overall": 72.56,
+      "overall": 70.24,
       "tasks": {
         "long_agentic": 45.8,
         "reasoning": 91.1,
-        "coding": 81.1,
+        "coding": 67.3,
         "browser": 70.8,
         "data_analysis": 79.4,
         "research": 82.4,
-        "design": 77.4
+        "design": 77.3
       },
       "categories": {
         "Long Agentic": 45.8,
         "Reasoning": 91.1,
-        "Coding": 81.1,
+        "Coding": 67.3,
         "Browser": 70.8,
         "Data Analysis": 79.4,
         "Research": 82.4,
-        "Design": 77.4
+        "Design": 77.3
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1.2,
         "cost_per_question": null,
-        "avg_input_tokens": 8804163,
-        "avg_output_tokens": 82072
+        "avg_input_tokens": 9942139,
+        "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.034,
+        "output_per_million": 0.46,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11179,31 +10610,31 @@
       "family_id": "amazon/ergo-1.0",
       "effort": null,
       "thinking": false,
-      "overall": 63.13,
+      "overall": 60.45,
       "tasks": {
         "long_agentic": 43.9,
         "reasoning": 87.7,
-        "coding": 84.4,
+        "coding": 65.6,
         "browser": 0,
         "data_analysis": 79.1,
         "research": 81.7,
-        "design": 70.2
+        "design": 72.9
       },
       "categories": {
         "Long Agentic": 43.9,
         "Reasoning": 87.7,
-        "Coding": 84.4,
+        "Coding": 65.6,
         "Browser": 0,
         "Data Analysis": 79.1,
         "Research": 81.7,
-        "Design": 70.2
+        "Design": 72.9
       },
       "cost": {
         "input_price_per_million": 1,
         "output_price_per_million": 3,
         "cost_per_question": null,
-        "avg_input_tokens": 6078616,
-        "avg_output_tokens": 66690
+        "avg_input_tokens": 7079406,
+        "avg_output_tokens": 67463
       },
       "pricing": {
         "input_per_million": 1,
@@ -11216,104 +10647,6 @@
       "model_key": "amazon/ergo-1.0"
     },
     {
-      "benchmark_name": "gemini-3.8-flash",
-      "canonical_id": "google/gemini-3.8-flash",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemini-3.8-flash",
-      "effort": null,
-      "thinking": false,
-      "overall": 57.26,
-      "tasks": {
-        "research": 79.4,
-        "browser": 45.1,
-        "coding": 73.3,
-        "data_analysis": 54,
-        "reasoning": 89.3,
-        "long_agentic": 16.5,
-        "design": 69.7
-      },
-      "categories": {
-        "Long Agentic": 16.5,
-        "Reasoning": 89.3,
-        "Coding": 73.3,
-        "Browser": 45.1,
-        "Data Analysis": 54,
-        "Research": 79.4,
-        "Design": 69.7
-      },
-      "cost": {
-        "input_price_per_million": 0.75,
-        "output_price_per_million": 3.75,
-        "cost_per_question": null,
-        "avg_input_tokens": 7448652,
-        "avg_output_tokens": 87397
-      },
-      "pricing": {
-        "input_per_million": 0.825,
-        "output_per_million": 4.125,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "google/gemini-3.8-flash"
-    },
-    {
-      "benchmark_name": "gemini-4-argon",
-      "canonical_id": "google/gemini-4-argon",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemini-4-argon",
-      "effort": null,
-      "thinking": false,
-      "overall": 77.69,
-      "tasks": {
-        "research": 86.8,
-        "browser": 82.8,
-        "coding": 85.7,
-        "data_analysis": 85.2,
-        "reasoning": 95.1,
-        "long_agentic": 58.5,
-        "design": 69.2
-      },
-      "categories": {
-        "Long Agentic": 58.5,
-        "Reasoning": 95.1,
-        "Coding": 85.7,
-        "Browser": 82.8,
-        "Data Analysis": 85.2,
-        "Research": 86.8,
-        "Design": 69.2
-      },
-      "cost": {
-        "input_price_per_million": 4,
-        "output_price_per_million": 20,
-        "cost_per_question": null,
-        "avg_input_tokens": 6244559,
-        "avg_output_tokens": 85082
-      },
-      "pricing": {
-        "input_per_million": 4,
-        "output_per_million": 20,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "google/gemini-4-argon"
-    },
-    {
       "benchmark_name": "gemini-4-carbon",
       "canonical_id": "google/gemini-4-carbon",
       "alias_method": "exact",
@@ -11322,31 +10655,31 @@
       "family_id": "google/gemini-4-carbon",
       "effort": null,
       "thinking": false,
-      "overall": 83.33,
+      "overall": 82.15,
       "tasks": {
         "long_agentic": 71.8,
         "reasoning": 90.6,
-        "coding": 91,
+        "coding": 83.3,
         "browser": 80,
         "data_analysis": 86.5,
         "research": 92.5,
-        "design": 80.2
+        "design": 80.8
       },
       "categories": {
         "Long Agentic": 71.8,
         "Reasoning": 90.6,
-        "Coding": 91,
+        "Coding": 83.3,
         "Browser": 80,
         "Data Analysis": 86.5,
         "Research": 92.5,
-        "Design": 80.2
+        "Design": 80.8
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 8651737,
-        "avg_output_tokens": 79895
+        "avg_input_tokens": 10168865,
+        "avg_output_tokens": 82543
       },
       "pricing": {
         "input_per_million": 4,
@@ -11371,31 +10704,31 @@
       "family_id": "google/gemini-4-hydrogen",
       "effort": null,
       "thinking": false,
-      "overall": 77,
+      "overall": 75.43,
       "tasks": {
         "long_agentic": 61.8,
         "reasoning": 88.6,
-        "coding": 78.5,
+        "coding": 68.6,
         "browser": 77.1,
         "data_analysis": 83.2,
         "research": 86.8,
-        "design": 77.3
+        "design": 77.8
       },
       "categories": {
         "Long Agentic": 61.8,
         "Reasoning": 88.6,
-        "Coding": 78.5,
+        "Coding": 68.6,
         "Browser": 77.1,
         "Data Analysis": 83.2,
         "Research": 86.8,
-        "Design": 77.3
+        "Design": 77.8
       },
       "cost": {
         "input_price_per_million": 1.5,
         "output_price_per_million": 7.5,
         "cost_per_question": null,
-        "avg_input_tokens": 11510831,
-        "avg_output_tokens": 88241
+        "avg_input_tokens": 15030436,
+        "avg_output_tokens": 96262
       },
       "pricing": {
         "input_per_million": 1.5,
@@ -11421,31 +10754,31 @@
       "family_id": "google/gemini-4-neon",
       "effort": null,
       "thinking": false,
-      "overall": 87.44,
+      "overall": 85.69,
       "tasks": {
         "long_agentic": 82.6,
         "reasoning": 89.6,
-        "coding": 89.7,
+        "coding": 79,
         "browser": 95.6,
         "data_analysis": 85.3,
         "research": 94.5,
-        "design": 81.5
+        "design": 81.7
       },
       "categories": {
         "Long Agentic": 82.6,
         "Reasoning": 89.6,
-        "Coding": 89.7,
+        "Coding": 79,
         "Browser": 95.6,
         "Data Analysis": 85.3,
         "Research": 94.5,
-        "Design": 81.5
+        "Design": 81.7
       },
       "cost": {
         "input_price_per_million": 3,
         "output_price_per_million": 15,
         "cost_per_question": null,
-        "avg_input_tokens": 7990324,
-        "avg_output_tokens": 83234
+        "avg_input_tokens": 9790705,
+        "avg_output_tokens": 89282
       },
       "pricing": {
         "input_per_million": 3,
@@ -11463,51 +10796,6 @@
       "model_key": "google/gemini-4-neon"
     },
     {
-      "benchmark_name": "gemma-4-31b",
-      "canonical_id": "google/gemma-4-31b-it",
-      "alias_method": "exact",
-      "vendor": "google",
-      "display_vendor": "google",
-      "family_id": "google/gemma-4-31b-it",
-      "effort": null,
-      "thinking": false,
-      "overall": 32.43,
-      "tasks": {
-        "research": 38.1,
-        "browser": 0,
-        "coding": 20.3,
-        "data_analysis": 53.3,
-        "reasoning": 68.3,
-        "long_agentic": 8.5,
-        "design": 56.5
-      },
-      "categories": {
-        "Long Agentic": 8.5,
-        "Reasoning": 68.3,
-        "Coding": 20.3,
-        "Browser": 0,
-        "Data Analysis": 53.3,
-        "Research": 38.1,
-        "Design": 56.5
-      },
-      "cost": {
-        "input_price_per_million": 0.14,
-        "output_price_per_million": 0.4,
-        "cost_per_question": null,
-        "avg_input_tokens": 955443,
-        "avg_output_tokens": 30325
-      },
-      "pricing": {
-        "input_per_million": 0.2,
-        "output_per_million": 0.4,
-        "source": "openrouter"
-      },
-      "context_length": 262144,
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "google/gemma-4-31b-it"
-    },
-    {
       "benchmark_name": "glm-5.3-flash",
       "canonical_id": "z-ai/glm-5.3-flash",
       "alias_method": "exact",
@@ -11516,11 +10804,11 @@
       "family_id": "z-ai/glm-5.3-flash",
       "effort": null,
       "thinking": false,
-      "overall": 60.67,
+      "overall": 59.42,
       "tasks": {
         "research": 73.9,
         "browser": 59.8,
-        "coding": 70.9,
+        "coding": 63.4,
         "data_analysis": 76.4,
         "reasoning": 77.6,
         "long_agentic": 20.7,
@@ -11529,7 +10817,7 @@
       "categories": {
         "Long Agentic": 20.7,
         "Reasoning": 77.6,
-        "Coding": 70.9,
+        "Coding": 63.4,
         "Browser": 59.8,
         "Data Analysis": 76.4,
         "Research": 73.9,
@@ -11565,31 +10853,31 @@
       "family_id": "z-ai/glm-5.4",
       "effort": null,
       "thinking": false,
-      "overall": 68.17,
+      "overall": 66.09,
       "tasks": {
         "long_agentic": 41.3,
         "reasoning": 85.2,
-        "coding": 74.5,
+        "coding": 60.4,
         "browser": 64.5,
         "data_analysis": 72.2,
         "research": 86,
-        "design": 74.2
+        "design": 75.8
       },
       "categories": {
         "Long Agentic": 41.3,
         "Reasoning": 85.2,
-        "Coding": 74.5,
+        "Coding": 60.4,
         "Browser": 64.5,
         "Data Analysis": 72.2,
         "Research": 86,
-        "Design": 74.2
+        "Design": 75.8
       },
       "cost": {
         "input_price_per_million": 1.4,
         "output_price_per_million": 4.4,
         "cost_per_question": null,
-        "avg_input_tokens": 6607953,
-        "avg_output_tokens": 63741
+        "avg_input_tokens": 7345440,
+        "avg_output_tokens": 65702
       },
       "pricing": {
         "input_per_million": 1.4,
@@ -11606,109 +10894,6 @@
       "model_key": "z-ai/glm-5.4"
     },
     {
-      "benchmark_name": "gpt-5.6-terra",
-      "canonical_id": "openai/gpt-5.6-terra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-5.6-terra",
-      "effort": null,
-      "thinking": false,
-      "overall": 67.15,
-      "tasks": {
-        "research": 79.7,
-        "browser": 70.3,
-        "coding": 84.2,
-        "data_analysis": 79.3,
-        "reasoning": 90.6,
-        "long_agentic": 25.9,
-        "design": 70.9
-      },
-      "categories": {
-        "Long Agentic": 25.9,
-        "Reasoning": 90.6,
-        "Coding": 84.2,
-        "Browser": 70.3,
-        "Data Analysis": 79.3,
-        "Research": 79.7,
-        "Design": 70.9
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 12,
-        "cost_per_question": null,
-        "avg_input_tokens": 4461950,
-        "avg_output_tokens": 44309
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 12,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "none"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-5.6-terra"
-    },
-    {
-      "benchmark_name": "gpt-6-astra",
-      "canonical_id": "openai/gpt-6-astra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6-astra",
-      "effort": null,
-      "thinking": false,
-      "overall": 84.25,
-      "tasks": {
-        "research": 90.6,
-        "browser": 91.3,
-        "coding": 87.5,
-        "data_analysis": 83,
-        "reasoning": 92.7,
-        "long_agentic": 74.7,
-        "design": 80
-      },
-      "categories": {
-        "Long Agentic": 74.7,
-        "Reasoning": 92.7,
-        "Coding": 87.5,
-        "Browser": 91.3,
-        "Data Analysis": 83,
-        "Research": 90.6,
-        "Design": 80
-      },
-      "cost": {
-        "input_price_per_million": 10,
-        "output_price_per_million": 50,
-        "cost_per_question": null,
-        "avg_input_tokens": 2762821,
-        "avg_output_tokens": 25603
-      },
-      "pricing": {
-        "input_per_million": 10,
-        "output_per_million": 50,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6-astra"
-    },
-    {
       "benchmark_name": "gpt-6-luna",
       "canonical_id": "openai/gpt-6-luna",
       "alias_method": "exact",
@@ -11717,11 +10902,11 @@
       "family_id": "openai/gpt-6-luna",
       "effort": null,
       "thinking": false,
-      "overall": 60.42,
+      "overall": 58.3,
       "tasks": {
         "research": 48.5,
         "browser": 70.3,
-        "coding": 70.8,
+        "coding": 58.1,
         "data_analysis": 73.4,
         "reasoning": 81.8,
         "long_agentic": 24.7,
@@ -11730,7 +10915,7 @@
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 81.8,
-        "Coding": 70.8,
+        "Coding": 58.1,
         "Browser": 70.3,
         "Data Analysis": 73.4,
         "Research": 48.5,
@@ -11740,8 +10925,8 @@
         "input_price_per_million": 0.1,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 5982822,
-        "avg_output_tokens": 91461
+        "avg_input_tokens": 6187928,
+        "avg_output_tokens": 88683
       },
       "pricing": {
         "input_per_million": 0.1,
@@ -11761,57 +10946,6 @@
       "model_key": "openai/gpt-6-luna"
     },
     {
-      "benchmark_name": "gpt-6.1-sol",
-      "canonical_id": "openai/gpt-6.1-sol",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6.1-sol",
-      "effort": null,
-      "thinking": false,
-      "overall": 81.17,
-      "tasks": {
-        "research": 90,
-        "browser": 93.3,
-        "coding": 82.1,
-        "data_analysis": 82.7,
-        "reasoning": 92.6,
-        "long_agentic": 64.7,
-        "design": 79.6
-      },
-      "categories": {
-        "Long Agentic": 64.7,
-        "Reasoning": 92.6,
-        "Coding": 82.1,
-        "Browser": 93.3,
-        "Data Analysis": 82.7,
-        "Research": 90,
-        "Design": 79.6
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 10,
-        "cost_per_question": null,
-        "avg_input_tokens": 3229066,
-        "avg_output_tokens": 23537
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 10,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6.1-sol"
-    },
-    {
       "benchmark_name": "gpt-6.1-terra",
       "canonical_id": "openai/gpt-6.1-terra",
       "alias_method": "exact",
@@ -11820,31 +10954,31 @@
       "family_id": "openai/gpt-6.1-terra",
       "effort": null,
       "thinking": false,
-      "overall": 78.57,
+      "overall": 76.87,
       "tasks": {
         "long_agentic": 55.3,
         "reasoning": 88.7,
-        "coding": 89.2,
+        "coding": 77.7,
         "browser": 93.1,
         "data_analysis": 82.3,
         "research": 79.1,
-        "design": 79.7
+        "design": 81
       },
       "categories": {
         "Long Agentic": 55.3,
         "Reasoning": 88.7,
-        "Coding": 89.2,
+        "Coding": 77.7,
         "Browser": 93.1,
         "Data Analysis": 82.3,
         "Research": 79.1,
-        "Design": 79.7
+        "Design": 81
       },
       "cost": {
         "input_price_per_million": 1,
         "output_price_per_million": 5,
         "cost_per_question": null,
-        "avg_input_tokens": 5686313,
-        "avg_output_tokens": 33422
+        "avg_input_tokens": 6839848,
+        "avg_output_tokens": 36201
       },
       "pricing": {
         "input_per_million": 1,
@@ -11864,57 +10998,6 @@
       "model_key": "openai/gpt-6.1-terra"
     },
     {
-      "benchmark_name": "gpt-6.2-astra",
-      "canonical_id": "openai/gpt-6.2-astra",
-      "alias_method": "exact",
-      "vendor": "openai",
-      "display_vendor": "openai",
-      "family_id": "openai/gpt-6.2-astra",
-      "effort": null,
-      "thinking": false,
-      "overall": 84.87,
-      "tasks": {
-        "long_agentic": 70.8,
-        "reasoning": 91.6,
-        "coding": 91.9,
-        "browser": 93,
-        "data_analysis": 84.1,
-        "research": 91.5,
-        "design": 82.8
-      },
-      "categories": {
-        "Long Agentic": 70.8,
-        "Reasoning": 91.6,
-        "Coding": 91.9,
-        "Browser": 93,
-        "Data Analysis": 84.1,
-        "Research": 91.5,
-        "Design": 82.8
-      },
-      "cost": {
-        "input_price_per_million": 8,
-        "output_price_per_million": 40,
-        "cost_per_question": null,
-        "avg_input_tokens": 3858280,
-        "avg_output_tokens": 25305
-      },
-      "pricing": {
-        "input_per_million": 8,
-        "output_per_million": 40,
-        "source": "openrouter"
-      },
-      "context_length": 1050000,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "openai/gpt-6.2-astra"
-    },
-    {
       "benchmark_name": "gpt-6.2-sol",
       "canonical_id": "openai/gpt-6.2-sol",
       "alias_method": "exact",
@@ -11923,31 +11006,31 @@
       "family_id": "openai/gpt-6.2-sol",
       "effort": null,
       "thinking": false,
-      "overall": 80.31,
+      "overall": 79.96,
       "tasks": {
         "long_agentic": 63.6,
         "reasoning": 90.6,
-        "coding": 83.7,
+        "coding": 77.8,
         "browser": 88.2,
         "data_analysis": 81.1,
         "research": 90.1,
-        "design": 80
+        "design": 83.8
       },
       "categories": {
         "Long Agentic": 63.6,
         "Reasoning": 90.6,
-        "Coding": 83.7,
+        "Coding": 77.8,
         "Browser": 88.2,
         "Data Analysis": 81.1,
         "Research": 90.1,
-        "Design": 80
+        "Design": 83.8
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 4265249,
-        "avg_output_tokens": 23121
+        "avg_input_tokens": 5091677,
+        "avg_output_tokens": 29177
       },
       "pricing": {
         "input_per_million": 2,
@@ -11978,27 +11061,27 @@
       "tasks": {
         "long_agentic": 74.4,
         "reasoning": 90.1,
-        "coding": 89.1,
+        "coding": 88.6,
         "browser": 96.6,
         "data_analysis": 82.9,
         "research": 86.8,
-        "design": 84.3
+        "design": 84.8
       },
       "categories": {
         "Long Agentic": 74.4,
         "Reasoning": 90.1,
-        "Coding": 89.1,
+        "Coding": 88.6,
         "Browser": 96.6,
         "Data Analysis": 82.9,
         "Research": 86.8,
-        "Design": 84.3
+        "Design": 84.8
       },
       "cost": {
         "input_price_per_million": 8,
         "output_price_per_million": 40,
         "cost_per_question": null,
-        "avg_input_tokens": 6044656,
-        "avg_output_tokens": 50353
+        "avg_input_tokens": 7866613,
+        "avg_output_tokens": 73109
       },
       "pricing": {
         "input_per_million": 8,
@@ -12017,56 +11100,6 @@
       "model_key": "openai/gpt-6.3-astra"
     },
     {
-      "benchmark_name": "grok-4.6",
-      "canonical_id": "x-ai/grok-4.6",
-      "alias_method": "exact",
-      "vendor": "xai",
-      "display_vendor": "xai",
-      "family_id": "x-ai/grok-4.6",
-      "effort": null,
-      "thinking": false,
-      "overall": 63.51,
-      "tasks": {
-        "research": 88.8,
-        "browser": 49.4,
-        "coding": 76.7,
-        "data_analysis": 75.3,
-        "reasoning": 91.2,
-        "long_agentic": 18.7,
-        "design": 76.3
-      },
-      "categories": {
-        "Long Agentic": 18.7,
-        "Reasoning": 91.2,
-        "Coding": 76.7,
-        "Browser": 49.4,
-        "Data Analysis": 75.3,
-        "Research": 88.8,
-        "Design": 76.3
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 6,
-        "cost_per_question": null,
-        "avg_input_tokens": 3410517,
-        "avg_output_tokens": 34611
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 6,
-        "source": "openrouter"
-      },
-      "context_length": 500000,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "high",
-      "model_key": "x-ai/grok-4.6"
-    },
-    {
       "benchmark_name": "grok-4.7",
       "canonical_id": "x-ai/grok-4.7",
       "alias_method": "exact",
@@ -12075,31 +11108,31 @@
       "family_id": "x-ai/grok-4.7",
       "effort": null,
       "thinking": false,
-      "overall": 67.91,
+      "overall": 64.17,
       "tasks": {
         "research": 89.5,
         "browser": 49.3,
-        "coding": 73.1,
+        "coding": 50.3,
         "data_analysis": 76.9,
         "reasoning": 82.7,
         "long_agentic": 45.3,
-        "design": 75
+        "design": 75.4
       },
       "categories": {
         "Long Agentic": 45.3,
         "Reasoning": 82.7,
-        "Coding": 73.1,
+        "Coding": 50.3,
         "Browser": 49.3,
         "Data Analysis": 76.9,
         "Research": 89.5,
-        "Design": 75
+        "Design": 75.4
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 6,
         "cost_per_question": null,
-        "avg_input_tokens": 7292410,
-        "avg_output_tokens": 81300
+        "avg_input_tokens": 9403571,
+        "avg_output_tokens": 86889
       },
       "pricing": {
         "input_per_million": 2,
@@ -12117,58 +11150,6 @@
       "model_key": "x-ai/grok-4.7"
     },
     {
-      "benchmark_name": "inkling",
-      "canonical_id": "thinkingmachines/inkling",
-      "alias_method": "exact",
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "thinkingmachines/inkling",
-      "effort": null,
-      "thinking": false,
-      "overall": 44.32,
-      "tasks": {
-        "research": 60.3,
-        "browser": 12,
-        "coding": 48.7,
-        "data_analysis": 72.8,
-        "reasoning": 78.3,
-        "long_agentic": 9.8,
-        "design": 55.2
-      },
-      "categories": {
-        "Long Agentic": 9.8,
-        "Reasoning": 78.3,
-        "Coding": 48.7,
-        "Browser": 12,
-        "Data Analysis": 72.8,
-        "Research": 60.3,
-        "Design": 55.2
-      },
-      "cost": {
-        "input_price_per_million": 1,
-        "output_price_per_million": 4.05,
-        "cost_per_question": null,
-        "avg_input_tokens": 4467118,
-        "avg_output_tokens": 32751
-      },
-      "pricing": {
-        "input_per_million": 1.2,
-        "output_per_million": 5,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "high",
-        "medium",
-        "low",
-        "minimal",
-        "none"
-      ],
-      "default_effort": "high",
-      "model_key": "thinkingmachines/inkling"
-    },
-    {
       "benchmark_name": "inkling-2-mini",
       "canonical_id": "thinkingmachines/inkling-2-mini",
       "alias_method": "exact",
@@ -12177,31 +11158,31 @@
       "family_id": "thinkingmachines/inkling-2-mini",
       "effort": null,
       "thinking": false,
-      "overall": 54.93,
+      "overall": 52.9,
       "tasks": {
         "long_agentic": 18.9,
         "reasoning": 78.9,
-        "coding": 59,
+        "coding": 46.4,
         "browser": 35.7,
         "data_analysis": 71.6,
         "research": 71.8,
-        "design": 73.4
+        "design": 73.8
       },
       "categories": {
         "Long Agentic": 18.9,
         "Reasoning": 78.9,
-        "Coding": 59,
+        "Coding": 46.4,
         "Browser": 35.7,
         "Data Analysis": 71.6,
         "Research": 71.8,
-        "Design": 73.4
+        "Design": 73.8
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 7079270,
-        "avg_output_tokens": 64091
+        "avg_input_tokens": 7972580,
+        "avg_output_tokens": 66704
       },
       "pricing": {
         "input_per_million": 0.075,
@@ -12229,31 +11210,31 @@
       "family_id": "thinkingmachines/inkling-2-small",
       "effort": null,
       "thinking": false,
-      "overall": 62.82,
+      "overall": 61.34,
       "tasks": {
         "long_agentic": 28.8,
         "reasoning": 87.1,
-        "coding": 78.9,
+        "coding": 69.8,
         "browser": 37.1,
         "data_analysis": 78.2,
         "research": 88.5,
-        "design": 65.7
+        "design": 65.9
       },
       "categories": {
         "Long Agentic": 28.8,
         "Reasoning": 87.1,
-        "Coding": 78.9,
+        "Coding": 69.8,
         "Browser": 37.1,
         "Data Analysis": 78.2,
         "Research": 88.5,
-        "Design": 65.7
+        "Design": 65.9
       },
       "cost": {
         "input_price_per_million": 0.3,
         "output_price_per_million": 1,
         "cost_per_question": null,
-        "avg_input_tokens": 6569683,
-        "avg_output_tokens": 59431
+        "avg_input_tokens": 8250466,
+        "avg_output_tokens": 63791
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -12272,56 +11253,6 @@
       "model_key": "thinkingmachines/inkling-2-small"
     },
     {
-      "benchmark_name": "kimi-k3",
-      "canonical_id": "moonshotai/kimi-k3",
-      "alias_method": "exact",
-      "vendor": "moonshot",
-      "display_vendor": "moonshot",
-      "family_id": "moonshotai/kimi-k3",
-      "effort": null,
-      "thinking": false,
-      "overall": 64.98,
-      "tasks": {
-        "research": 79.8,
-        "browser": 75.2,
-        "coding": 53.1,
-        "data_analysis": 78.7,
-        "reasoning": 90.7,
-        "long_agentic": 36,
-        "design": 72.5
-      },
-      "categories": {
-        "Long Agentic": 36,
-        "Reasoning": 90.7,
-        "Coding": 53.1,
-        "Browser": 75.2,
-        "Data Analysis": 78.7,
-        "Research": 79.8,
-        "Design": 72.5
-      },
-      "cost": {
-        "input_price_per_million": 3,
-        "output_price_per_million": 15,
-        "cost_per_question": null,
-        "avg_input_tokens": 2549070,
-        "avg_output_tokens": 22491
-      },
-      "pricing": {
-        "input_per_million": 0.192,
-        "output_per_million": 15.9,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "high",
-        "low",
-        "none"
-      ],
-      "default_effort": "max",
-      "model_key": "moonshotai/kimi-k3"
-    },
-    {
       "benchmark_name": "kimi-k3.1-pro",
       "canonical_id": "moonshotai/kimi-k3.1-pro",
       "alias_method": "exact",
@@ -12330,34 +11261,34 @@
       "family_id": "moonshotai/kimi-k3.1-pro",
       "effort": null,
       "thinking": false,
-      "overall": 68.65,
+      "overall": 66.28,
       "tasks": {
         "long_agentic": 38.7,
         "reasoning": 91.1,
-        "coding": 67.8,
+        "coding": 51,
         "browser": 75.9,
         "data_analysis": 79.1,
         "research": 82.1,
-        "design": 73.7
+        "design": 76.3
       },
       "categories": {
         "Long Agentic": 38.7,
         "Reasoning": 91.1,
-        "Coding": 67.8,
+        "Coding": 51,
         "Browser": 75.9,
         "Data Analysis": 79.1,
         "Research": 82.1,
-        "Design": 73.7
+        "Design": 76.3
       },
       "cost": {
         "input_price_per_million": 2,
         "output_price_per_million": 10,
         "cost_per_question": null,
-        "avg_input_tokens": 4565574,
-        "avg_output_tokens": 32595
+        "avg_input_tokens": 4821527,
+        "avg_output_tokens": 32614
       },
       "pricing": {
-        "input_per_million": 0.21,
+        "input_per_million": 0.207,
         "output_per_million": 8.1,
         "source": "openrouter"
       },
@@ -12380,31 +11311,31 @@
       "family_id": "xiaomi/mimo-v2.6-pro",
       "effort": null,
       "thinking": false,
-      "overall": 66.11,
+      "overall": 62.23,
       "tasks": {
         "research": 84.8,
         "browser": 77.3,
-        "coding": 64.5,
+        "coding": 42,
         "data_analysis": 72.3,
         "reasoning": 79.6,
         "long_agentic": 36.4,
-        "design": 74.3
+        "design": 73.5
       },
       "categories": {
         "Long Agentic": 36.4,
         "Reasoning": 79.6,
-        "Coding": 64.5,
+        "Coding": 42,
         "Browser": 77.3,
         "Data Analysis": 72.3,
         "Research": 84.8,
-        "Design": 74.3
+        "Design": 73.5
       },
       "cost": {
         "input_price_per_million": 0.435,
         "output_price_per_million": 0.87,
         "cost_per_question": null,
-        "avg_input_tokens": 4047281,
-        "avg_output_tokens": 65123
+        "avg_input_tokens": 4774706,
+        "avg_output_tokens": 68003
       },
       "pricing": {
         "input_per_million": 0.435,
@@ -12425,31 +11356,31 @@
       "family_id": "minimax/minimax-m3.1-flash",
       "effort": null,
       "thinking": false,
-      "overall": 63.67,
+      "overall": 61.22,
       "tasks": {
         "long_agentic": 25.7,
         "reasoning": 82.9,
-        "coding": 68.8,
+        "coding": 53.7,
         "browser": 80.6,
         "data_analysis": 71.4,
         "research": 76.7,
-        "design": 71.2
+        "design": 71.6
       },
       "categories": {
         "Long Agentic": 25.7,
         "Reasoning": 82.9,
-        "Coding": 68.8,
+        "Coding": 53.7,
         "Browser": 80.6,
         "Data Analysis": 71.4,
         "Research": 76.7,
-        "Design": 71.2
+        "Design": 71.6
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.6,
         "cost_per_question": null,
-        "avg_input_tokens": 7783784,
-        "avg_output_tokens": 81357
+        "avg_input_tokens": 9138323,
+        "avg_output_tokens": 84272
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -12476,31 +11407,31 @@
       "family_id": "minimax/minimax-m4",
       "effort": null,
       "thinking": false,
-      "overall": 72.96,
+      "overall": 69.89,
       "tasks": {
         "long_agentic": 50.9,
         "reasoning": 85.8,
-        "coding": 79.3,
+        "coding": 60.2,
         "browser": 68.5,
         "data_analysis": 78.8,
         "research": 86.8,
-        "design": 77.3
+        "design": 78
       },
       "categories": {
         "Long Agentic": 50.9,
         "Reasoning": 85.8,
-        "Coding": 79.3,
+        "Coding": 60.2,
         "Browser": 68.5,
         "Data Analysis": 78.8,
         "Research": 86.8,
-        "Design": 77.3
+        "Design": 78
       },
       "cost": {
         "input_price_per_million": 0.8,
         "output_price_per_million": 3.1,
         "cost_per_question": null,
-        "avg_input_tokens": 5876384,
-        "avg_output_tokens": 59873
+        "avg_input_tokens": 6739562,
+        "avg_output_tokens": 64207
       },
       "pricing": {
         "input_per_million": 0.8,
@@ -12519,54 +11450,6 @@
       "model_key": "minimax/minimax-m4"
     },
     {
-      "benchmark_name": "mistral-large-4",
-      "canonical_id": "mistralai/mistral-large-4-0",
-      "alias_method": "exact",
-      "vendor": "mistral",
-      "display_vendor": "mistral",
-      "family_id": "mistralai/mistral-large-4-0",
-      "effort": null,
-      "thinking": false,
-      "overall": 40.87,
-      "tasks": {
-        "research": 30.8,
-        "browser": 0.6,
-        "coding": 44.4,
-        "data_analysis": 76.5,
-        "reasoning": 83.9,
-        "long_agentic": 9.2,
-        "design": 60.7
-      },
-      "categories": {
-        "Long Agentic": 9.2,
-        "Reasoning": 83.9,
-        "Coding": 44.4,
-        "Browser": 0.6,
-        "Data Analysis": 76.5,
-        "Research": 30.8,
-        "Design": 60.7
-      },
-      "cost": {
-        "input_price_per_million": 0.68,
-        "output_price_per_million": 2.09,
-        "cost_per_question": null,
-        "avg_input_tokens": 5390362,
-        "avg_output_tokens": 96374
-      },
-      "pricing": {
-        "input_per_million": 0.7,
-        "output_per_million": 2.1,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "none"
-      ],
-      "default_effort": "high",
-      "model_key": "mistralai/mistral-large-4-0"
-    },
-    {
       "benchmark_name": "mistral-large-4-0",
       "canonical_id": "mistralai/mistral-large-4-0",
       "alias_method": "exact",
@@ -12575,31 +11458,31 @@
       "family_id": "mistralai/mistral-large-4-0",
       "effort": null,
       "thinking": false,
-      "overall": 60.27,
+      "overall": 57.01,
       "tasks": {
         "long_agentic": 24.7,
         "reasoning": 85.2,
-        "coding": 79.4,
+        "coding": 56,
         "browser": 17.4,
         "data_analysis": 76.6,
         "research": 80.3,
-        "design": 76.3
+        "design": 80.1
       },
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 85.2,
-        "Coding": 79.4,
+        "Coding": 56,
         "Browser": 17.4,
         "Data Analysis": 76.6,
         "Research": 80.3,
-        "Design": 76.3
+        "Design": 80.1
       },
       "cost": {
         "input_price_per_million": 0.7,
         "output_price_per_million": 2.1,
         "cost_per_question": null,
-        "avg_input_tokens": 4246242,
-        "avg_output_tokens": 52339
+        "avg_input_tokens": 4748553,
+        "avg_output_tokens": 53577
       },
       "pricing": {
         "input_per_million": 0.7,
@@ -12623,31 +11506,31 @@
       "family_id": "meta/muse-ember-1.1",
       "effort": null,
       "thinking": false,
-      "overall": 69.88,
+      "overall": 66.29,
       "tasks": {
         "long_agentic": 40.1,
         "reasoning": 90.6,
-        "coding": 78.2,
+        "coding": 56.8,
         "browser": 63.7,
         "data_analysis": 80,
         "research": 90.9,
-        "design": 70.8
+        "design": 70.7
       },
       "categories": {
         "Long Agentic": 40.1,
         "Reasoning": 90.6,
-        "Coding": 78.2,
+        "Coding": 56.8,
         "Browser": 63.7,
         "Data Analysis": 80,
         "Research": 90.9,
-        "Design": 70.8
+        "Design": 70.7
       },
       "cost": {
         "input_price_per_million": 0.07,
         "output_price_per_million": 0.35,
         "cost_per_question": null,
-        "avg_input_tokens": 3727511,
-        "avg_output_tokens": 32974
+        "avg_input_tokens": 4285878,
+        "avg_output_tokens": 34916
       },
       "pricing": {
         "input_per_million": 0.07,
@@ -12675,24 +11558,24 @@
       "family_id": "meta/muse-spark-1.3",
       "effort": null,
       "thinking": false,
-      "overall": 68.59,
+      "overall": 65.32,
       "tasks": {
         "research": 82.5,
         "browser": 30.9,
-        "coding": 84.4,
+        "coding": 64,
         "data_analysis": 79.6,
         "reasoning": 89.7,
         "long_agentic": 47.9,
-        "design": 74.8
+        "design": 75.6
       },
       "categories": {
         "Long Agentic": 47.9,
         "Reasoning": 89.7,
-        "Coding": 84.4,
+        "Coding": 64,
         "Browser": 30.9,
         "Data Analysis": 79.6,
         "Research": 82.5,
-        "Design": 74.8
+        "Design": 75.6
       },
       "cost": {
         "input_price_per_million": 1.25,
@@ -12719,56 +11602,6 @@
       "model_key": "meta/muse-spark-1.3"
     },
     {
-      "benchmark_name": "muse-spark-open",
-      "canonical_id": "meta/muse-spark-open",
-      "alias_method": "exact",
-      "vendor": "meta",
-      "display_vendor": "meta",
-      "family_id": "meta/muse-spark-open",
-      "effort": null,
-      "thinking": false,
-      "overall": 48.53,
-      "tasks": {
-        "research": 82.7,
-        "browser": 26.2,
-        "coding": 55.1,
-        "data_analysis": 60.2,
-        "reasoning": 73.7,
-        "long_agentic": 12.1,
-        "design": 58.1
-      },
-      "categories": {
-        "Long Agentic": 12.1,
-        "Reasoning": 73.7,
-        "Coding": 55.1,
-        "Browser": 26.2,
-        "Data Analysis": 60.2,
-        "Research": 82.7,
-        "Design": 58.1
-      },
-      "cost": {
-        "input_price_per_million": 1.25,
-        "output_price_per_million": 4.25,
-        "cost_per_question": null,
-        "avg_input_tokens": 3331250,
-        "avg_output_tokens": 29494
-      },
-      "pricing": {
-        "input_per_million": 1.25,
-        "output_per_million": 4.25,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "meta/muse-spark-open"
-    },
-    {
       "benchmark_name": "muse-wonder-1.0",
       "canonical_id": null,
       "alias_method": null,
@@ -12777,31 +11610,31 @@
       "family_id": "muse-wonder-1-0",
       "effort": null,
       "thinking": false,
-      "overall": 70.7,
+      "overall": 67.77,
       "tasks": {
         "research": 93,
         "browser": 60,
-        "coding": 74.9,
+        "coding": 56.9,
         "data_analysis": 81.6,
         "reasoning": 90.6,
         "long_agentic": 46.2,
-        "design": 70.9
+        "design": 71.3
       },
       "categories": {
         "Long Agentic": 46.2,
         "Reasoning": 90.6,
-        "Coding": 74.9,
+        "Coding": 56.9,
         "Browser": 60,
         "Data Analysis": 81.6,
         "Research": 93,
-        "Design": 70.9
+        "Design": 71.3
       },
       "cost": {
         "input_price_per_million": 4,
         "output_price_per_million": 20,
         "cost_per_question": null,
-        "avg_input_tokens": 3205935,
-        "avg_output_tokens": 23042
+        "avg_input_tokens": 4141411,
+        "avg_output_tokens": 25543
       },
       "pricing": {
         "input_per_million": 4,
@@ -12821,31 +11654,31 @@
       "family_id": "nemotron-super-vl-3-5",
       "effort": null,
       "thinking": false,
-      "overall": 47.01,
+      "overall": 43.67,
       "tasks": {
         "research": 67.1,
         "browser": 21.6,
-        "coding": 54.1,
+        "coding": 33.7,
         "data_analysis": 64.6,
         "reasoning": 74.6,
         "long_agentic": 12,
-        "design": 60
+        "design": 60.4
       },
       "categories": {
         "Long Agentic": 12,
         "Reasoning": 74.6,
-        "Coding": 54.1,
+        "Coding": 33.7,
         "Browser": 21.6,
         "Data Analysis": 64.6,
         "Research": 67.1,
-        "Design": 60
+        "Design": 60.4
       },
       "cost": {
         "input_price_per_million": 0.225,
         "output_price_per_million": 0.575,
         "cost_per_question": null,
-        "avg_input_tokens": 3830925,
-        "avg_output_tokens": 47942
+        "avg_input_tokens": 3924561,
+        "avg_output_tokens": 48416
       },
       "pricing": {
         "input_per_million": 0.225,
@@ -12865,31 +11698,31 @@
       "family_id": "nemotron-super-vl-3-5-nvfp4",
       "effort": null,
       "thinking": false,
-      "overall": 42.27,
+      "overall": 39.28,
       "tasks": {
         "long_agentic": 11,
         "reasoning": 71.7,
-        "coding": 34.8,
+        "coding": 16.7,
         "browser": 18,
         "data_analysis": 65.7,
         "research": 67.4,
-        "design": 55.6
+        "design": 55.8
       },
       "categories": {
         "Long Agentic": 11,
         "Reasoning": 71.7,
-        "Coding": 34.8,
+        "Coding": 16.7,
         "Browser": 18,
         "Data Analysis": 65.7,
         "Research": 67.4,
-        "Design": 55.6
+        "Design": 55.8
       },
       "cost": {
         "input_price_per_million": 0.15,
         "output_price_per_million": 0.5,
         "cost_per_question": null,
-        "avg_input_tokens": 2609463,
-        "avg_output_tokens": 41796
+        "avg_input_tokens": 2817117,
+        "avg_output_tokens": 43906
       },
       "pricing": {
         "input_per_million": 0.15,
@@ -12901,100 +11734,6 @@
       "model_key": "name:nemotronsupervl35nvfp4"
     },
     {
-      "benchmark_name": "qwen3.8-27b",
-      "canonical_id": "qwen/qwen3.8-27b",
-      "alias_method": "exact",
-      "vendor": "qwen",
-      "display_vendor": "qwen",
-      "family_id": "qwen/qwen3.8-27b",
-      "effort": null,
-      "thinking": false,
-      "overall": 54.05,
-      "tasks": {
-        "research": 61.3,
-        "browser": 24.2,
-        "coding": 69.3,
-        "data_analysis": 76.6,
-        "reasoning": 80,
-        "long_agentic": 15.9,
-        "design": 72.4
-      },
-      "categories": {
-        "Long Agentic": 15.9,
-        "Reasoning": 80,
-        "Coding": 69.3,
-        "Browser": 24.2,
-        "Data Analysis": 76.6,
-        "Research": 61.3,
-        "Design": 72.4
-      },
-      "cost": {
-        "input_price_per_million": 0.5,
-        "output_price_per_million": 3,
-        "cost_per_question": null,
-        "avg_input_tokens": 4986973,
-        "avg_output_tokens": 66794
-      },
-      "pricing": {
-        "input_per_million": 0.035,
-        "output_per_million": 1.5,
-        "source": "openrouter"
-      },
-      "context_length": 1024000,
-      "supported_efforts": [
-        "xhigh",
-        "medium",
-        "low",
-        "none"
-      ],
-      "default_effort": "xhigh",
-      "model_key": "qwen/qwen3.8-27b"
-    },
-    {
-      "benchmark_name": "qwen3.8-max",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "qwen",
-      "family_id": "qwen3-8-max",
-      "effort": null,
-      "thinking": false,
-      "overall": 60.92,
-      "tasks": {
-        "research": 72.8,
-        "browser": 49.4,
-        "coding": 60.9,
-        "data_analysis": 78.4,
-        "reasoning": 88.2,
-        "long_agentic": 26.6,
-        "design": 76.6
-      },
-      "categories": {
-        "Long Agentic": 26.6,
-        "Reasoning": 88.2,
-        "Coding": 60.9,
-        "Browser": 49.4,
-        "Data Analysis": 78.4,
-        "Research": 72.8,
-        "Design": 76.6
-      },
-      "cost": {
-        "input_price_per_million": 2,
-        "output_price_per_million": 6,
-        "cost_per_question": null,
-        "avg_input_tokens": 2453853,
-        "avg_output_tokens": 109571
-      },
-      "pricing": {
-        "input_per_million": 2,
-        "output_per_million": 6,
-        "source": "livebench"
-      },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:qwen38max"
-    },
-    {
       "benchmark_name": "qwen4-35b-a3b",
       "canonical_id": "qwen/qwen4-35b-a3b",
       "alias_method": "exact",
@@ -13003,35 +11742,35 @@
       "family_id": "qwen/qwen4-35b-a3b",
       "effort": null,
       "thinking": false,
-      "overall": 61.13,
+      "overall": 57.36,
       "tasks": {
         "long_agentic": 24.7,
         "reasoning": 75.8,
-        "coding": 77.8,
+        "coding": 53.1,
         "browser": 49.9,
         "data_analysis": 74.2,
         "research": 77.5,
-        "design": 71.1
+        "design": 73.2
       },
       "categories": {
         "Long Agentic": 24.7,
         "Reasoning": 75.8,
-        "Coding": 77.8,
+        "Coding": 53.1,
         "Browser": 49.9,
         "Data Analysis": 74.2,
         "Research": 77.5,
-        "Design": 71.1
+        "Design": 73.2
       },
       "cost": {
         "input_price_per_million": 0.057,
         "output_price_per_million": 0.339,
         "cost_per_question": null,
-        "avg_input_tokens": 5702320,
-        "avg_output_tokens": 66022
+        "avg_input_tokens": 6611004,
+        "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.024,
-        "output_per_million": 0.144,
+        "input_per_million": 0.02,
+        "output_per_million": 0.15,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -13053,31 +11792,31 @@
       "family_id": "qwen/qwen4-max",
       "effort": null,
       "thinking": false,
-      "overall": 73.06,
+      "overall": 69.33,
       "tasks": {
         "long_agentic": 46.6,
         "reasoning": 92.2,
-        "coding": 69.8,
+        "coding": 47.1,
         "browser": 80.7,
         "data_analysis": 83.4,
         "research": 84.7,
-        "design": 79.1
+        "design": 79.4
       },
       "categories": {
         "Long Agentic": 46.6,
         "Reasoning": 92.2,
-        "Coding": 69.8,
+        "Coding": 47.1,
         "Browser": 80.7,
         "Data Analysis": 83.4,
         "Research": 84.7,
-        "Design": 79.1
+        "Design": 79.4
       },
       "cost": {
         "input_price_per_million": 1.413,
         "output_price_per_million": 4.24,
         "cost_per_question": null,
-        "avg_input_tokens": 4370355,
-        "avg_output_tokens": 55254
+        "avg_input_tokens": 4998503,
+        "avg_output_tokens": 57981
       },
       "pricing": {
         "input_per_million": 1.425,
@@ -13093,99 +11832,6 @@
       ],
       "default_effort": "high",
       "model_key": "qwen/qwen4-max"
-    },
-    {
-      "benchmark_name": "smaug-nemotron-3.5-nvfp4",
-      "canonical_id": null,
-      "alias_method": null,
-      "vendor": "unmatched",
-      "display_vendor": "other",
-      "family_id": "smaug-nemotron-3-5-nvfp4",
-      "effort": null,
-      "thinking": false,
-      "overall": 47.04,
-      "tasks": {
-        "long_agentic": 11.3,
-        "reasoning": 75.1,
-        "coding": 51.5,
-        "browser": 25.6,
-        "data_analysis": 65.1,
-        "research": 66.8,
-        "design": 60.6
-      },
-      "categories": {
-        "Long Agentic": 11.3,
-        "Reasoning": 75.1,
-        "Coding": 51.5,
-        "Browser": 25.6,
-        "Data Analysis": 65.1,
-        "Research": 66.8,
-        "Design": 60.6
-      },
-      "cost": {
-        "input_price_per_million": 0.15,
-        "output_price_per_million": 0.5,
-        "cost_per_question": null,
-        "avg_input_tokens": 3105230,
-        "avg_output_tokens": 48887
-      },
-      "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.5,
-        "source": "livebench"
-      },
-      "supported_efforts": null,
-      "default_effort": null,
-      "model_key": "name:smaugnemotron35nvfp4"
-    },
-    {
-      "benchmark_name": "step-5-preview",
-      "canonical_id": "stepfun/step-5-preview",
-      "alias_method": "exact",
-      "vendor": "other",
-      "display_vendor": "other",
-      "family_id": "stepfun/step-5-preview",
-      "effort": null,
-      "thinking": false,
-      "overall": 54.89,
-      "tasks": {
-        "research": 75.5,
-        "browser": 24.8,
-        "coding": 67.6,
-        "data_analysis": 63.5,
-        "reasoning": 83.8,
-        "long_agentic": 19.4,
-        "design": 70.8
-      },
-      "categories": {
-        "Long Agentic": 19.4,
-        "Reasoning": 83.8,
-        "Coding": 67.6,
-        "Browser": 24.8,
-        "Data Analysis": 63.5,
-        "Research": 75.5,
-        "Design": 70.8
-      },
-      "cost": {
-        "input_price_per_million": 1,
-        "output_price_per_million": 2.7,
-        "cost_per_question": null,
-        "avg_input_tokens": 6422759,
-        "avg_output_tokens": 90882
-      },
-      "pricing": {
-        "input_per_million": 1,
-        "output_per_million": 2.7,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "low"
-      ],
-      "default_effort": "medium",
-      "model_key": "stepfun/step-5-preview"
     }
   ],
   "terminal_bench": [
@@ -13757,7 +12403,7 @@
       "alias_method": "exact",
       "name": "GLM-4.5V (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -14702,7 +13348,7 @@
       "alias_method": "exact",
       "name": "GLM-5-Turbo",
       "effort": null,
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -14837,7 +13483,7 @@
       "alias_method": "exact",
       "name": "GLM-5.3-Flash (Max)",
       "effort": "max",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 28,
       "coding_index": null,
       "agentic_index": null,
@@ -14942,7 +13588,7 @@
       "alias_method": "exact",
       "name": "GLM-4.5 (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -15332,7 +13978,7 @@
       "alias_method": "exact",
       "name": "GLM 5V Turbo (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -15662,7 +14308,7 @@
       "alias_method": "exact",
       "name": "GLM-4.7-Flash (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -15917,7 +14563,7 @@
       "alias_method": "exact",
       "name": "GLM-4.5V (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -16517,7 +15163,7 @@
       "alias_method": "exact",
       "name": "GLM-5 (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -16622,7 +15268,7 @@
       "alias_method": "exact",
       "name": "GLM-4.6V (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -17657,7 +16303,7 @@
       "alias_method": "exact",
       "name": "GLM-5.1 (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -17807,7 +16453,7 @@
       "alias_method": "exact",
       "name": "GLM-4.5-Air",
       "effort": null,
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -18347,7 +16993,7 @@
       "alias_method": "exact",
       "name": "GLM-4.6 (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -18617,7 +17263,7 @@
       "alias_method": "exact",
       "name": "GLM-4.7 (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -19427,7 +18073,7 @@
       "alias_method": "exact",
       "name": "GLM-4.7 (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -20102,7 +18748,7 @@
       "alias_method": "exact",
       "name": "GLM-5.1 (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -20147,7 +18793,7 @@
       "alias_method": "exact",
       "name": "GLM-4.6 (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -22202,7 +20848,7 @@
       "alias_method": "exact",
       "name": "GLM-4.7-Flash (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -22322,7 +20968,7 @@
       "alias_method": "exact",
       "name": "GLM-5.3 (Low)",
       "effort": "low",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 23,
       "coding_index": null,
       "agentic_index": null,
@@ -22412,7 +21058,7 @@
       "alias_method": "exact",
       "name": "GLM-5.3 (Max)",
       "effort": "max",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 32,
       "coding_index": null,
       "agentic_index": null,
@@ -22577,7 +21223,7 @@
       "alias_method": "exact",
       "name": "GLM-4.6V (Reasoning)",
       "effort": "default",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -23462,7 +22108,7 @@
       "alias_method": "exact",
       "name": "GLM-5.2 (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -23792,7 +22438,7 @@
       "alias_method": "exact",
       "name": "GLM-5 (Non-reasoning)",
       "effort": "none",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -24032,7 +22678,7 @@
       "alias_method": "exact",
       "name": "GLM-5.2 (Max)",
       "effort": "max",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
@@ -25352,7 +23998,7 @@
       "alias_method": "exact",
       "name": "GLM-5.4 (Max)",
       "effort": "max",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 42,
       "coding_index": null,
       "agentic_index": null,
@@ -25427,7 +24073,7 @@
       "alias_method": "exact",
       "name": "GLM-5.4 (Low)",
       "effort": "low",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 31,
       "coding_index": null,
       "agentic_index": null,
@@ -25442,7 +24088,7 @@
       "alias_method": "exact",
       "name": "GLM-5.4 (High)",
       "effort": "high",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 36,
       "coding_index": null,
       "agentic_index": null,
@@ -25770,8 +24416,8 @@
   "data_quality": {
     "counts": {
       "catalog_models": 607,
-      "livebench_models": 48,
-      "livebench_matched": 43,
+      "livebench_models": 31,
+      "livebench_matched": 28,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
       "artificial_analysis_models": 801,
@@ -25779,11 +24425,9 @@
     },
     "unmatched": {
       "livebench": [
-        "qwen3.8-max",
         "muse-wonder-1.0",
         "nemotron-super-vl-3.5",
-        "nemotron-super-vl-3.5-nvfp4",
-        "smaug-nemotron-3.5-nvfp4"
+        "nemotron-super-vl-3.5-nvfp4"
       ],
       "terminal_bench": [],
       "artificial_analysis": [
