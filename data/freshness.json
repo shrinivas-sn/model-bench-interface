@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:43:43.800Z",
+  "generated_at": "2026-12-18T08:38:06.652Z",
   "sources": {
     "openrouter": {
       "outcome": "ok",
@@ -8,26 +8,26 @@
       "stages": {
         "fetched": 472,
         "parsed": 472,
-        "fresh": 0,
-        "changed": 23,
-        "unchanged": 449,
-        "written": 23
+        "fresh": 3,
+        "changed": 24,
+        "unchanged": 445,
+        "written": 27
       },
-      "fetched_at": "2026-12-17T08:43:43.964Z"
+      "fetched_at": "2026-12-18T08:38:06.983Z"
     },
     "livebench-scores": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 217,
-        "parsed": 217,
-        "fresh": 0,
-        "changed": 217,
-        "unchanged": 0,
-        "written": 217
+        "fetched": 231,
+        "parsed": 231,
+        "fresh": 14,
+        "changed": 0,
+        "unchanged": 217,
+        "written": 14
       },
-      "fetched_at": "2026-12-17T08:43:44.080Z",
+      "fetched_at": "2026-12-18T08:38:07.139Z",
       "release": "2026-12-16"
     },
     "livebench-cost": {
@@ -35,14 +35,14 @@
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 31,
-        "parsed": 31,
-        "fresh": 0,
-        "changed": 31,
-        "unchanged": 0,
-        "written": 31
+        "fetched": 33,
+        "parsed": 33,
+        "fresh": 2,
+        "changed": 0,
+        "unchanged": 31,
+        "written": 2
       },
-      "fetched_at": "2026-12-17T08:43:44.112Z",
+      "fetched_at": "2026-12-18T08:38:07.173Z",
       "release": "2026-12-16"
     },
     "terminal-bench": {
@@ -52,26 +52,26 @@
       "stages": {
         "fetched": 73,
         "parsed": 73,
-        "fresh": 1,
+        "fresh": 0,
         "changed": 0,
-        "unchanged": 72,
-        "written": 1
+        "unchanged": 73,
+        "written": 0
       },
-      "fetched_at": "2026-12-17T08:43:45.758Z"
+      "fetched_at": "2026-12-18T08:38:08.943Z"
     },
     "artificial-analysis": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 801,
-        "parsed": 801,
-        "fresh": 0,
-        "changed": 28,
-        "unchanged": 773,
-        "written": 28
+        "fetched": 806,
+        "parsed": 806,
+        "fresh": 5,
+        "changed": 0,
+        "unchanged": 801,
+        "written": 5
       },
-      "fetched_at": "2026-12-17T08:43:46.581Z"
+      "fetched_at": "2026-12-18T08:38:09.981Z"
     }
   }
 }
