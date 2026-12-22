@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:25:21.424Z",
+  "generated_at": "2026-12-22T09:22:18.451Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-21T09:25:20.753Z"
+      "fetched_at": "2026-12-22T09:22:17.743Z"
     }
   },
   "catalog": [
@@ -86,7 +86,7 @@
         "medium",
         "low"
       ],
-      "default_effort": "high"
+      "default_effort": "medium"
     },
     {
       "id": "~anthropic/claude-sonnet-latest",
@@ -102,7 +102,7 @@
         "medium",
         "low"
       ],
-      "default_effort": "high"
+      "default_effort": "medium"
     },
     {
       "id": "~deepseek/deepseek-flash-latest",
@@ -110,7 +110,7 @@
       "vendor": "deepseek",
       "context_length": 1048576,
       "input_per_million": 0.034,
-      "output_per_million": 0.6,
+      "output_per_million": 0.46,
       "supported_efforts": [
         "max",
         "high",
@@ -300,6 +300,21 @@
       "default_effort": "max"
     },
     {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "title": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "vendor": "moonshot",
+      "context_length": 1048576,
+      "input_per_million": 4,
+      "output_per_million": 20,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    },
+    {
       "id": "~openai/gpt-astra-latest",
       "title": "OpenAI: GPT Astra Latest",
       "vendor": "openai",
@@ -421,8 +436,8 @@
       "title": "Z.ai: GLM Flash Latest",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.042,
-      "output_per_million": 0.184,
+      "input_per_million": 0.11,
+      "output_per_million": 0.6,
       "supported_efforts": [
         "max",
         "high",
@@ -465,6 +480,20 @@
       "context_length": 1048576,
       "input_per_million": 0,
       "output_per_million": 0,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "title": "Z.ai: GLM Latest (TEE)",
+      "vendor": "other",
+      "context_length": 1048576,
+      "input_per_million": 1.8,
+      "output_per_million": 5.75,
       "supported_efforts": [
         "max",
         "high",
@@ -555,8 +584,8 @@
       "title": "Amazon Ergo (batch)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.5,
-      "output_per_million": 1.5,
+      "input_per_million": 0.475,
+      "output_per_million": 1.437,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1035,6 +1064,22 @@
       "default_effort": "high"
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "title": "Anthropic: Claude Opus 5.6",
+      "vendor": "anthropic",
+      "context_length": 1000000,
+      "input_per_million": 4,
+      "output_per_million": 20,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    },
+    {
       "id": "anthropic/claude-sonnet-4",
       "title": "Anthropic: Claude Sonnet 4",
       "vendor": "anthropic",
@@ -1161,6 +1206,22 @@
         "low"
       ],
       "default_effort": "high"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "title": "Anthropic: Claude Sonnet 5.6",
+      "vendor": "anthropic",
+      "context_length": 1000000,
+      "input_per_million": 2,
+      "output_per_million": 10,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
     },
     {
       "id": "apodex/apodex-1.1-mini:free",
@@ -1329,8 +1390,8 @@
       "title": "Venice: Uncensored",
       "vendor": "mistral",
       "context_length": 128000,
-      "input_per_million": 0.2,
-      "output_per_million": 0.9,
+      "input_per_million": 0.1,
+      "output_per_million": 0.45,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1638,7 +1699,7 @@
       "vendor": "deepseek",
       "context_length": 1048576,
       "input_per_million": 0.034,
-      "output_per_million": 0.6,
+      "output_per_million": 0.46,
       "supported_efforts": [
         "max",
         "high",
@@ -1653,7 +1714,7 @@
       "vendor": "deepseek",
       "context_length": 1048576,
       "input_per_million": 0.045,
-      "output_per_million": 0.191,
+      "output_per_million": 0.194,
       "supported_efforts": [
         "max",
         "high",
@@ -2402,8 +2463,8 @@
       "title": "Google: Gemma 3 4B",
       "vendor": "google",
       "context_length": 131072,
-      "input_per_million": 0.05,
-      "output_per_million": 0.1,
+      "input_per_million": 0.04,
+      "output_per_million": 0.05,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -3694,6 +3755,21 @@
       "context_length": 1048576,
       "input_per_million": 0.372,
       "output_per_million": 5.583,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "title": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "vendor": "moonshot",
+      "context_length": 1048576,
+      "input_per_million": 4,
+      "output_per_million": 20,
       "supported_efforts": [
         "max",
         "high",
@@ -5310,6 +5386,16 @@
       "default_effort": "medium"
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "title": "OpenAI: GPT-6.2 Cyber",
+      "vendor": "openai",
+      "context_length": 1050000,
+      "input_per_million": 40,
+      "output_per_million": 200,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "title": "OpenAI: GPT-6.2 Sol",
       "vendor": "openai",
@@ -5440,8 +5526,8 @@
       "title": "OpenAI: gpt-oss-120b",
       "vendor": "openai",
       "context_length": 131072,
-      "input_per_million": 0.037,
-      "output_per_million": 0.17,
+      "input_per_million": 0.09,
+      "output_per_million": 0.36,
       "supported_efforts": [
         "high",
         "medium",
@@ -6909,6 +6995,23 @@
       "default_effort": "medium"
     },
     {
+      "id": "subquadratic/subq-savant-1.5",
+      "title": "Subquadratic: SubQ Savant 1.5",
+      "vendor": "other",
+      "context_length": 4194304,
+      "input_per_million": 0.05,
+      "output_per_million": 0.25,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "high"
+    },
+    {
       "id": "tencent/hunyuan-a13b-instruct",
       "title": "Tencent: Hunyuan A13B Instruct",
       "vendor": "other",
@@ -7715,8 +7818,8 @@
       "title": "Z.ai: GLM 5.3 Flash",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.042,
-      "output_per_million": 0.184,
+      "input_per_million": 0.11,
+      "output_per_million": 0.6,
       "supported_efforts": [
         "max",
         "high",
@@ -7823,6 +7926,20 @@
       "default_effort": "max"
     },
     {
+      "id": "z-ai/glm-5.3:tee",
+      "title": "Z.ai: GLM 5.3 (TEE)",
+      "vendor": "other",
+      "context_length": 1048576,
+      "input_per_million": 1.8,
+      "output_per_million": 5.75,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    },
+    {
       "id": "z-ai/glm-5.4",
       "title": "Z.ai: GLM 5.4",
       "vendor": "other",
@@ -7884,8 +8001,8 @@
         "avg_output_tokens": 35600
       },
       "pricing": {
-        "input_per_million": 0.042,
-        "output_per_million": 0.184,
+        "input_per_million": 0.11,
+        "output_per_million": 0.6,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9402,7 +9519,7 @@
       },
       "pricing": {
         "input_per_million": 0.034,
-        "output_per_million": 0.6,
+        "output_per_million": 0.46,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9566,6 +9683,110 @@
       ],
       "default_effort": "medium",
       "model_key": "google/gemini-helium",
+      "on_livebench": true
+    },
+    {
+      "benchmark_name": "claude-opus-5.6",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "vendor": "anthropic",
+      "display_vendor": "anthropic",
+      "family_id": "anthropic/claude-opus-5.6",
+      "effort": null,
+      "thinking": false,
+      "overall": 87.36,
+      "tasks": {
+        "long_agentic": 80,
+        "reasoning": 92.1,
+        "coding": 88.5,
+        "browser": 97.4,
+        "data_analysis": 84.9,
+        "research": 93.4,
+        "design": 83.8
+      },
+      "categories": {
+        "Long Agentic": 80,
+        "Reasoning": 92.1,
+        "Coding": 88.5,
+        "Browser": 97.4,
+        "Data Analysis": 84.9,
+        "Research": 93.4,
+        "Design": 83.8
+      },
+      "cost": {
+        "input_price_per_million": 4,
+        "output_price_per_million": 20,
+        "cost_per_question": null,
+        "avg_input_tokens": 12745043,
+        "avg_output_tokens": 132669
+      },
+      "pricing": {
+        "input_per_million": 4,
+        "output_per_million": 20,
+        "source": "openrouter"
+      },
+      "context_length": 1000000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "model_key": "anthropic/claude-opus-5.6",
+      "on_livebench": true
+    },
+    {
+      "benchmark_name": "claude-sonnet-5.6",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "vendor": "anthropic",
+      "display_vendor": "anthropic",
+      "family_id": "anthropic/claude-sonnet-5.6",
+      "effort": null,
+      "thinking": false,
+      "overall": 82.78,
+      "tasks": {
+        "long_agentic": 75.5,
+        "reasoning": 89.2,
+        "coding": 88.1,
+        "browser": 83.3,
+        "data_analysis": 75.7,
+        "research": 86.3,
+        "design": 84.9
+      },
+      "categories": {
+        "Long Agentic": 75.5,
+        "Reasoning": 89.2,
+        "Coding": 88.1,
+        "Browser": 83.3,
+        "Data Analysis": 75.7,
+        "Research": 86.3,
+        "Design": 84.9
+      },
+      "cost": {
+        "input_price_per_million": 2,
+        "output_price_per_million": 10,
+        "cost_per_question": null,
+        "avg_input_tokens": 13209765,
+        "avg_output_tokens": 110488
+      },
+      "pricing": {
+        "input_per_million": 2,
+        "output_per_million": 10,
+        "source": "openrouter"
+      },
+      "context_length": 1000000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "model_key": "anthropic/claude-sonnet-5.6",
       "on_livebench": true
     },
     {
@@ -10849,6 +11070,57 @@
       "model_key": "anthropic/claude-opus-5.5"
     },
     {
+      "benchmark_name": "claude-opus-5.6",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "vendor": "anthropic",
+      "display_vendor": "anthropic",
+      "family_id": "anthropic/claude-opus-5.6",
+      "effort": null,
+      "thinking": false,
+      "overall": 87.36,
+      "tasks": {
+        "long_agentic": 80,
+        "reasoning": 92.1,
+        "coding": 88.5,
+        "browser": 97.4,
+        "data_analysis": 84.9,
+        "research": 93.4,
+        "design": 83.8
+      },
+      "categories": {
+        "Long Agentic": 80,
+        "Reasoning": 92.1,
+        "Coding": 88.5,
+        "Browser": 97.4,
+        "Data Analysis": 84.9,
+        "Research": 93.4,
+        "Design": 83.8
+      },
+      "cost": {
+        "input_price_per_million": 4,
+        "output_price_per_million": 20,
+        "cost_per_question": null,
+        "avg_input_tokens": 12745043,
+        "avg_output_tokens": 132669
+      },
+      "pricing": {
+        "input_per_million": 4,
+        "output_per_million": 20,
+        "source": "openrouter"
+      },
+      "context_length": 1000000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
       "benchmark_name": "claude-sonnet-5.5",
       "canonical_id": "anthropic/claude-sonnet-5.5",
       "alias_method": "exact",
@@ -10898,6 +11170,57 @@
       ],
       "default_effort": "high",
       "model_key": "anthropic/claude-sonnet-5.5"
+    },
+    {
+      "benchmark_name": "claude-sonnet-5.6",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "vendor": "anthropic",
+      "display_vendor": "anthropic",
+      "family_id": "anthropic/claude-sonnet-5.6",
+      "effort": null,
+      "thinking": false,
+      "overall": 82.78,
+      "tasks": {
+        "long_agentic": 75.5,
+        "reasoning": 89.2,
+        "coding": 88.1,
+        "browser": 83.3,
+        "data_analysis": 75.7,
+        "research": 86.3,
+        "design": 84.9
+      },
+      "categories": {
+        "Long Agentic": 75.5,
+        "Reasoning": 89.2,
+        "Coding": 88.1,
+        "Browser": 83.3,
+        "Data Analysis": 75.7,
+        "Research": 86.3,
+        "Design": 84.9
+      },
+      "cost": {
+        "input_price_per_million": 2,
+        "output_price_per_million": 10,
+        "cost_per_question": null,
+        "avg_input_tokens": 13209765,
+        "avg_output_tokens": 110488
+      },
+      "pricing": {
+        "input_per_million": 2,
+        "output_per_million": 10,
+        "source": "openrouter"
+      },
+      "context_length": 1000000,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium",
+      "model_key": "anthropic/claude-sonnet-5.6"
     },
     {
       "benchmark_name": "deepseek-v4.1-flash-1017",
@@ -10986,7 +11309,7 @@
       },
       "pricing": {
         "input_per_million": 0.034,
-        "output_per_million": 0.6,
+        "output_per_million": 0.46,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11280,8 +11603,8 @@
         "avg_output_tokens": 35600
       },
       "pricing": {
-        "input_per_million": 0.042,
-        "output_per_million": 0.184,
+        "input_per_million": 0.11,
+        "output_per_million": 0.6,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -23898,8 +24221,8 @@
       "aa_id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
       "canonical_id": "moonshotai/kimi-k3.1-pro",
       "alias_method": "exact",
-      "name": "Kimi K3.1 Pro",
-      "effort": null,
+      "name": "Kimi K3.1 Pro (Max)",
+      "effort": "max",
       "creator": "Kimi",
       "intelligence_index": 43,
       "coding_index": null,
@@ -25123,17 +25446,242 @@
       "ttft_s": null,
       "release_date": "2026-12-18",
       "model_key": "google/gemini-helium"
+    },
+    {
+      "aa_id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "canonical_id": "meta/muse-ember-1.1",
+      "alias_method": "exact",
+      "name": "Muse Ember 1.1 (High)",
+      "effort": "high",
+      "creator": "Meta",
+      "intelligence_index": 34,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-08",
+      "model_key": "meta/muse-ember-1.1"
+    },
+    {
+      "aa_id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "effort": "low",
+      "creator": "Anthropic",
+      "intelligence_index": 46,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-sonnet-5.6"
+    },
+    {
+      "aa_id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "effort": "medium",
+      "creator": "Anthropic",
+      "intelligence_index": 59,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
+      "aa_id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "effort": "max",
+      "creator": "Anthropic",
+      "intelligence_index": 59,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-sonnet-5.6"
+    },
+    {
+      "aa_id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "effort": "xhigh",
+      "creator": "Anthropic",
+      "intelligence_index": 57,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-sonnet-5.6"
+    },
+    {
+      "aa_id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "effort": "high",
+      "creator": "Anthropic",
+      "intelligence_index": 54,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-sonnet-5.6"
+    },
+    {
+      "aa_id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "effort": "xhigh",
+      "creator": "Anthropic",
+      "intelligence_index": 62,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
+      "aa_id": "57897275-148e-49b5-8004-e2559f729d7f",
+      "canonical_id": "openai/gpt-6.3-astra",
+      "alias_method": "exact",
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "effort": "max",
+      "creator": "OpenAI",
+      "intelligence_index": null,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-11",
+      "model_key": "openai/gpt-6.3-astra"
+    },
+    {
+      "aa_id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "canonical_id": "subquadratic/subq-savant-1.5",
+      "alias_method": "exact",
+      "name": "SubQ Savant 1.5",
+      "effort": null,
+      "creator": "Subquadratic",
+      "intelligence_index": 37,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "subquadratic/subq-savant-1.5"
+    },
+    {
+      "aa_id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "effort": "high",
+      "creator": "Anthropic",
+      "intelligence_index": 61,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
+      "aa_id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "canonical_id": null,
+      "alias_method": null,
+      "name": "Kimi K3.2 Flash",
+      "effort": null,
+      "creator": "Kimi",
+      "intelligence_index": 43,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "name:kimik32flash"
+    },
+    {
+      "aa_id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "effort": "max",
+      "creator": "Anthropic",
+      "intelligence_index": 65,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
+      "aa_id": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "canonical_id": "anthropic/claude-opus-5.6",
+      "alias_method": "exact",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "effort": "low",
+      "creator": "Anthropic",
+      "intelligence_index": 59,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-opus-5.6"
+    },
+    {
+      "aa_id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "canonical_id": "anthropic/claude-sonnet-5.6",
+      "alias_method": "exact",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "effort": "medium",
+      "creator": "Anthropic",
+      "intelligence_index": 49,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-21",
+      "model_key": "anthropic/claude-sonnet-5.6"
+    },
+    {
+      "aa_id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "canonical_id": "meta/muse-ember-1.1",
+      "alias_method": "exact",
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "effort": "xhigh",
+      "creator": "Meta",
+      "intelligence_index": 35,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-08",
+      "model_key": "meta/muse-ember-1.1"
     }
   ],
   "data_quality": {
     "counts": {
-      "catalog_models": 622,
-      "livebench_models": 34,
-      "livebench_matched": 31,
+      "catalog_models": 630,
+      "livebench_models": 36,
+      "livebench_matched": 33,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
-      "artificial_analysis_models": 812,
-      "artificial_analysis_matched": 433
+      "artificial_analysis_models": 827,
+      "artificial_analysis_matched": 447
     },
     "unmatched": {
       "livebench": [
@@ -25521,7 +26069,8 @@
         "Nex N3-Flash-Preview (max)",
         "GPT-6.3 Astra (Persistent)",
         "Beam 2.0 (Pre-RL Checkpoint)",
-        "Inkling Interaction"
+        "Inkling Interaction",
+        "Kimi K3.2 Flash"
       ]
     }
   }
