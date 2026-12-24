@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:58:47.014Z",
+  "generated_at": "2026-12-24T09:09:13.834Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-23T08:58:46.343Z"
+      "fetched_at": "2026-12-24T09:09:13.155Z"
     }
   },
   "catalog": [
@@ -109,8 +109,8 @@
       "title": "DeepSeek: DeepSeek Flash Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.019,
-      "output_per_million": 0.13,
+      "input_per_million": 0.02,
+      "output_per_million": 0.1,
       "supported_efforts": [
         "max",
         "high",
@@ -124,8 +124,8 @@
       "title": "DeepSeek: DeepSeek Flash Latest (TEE)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.55,
-      "output_per_million": 1.4,
+      "input_per_million": 0.21,
+      "output_per_million": 1.1,
       "supported_efforts": [
         "max",
         "high",
@@ -584,8 +584,8 @@
       "title": "Amazon Ergo (batch)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.448,
-      "output_per_million": 1.357,
+      "input_per_million": 0.485,
+      "output_per_million": 1.466,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1641,8 +1641,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0423",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.8882,
-      "output_per_million": 1.5082,
+      "input_per_million": 0.89,
+      "output_per_million": 1.5016,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -1715,8 +1715,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.3,
-      "output_per_million": 1.2,
+      "input_per_million": 0.21,
+      "output_per_million": 1.1,
       "supported_efforts": [
         "max",
         "high",
@@ -1730,8 +1730,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.019,
-      "output_per_million": 0.13,
+      "input_per_million": 0.02,
+      "output_per_million": 0.1,
       "supported_efforts": [
         "max",
         "high",
@@ -1745,8 +1745,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.032,
-      "output_per_million": 0.122,
+      "input_per_million": 0.035,
+      "output_per_million": 0.133,
       "supported_efforts": [
         "max",
         "high",
@@ -1760,8 +1760,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.55,
-      "output_per_million": 1.4,
+      "input_per_million": 0.21,
+      "output_per_million": 1.1,
       "supported_efforts": [
         "max",
         "high",
@@ -2509,8 +2509,8 @@
       "title": "Google: Gemma 3 4B",
       "vendor": "google",
       "context_length": 131072,
-      "input_per_million": 0.04,
-      "output_per_million": 0.05,
+      "input_per_million": 0.05,
+      "output_per_million": 0.1,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2808,8 +2808,8 @@
       "title": "MagicPath: Juice 1",
       "vendor": "other",
       "context_length": 32000,
-      "input_per_million": 3.2,
-      "output_per_million": 17.6,
+      "input_per_million": 4,
+      "output_per_million": 22,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2908,8 +2908,8 @@
       "title": "Meta: Llama 3.1 8B Instruct",
       "vendor": "meta",
       "context_length": 131072,
-      "input_per_million": 0.05,
-      "output_per_million": 0.08,
+      "input_per_million": 0.02,
+      "output_per_million": 0.04,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6366,7 +6366,7 @@
       "title": "Qwen: Qwen3.5-35B-A3B",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.15,
+      "input_per_million": 0.14,
       "output_per_million": 1,
       "supported_efforts": null,
       "default_effort": null
@@ -6939,6 +6939,16 @@
       "default_effort": null
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "title": "ScaleDown: Toolcall Fast",
+      "vendor": "other",
+      "context_length": 100000,
+      "input_per_million": 0.04,
+      "output_per_million": 0,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
       "id": "scaledown/toolcall-fast:free",
       "title": "ScaleDown: Toolcall Fast (free)",
       "vendor": "other",
@@ -7144,8 +7154,8 @@
       "title": "Tencent: Hy4 flash",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.07,
-      "output_per_million": 0.281,
+      "input_per_million": 0.035,
+      "output_per_million": 0.1405,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7159,6 +7169,19 @@
       "supported_efforts": [
         "high",
         "low",
+        "none"
+      ],
+      "default_effort": "high"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "title": "Tencent: Hy4.1 flash",
+      "vendor": "other",
+      "context_length": 1048576,
+      "input_per_million": 0.035,
+      "output_per_million": 0.1405,
+      "supported_efforts": [
+        "high",
         "none"
       ],
       "default_effort": "high"
@@ -7215,8 +7238,8 @@
       "title": "Thinking Machines: Inkling 2 Mini",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.06,
-      "output_per_million": 0.24,
+      "input_per_million": 0.0248,
+      "output_per_million": 0.099,
       "supported_efforts": [
         "max",
         "high",
@@ -9055,8 +9078,8 @@
         "avg_output_tokens": 66704
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.24,
+        "input_per_million": 0.0248,
+        "output_per_million": 0.099,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9564,8 +9587,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.019,
-        "output_per_million": 0.13,
+        "input_per_million": 0.02,
+        "output_per_million": 0.1,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11375,8 +11398,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.019,
-        "output_per_million": 0.13,
+        "input_per_million": 0.02,
+        "output_per_million": 0.1,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12024,8 +12047,8 @@
         "avg_output_tokens": 66704
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.24,
+        "input_per_million": 0.0248,
+        "output_per_million": 0.099,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -15116,7 +15139,7 @@
       "name": "Grok 4.7 (High)",
       "effort": "high",
       "creator": "SpaceXAI",
-      "intelligence_index": 33,
+      "intelligence_index": 34,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -24101,7 +24124,7 @@
       "name": "Step 5",
       "effort": null,
       "creator": "StepFun",
-      "intelligence_index": 36,
+      "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -24206,7 +24229,7 @@
       "name": "Muse Wonder (High)",
       "effort": "high",
       "creator": "Meta",
-      "intelligence_index": 36,
+      "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -24806,7 +24829,7 @@
       "name": "Gemini 4 Hydrogen (Xhigh)",
       "effort": "xhigh",
       "creator": "Google",
-      "intelligence_index": 50,
+      "intelligence_index": 51,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25046,7 +25069,7 @@
       "name": "Ling 3.2 Flash",
       "effort": null,
       "creator": "InclusionAI",
-      "intelligence_index": 29,
+      "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25211,7 +25234,7 @@
       "name": "MiniMax-M4 (Low)",
       "effort": "low",
       "creator": "MiniMax",
-      "intelligence_index": 37,
+      "intelligence_index": 38,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25331,7 +25354,7 @@
       "name": "GPT-6.3 Astra (Persistent)",
       "effort": null,
       "creator": "OpenAI",
-      "intelligence_index": null,
+      "intelligence_index": 61,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25391,7 +25414,7 @@
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
       "effort": "max",
       "creator": "DeepSeek",
-      "intelligence_index": 38,
+      "intelligence_index": 40,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25436,7 +25459,7 @@
       "name": "Mistral 5 Nano (Max)",
       "effort": "max",
       "creator": "Mistral",
-      "intelligence_index": 33,
+      "intelligence_index": 34,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25466,7 +25489,7 @@
       "name": "DeepSeek V4.1 Flash 1214 (High)",
       "effort": "high",
       "creator": "DeepSeek",
-      "intelligence_index": 36,
+      "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25691,7 +25714,7 @@
       "name": "SubQ Savant 1.5",
       "effort": null,
       "creator": "Subquadratic",
-      "intelligence_index": 37,
+      "intelligence_index": 38,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25721,7 +25744,7 @@
       "name": "Kimi K3.2 Flash (Max)",
       "effort": "max",
       "creator": "Kimi",
-      "intelligence_index": 43,
+      "intelligence_index": 44,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25781,7 +25804,7 @@
       "name": "Muse Ember 1.1 (Xhigh)",
       "effort": "xhigh",
       "creator": "Meta",
-      "intelligence_index": 35,
+      "intelligence_index": 36,
       "coding_index": null,
       "agentic_index": null,
       "output_tps": null,
@@ -25792,7 +25815,7 @@
   ],
   "data_quality": {
     "counts": {
-      "catalog_models": 633,
+      "catalog_models": 635,
       "livebench_models": 37,
       "livebench_matched": 34,
       "terminal_bench_runs": 35,
