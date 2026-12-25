@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:09:13.834Z",
+  "generated_at": "2026-12-25T09:20:34.455Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-24T09:09:13.155Z"
+      "fetched_at": "2026-12-25T09:20:33.783Z"
     }
   },
   "catalog": [
@@ -109,8 +109,8 @@
       "title": "DeepSeek: DeepSeek Flash Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.02,
-      "output_per_million": 0.1,
+      "input_per_million": 0.013,
+      "output_per_million": 0.21,
       "supported_efforts": [
         "max",
         "high",
@@ -274,8 +274,8 @@
       "title": "MoonshotAI: Kimi Latest (TEE)",
       "vendor": "moonshot",
       "context_length": 1048576,
-      "input_per_million": 1.85,
-      "output_per_million": 9.5,
+      "input_per_million": 2.3,
+      "output_per_million": 12,
       "supported_efforts": [
         "max",
         "high",
@@ -1642,7 +1642,7 @@
       "vendor": "deepseek",
       "context_length": 1048576,
       "input_per_million": 0.89,
-      "output_per_million": 1.5016,
+      "output_per_million": 1.5069,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -1730,8 +1730,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.02,
-      "output_per_million": 0.1,
+      "input_per_million": 0.013,
+      "output_per_million": 0.21,
       "supported_efforts": [
         "max",
         "high",
@@ -1745,8 +1745,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.035,
-      "output_per_million": 0.133,
+      "input_per_million": 0.027,
+      "output_per_million": 0.159,
       "supported_efforts": [
         "max",
         "high",
@@ -2549,8 +2549,8 @@
       "title": "Google: Gemma 4 31B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.2,
-      "output_per_million": 0.4,
+      "input_per_million": 0.069,
+      "output_per_million": 0.115,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -3769,8 +3769,8 @@
       "title": "MoonshotAI: Kimi K3 (TEE)",
       "vendor": "moonshot",
       "context_length": 1048576,
-      "input_per_million": 1.85,
-      "output_per_million": 9.5,
+      "input_per_million": 2.3,
+      "output_per_million": 12,
       "supported_efforts": [
         "max",
         "high",
@@ -7873,8 +7873,8 @@
       "title": "Z.ai: GLM 5.3",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.0774,
-      "output_per_million": 1.554,
+      "input_per_million": 0.45,
+      "output_per_million": 2,
       "supported_efforts": [
         "max",
         "high",
@@ -9587,8 +9587,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.1,
+        "input_per_million": 0.013,
+        "output_per_million": 0.21,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -10320,8 +10320,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.0774,
-        "output_per_million": 1.554,
+        "input_per_million": 0.45,
+        "output_per_million": 2,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -11398,8 +11398,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.1,
+        "input_per_million": 0.013,
+        "output_per_million": 0.21,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -25811,6 +25811,21 @@
       "ttft_s": null,
       "release_date": "2026-12-08",
       "model_key": "meta/muse-ember-1.1"
+    },
+    {
+      "aa_id": "7bae97a8-99a8-4927-ba6c-5a81c4e8fc39",
+      "canonical_id": null,
+      "alias_method": null,
+      "name": "dfs-flash1",
+      "effort": null,
+      "creator": "depthfirst",
+      "intelligence_index": null,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-22",
+      "model_key": "name:dfsflash1"
     }
   ],
   "data_quality": {
@@ -25820,7 +25835,7 @@
       "livebench_matched": 34,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
-      "artificial_analysis_models": 827,
+      "artificial_analysis_models": 828,
       "artificial_analysis_matched": 447
     },
     "unmatched": {
@@ -26210,7 +26225,8 @@
         "GPT-6.3 Astra (Persistent)",
         "Beam 2.0 (Pre-RL Checkpoint)",
         "Inkling Interaction",
-        "Kimi K3.2 Flash (Max)"
+        "Kimi K3.2 Flash (Max)",
+        "dfs-flash1"
       ]
     }
   }
