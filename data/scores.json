@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:13:49.405Z",
+  "generated_at": "2026-12-28T10:08:22.285Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-27T09:13:48.860Z"
+      "fetched_at": "2026-12-28T10:08:21.643Z"
     }
   },
   "catalog": [
@@ -584,8 +584,8 @@
       "title": "Amazon Ergo (batch)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.485,
-      "output_per_million": 1.466,
+      "input_per_million": 0.5,
+      "output_per_million": 1.337,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1422,8 +1422,8 @@
       "title": "Venice: Uncensored",
       "vendor": "mistral",
       "context_length": 128000,
-      "input_per_million": 0.1,
-      "output_per_million": 0.45,
+      "input_per_million": 0.2,
+      "output_per_million": 0.9,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1755,8 +1755,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.02,
-      "output_per_million": 0.119,
+      "input_per_million": 0.023,
+      "output_per_million": 0.135,
       "supported_efforts": [
         "max",
         "high",
@@ -2529,8 +2529,8 @@
       "title": "Google: Gemma 4 26B A4B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.0562,
-      "output_per_million": 0.1688,
+      "input_per_million": 0.075,
+      "output_per_million": 0.225,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2559,8 +2559,8 @@
       "title": "Google: Gemma 4 31B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.2,
-      "output_per_million": 0.4,
+      "input_per_million": 0.085,
+      "output_per_million": 0.142,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2758,8 +2758,8 @@
       "title": "inclusionAI: Ling 3.1 Flash",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.075,
-      "output_per_million": 0.225,
+      "input_per_million": 0.4,
+      "output_per_million": 1.2,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -4094,8 +4094,8 @@
       "title": "NVIDIA: Nemotron 3.5 Lightning",
       "vendor": "other",
       "context_length": 262144,
-      "input_per_million": 0.025,
-      "output_per_million": 0.1,
+      "input_per_million": 0.05,
+      "output_per_million": 0.16,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6635,8 +6635,8 @@
       "title": "Qwen: Qwen3.8 27B",
       "vendor": "qwen",
       "context_length": 1024000,
-      "input_per_million": 0.04,
-      "output_per_million": 2.3,
+      "input_per_million": 0.06,
+      "output_per_million": 1.96,
       "supported_efforts": [
         "xhigh",
         "medium",
@@ -11072,8 +11072,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.04,
-        "output_per_million": 2.3,
+        "input_per_million": 0.06,
+        "output_per_million": 1.96,
         "source": "openrouter"
       },
       "context_length": 1024000,
