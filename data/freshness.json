@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T10:08:18.063Z",
+  "generated_at": "2026-12-29T09:52:33.769Z",
   "sources": {
     "openrouter": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 496,
-        "parsed": 496,
+        "fetched": 491,
+        "parsed": 491,
         "fresh": 0,
-        "changed": 137,
-        "unchanged": 359,
-        "written": 137
+        "changed": 12,
+        "unchanged": 479,
+        "written": 12
       },
-      "fetched_at": "2026-12-28T10:08:18.412Z"
+      "fetched_at": "2026-12-29T09:52:34.096Z"
     },
     "livebench-scores": {
       "outcome": "ok",
@@ -27,7 +27,7 @@
         "unchanged": 259,
         "written": 0
       },
-      "fetched_at": "2026-12-28T10:08:18.551Z",
+      "fetched_at": "2026-12-29T09:52:34.300Z",
       "release": "2026-12-16"
     },
     "livebench-cost": {
@@ -42,7 +42,7 @@
         "unchanged": 37,
         "written": 0
       },
-      "fetched_at": "2026-12-28T10:08:18.723Z",
+      "fetched_at": "2026-12-29T09:52:34.338Z",
       "release": "2026-12-16"
     },
     "terminal-bench": {
@@ -57,21 +57,21 @@
         "unchanged": 76,
         "written": 0
       },
-      "fetched_at": "2026-12-28T10:08:20.903Z"
+      "fetched_at": "2026-12-29T09:52:36.288Z"
     },
     "artificial-analysis": {
       "outcome": "ok",
       "canary": "ok",
       "breaches": [],
       "stages": {
-        "fetched": 828,
-        "parsed": 828,
-        "fresh": 0,
-        "changed": 0,
-        "unchanged": 828,
-        "written": 0
+        "fetched": 834,
+        "parsed": 834,
+        "fresh": 6,
+        "changed": 8,
+        "unchanged": 820,
+        "written": 14
       },
-      "fetched_at": "2026-12-28T10:08:21.643Z"
+      "fetched_at": "2026-12-29T09:52:37.611Z"
     }
   }
 }
