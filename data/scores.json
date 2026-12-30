@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:52:38.433Z",
+  "generated_at": "2026-12-30T09:42:38.800Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-29T09:52:37.611Z"
+      "fetched_at": "2026-12-30T09:42:38.109Z"
     }
   },
   "catalog": [
@@ -109,8 +109,8 @@
       "title": "DeepSeek: DeepSeek Flash Latest",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.015,
-      "output_per_million": 0.06,
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
       "supported_efforts": [
         "max",
         "high",
@@ -584,8 +584,8 @@
       "title": "Amazon Ergo (batch)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.5,
-      "output_per_million": 1.337,
+      "input_per_million": 0.496,
+      "output_per_million": 1.451,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1651,8 +1651,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0423",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.89,
-      "output_per_million": 1.5069,
+      "input_per_million": 0.9,
+      "output_per_million": 1.7,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -1740,8 +1740,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.015,
-      "output_per_million": 0.06,
+      "input_per_million": 0.3,
+      "output_per_million": 1.2,
       "supported_efforts": [
         "max",
         "high",
@@ -1755,8 +1755,8 @@
       "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.038,
-      "output_per_million": 0.135,
+      "input_per_million": 0.05,
+      "output_per_million": 0.15,
       "supported_efforts": [
         "max",
         "high",
@@ -2559,8 +2559,8 @@
       "title": "Google: Gemma 4 31B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.083,
-      "output_per_million": 0.139,
+      "input_per_million": 0.043,
+      "output_per_million": 0.072,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6772,8 +6772,8 @@
       "title": "Qwen: Qwen4 35B A3B",
       "vendor": "qwen",
       "context_length": 1048576,
-      "input_per_million": 0.02,
-      "output_per_million": 0.15,
+      "input_per_million": 0.06,
+      "output_per_million": 0.36,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -7249,8 +7249,8 @@
       "title": "Tencent: Hy4 flash",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.035,
-      "output_per_million": 0.1405,
+      "input_per_million": 0.05,
+      "output_per_million": 0.2,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7967,8 +7967,8 @@
       "title": "Z.ai: GLM 5.2",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.62,
-      "output_per_million": 2.42,
+      "input_per_million": 0.065,
+      "output_per_million": 5.2,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -7981,8 +7981,8 @@
       "title": "Z.ai: GLM 5.3",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.45,
-      "output_per_million": 2,
+      "input_per_million": 0.0774,
+      "output_per_million": 1.554,
       "supported_efforts": [
         "max",
         "high",
@@ -9488,8 +9488,8 @@
         "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.15,
+        "input_per_million": 0.06,
+        "output_per_million": 0.36,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9695,8 +9695,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.015,
-        "output_per_million": 0.06,
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -10015,6 +10015,58 @@
       ],
       "default_effort": "medium",
       "model_key": "meta/muse-glimmer-1.5",
+      "on_livebench": true
+    },
+    {
+      "benchmark_name": "kimi-k3.2-flash",
+      "canonical_id": "moonshotai/kimi-k3.2-flash",
+      "alias_method": "exact",
+      "vendor": "moonshot",
+      "display_vendor": "moonshot",
+      "family_id": "moonshotai/kimi-k3.2-flash",
+      "effort": null,
+      "thinking": false,
+      "overall": 70.32,
+      "tasks": {
+        "long_agentic": 38.7,
+        "reasoning": 90.1,
+        "coding": 71.8,
+        "browser": 72.1,
+        "data_analysis": 80.2,
+        "research": 92.6,
+        "design": 75.2
+      },
+      "categories": {
+        "Long Agentic": 38.7,
+        "Reasoning": 90.1,
+        "Coding": 71.8,
+        "Browser": 72.1,
+        "Data Analysis": 80.2,
+        "Research": 92.6,
+        "Design": 75.2
+      },
+      "cost": {
+        "input_price_per_million": 0.3,
+        "output_price_per_million": 1.2,
+        "cost_per_question": null,
+        "avg_input_tokens": 10517169,
+        "avg_output_tokens": 104799
+      },
+      "pricing": {
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "max",
+      "model_key": "moonshotai/kimi-k3.2-flash",
       "on_livebench": true
     },
     {
@@ -10428,8 +10480,8 @@
       "categories": {},
       "cost": null,
       "pricing": {
-        "input_per_million": 0.45,
-        "output_per_million": 2,
+        "input_per_million": 0.0774,
+        "output_per_million": 1.554,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -10811,37 +10863,6 @@
         "high",
         "low",
         "none"
-      ],
-      "default_effort": "max",
-      "on_livebench": false
-    },
-    {
-      "benchmark_name": "kimi-k3.2-flash",
-      "display_name": "Kimi K3.2 Flash",
-      "canonical_id": "moonshotai/kimi-k3.2-flash",
-      "model_key": "moonshotai/kimi-k3.2-flash",
-      "alias_method": null,
-      "vendor": "moonshot",
-      "display_vendor": "moonshot",
-      "family_id": "moonshotai/kimi-k3.2-flash",
-      "effort": null,
-      "thinking": false,
-      "overall": null,
-      "tasks": {},
-      "categories": {},
-      "cost": null,
-      "pricing": {
-        "input_per_million": 0.3,
-        "output_per_million": 1.2,
-        "source": "openrouter"
-      },
-      "context_length": 1048576,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low"
       ],
       "default_effort": "max",
       "on_livebench": false
@@ -11537,8 +11558,8 @@
         "avg_output_tokens": 85924
       },
       "pricing": {
-        "input_per_million": 0.015,
-        "output_per_million": 0.06,
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12304,6 +12325,57 @@
       "model_key": "moonshotai/kimi-k3.1-pro"
     },
     {
+      "benchmark_name": "kimi-k3.2-flash",
+      "canonical_id": "moonshotai/kimi-k3.2-flash",
+      "alias_method": "exact",
+      "vendor": "moonshot",
+      "display_vendor": "moonshot",
+      "family_id": "moonshotai/kimi-k3.2-flash",
+      "effort": null,
+      "thinking": false,
+      "overall": 70.32,
+      "tasks": {
+        "long_agentic": 38.7,
+        "reasoning": 90.1,
+        "coding": 71.8,
+        "browser": 72.1,
+        "data_analysis": 80.2,
+        "research": 92.6,
+        "design": 75.2
+      },
+      "categories": {
+        "Long Agentic": 38.7,
+        "Reasoning": 90.1,
+        "Coding": 71.8,
+        "Browser": 72.1,
+        "Data Analysis": 80.2,
+        "Research": 92.6,
+        "Design": 75.2
+      },
+      "cost": {
+        "input_price_per_million": 0.3,
+        "output_price_per_million": 1.2,
+        "cost_per_question": null,
+        "avg_input_tokens": 10517169,
+        "avg_output_tokens": 104799
+      },
+      "pricing": {
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
+        "source": "openrouter"
+      },
+      "context_length": 1048576,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "max",
+      "model_key": "moonshotai/kimi-k3.2-flash"
+    },
+    {
       "benchmark_name": "mimo-v2.6-pro",
       "canonical_id": "xiaomi/mimo-v2.6-pro",
       "alias_method": "exact",
@@ -12918,8 +12990,8 @@
         "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.15,
+        "input_per_million": 0.06,
+        "output_per_million": 0.36,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -26075,8 +26147,8 @@
   "data_quality": {
     "counts": {
       "catalog_models": 644,
-      "livebench_models": 37,
-      "livebench_matched": 34,
+      "livebench_models": 38,
+      "livebench_matched": 35,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
       "artificial_analysis_models": 835,
