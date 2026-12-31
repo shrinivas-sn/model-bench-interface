@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:42:38.800Z",
+  "generated_at": "2026-12-31T09:43:41.963Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2026-12-30T09:42:38.109Z"
+      "fetched_at": "2026-12-31T09:43:41.347Z"
     }
   },
   "catalog": [
@@ -584,8 +584,8 @@
       "title": "Amazon Ergo (batch)",
       "vendor": "other",
       "context_length": 1048576,
-      "input_per_million": 0.496,
-      "output_per_million": 1.451,
+      "input_per_million": 0.468,
+      "output_per_million": 1.403,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -1651,8 +1651,8 @@
       "title": "DeepSeek: DeepSeek V4 Pro 0423",
       "vendor": "deepseek",
       "context_length": 1048576,
-      "input_per_million": 0.9,
-      "output_per_million": 1.7,
+      "input_per_million": 1.3,
+      "output_per_million": 2.6,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -2519,8 +2519,8 @@
       "title": "Google: Gemma 3 4B",
       "vendor": "google",
       "context_length": 131072,
-      "input_per_million": 0.05,
-      "output_per_million": 0.1,
+      "input_per_million": 0.04,
+      "output_per_million": 0.05,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2529,8 +2529,8 @@
       "title": "Google: Gemma 4 26B A4B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.075,
-      "output_per_million": 0.225,
+      "input_per_million": 0.0329,
+      "output_per_million": 0.1206,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2559,8 +2559,8 @@
       "title": "Google: Gemma 4 31B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.043,
-      "output_per_million": 0.072,
+      "input_per_million": 0.059,
+      "output_per_million": 0.098,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6201,8 +6201,8 @@
       "title": "Qwen: Qwen3 30B A3B Instruct 2507",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.09,
-      "output_per_million": 0.3,
+      "input_per_million": 0.1,
+      "output_per_million": 0.32,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6650,8 +6650,8 @@
       "title": "Qwen: Qwen3.8 27B (batch)",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.16,
-      "output_per_million": 2,
+      "input_per_million": 0.12,
+      "output_per_million": 1.5,
       "supported_efforts": [
         "xhigh",
         "medium",
@@ -6772,8 +6772,8 @@
       "title": "Qwen: Qwen4 35B A3B",
       "vendor": "qwen",
       "context_length": 1048576,
-      "input_per_million": 0.06,
-      "output_per_million": 0.36,
+      "input_per_million": 0.02,
+      "output_per_million": 0.15,
       "supported_efforts": [
         "xhigh",
         "high",
@@ -9488,8 +9488,8 @@
         "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.36,
+        "input_per_million": 0.02,
+        "output_per_million": 0.15,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12990,8 +12990,8 @@
         "avg_output_tokens": 69628
       },
       "pricing": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.36,
+        "input_per_million": 0.02,
+        "output_per_million": 0.15,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -26142,6 +26142,21 @@
       "ttft_s": null,
       "release_date": "2026-12-21",
       "model_key": "moonshotai/kimi-k3.2-flash"
+    },
+    {
+      "aa_id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
+      "canonical_id": null,
+      "alias_method": null,
+      "name": "Xing4.1-flash",
+      "effort": null,
+      "creator": "China Telecom AI",
+      "intelligence_index": 33,
+      "coding_index": null,
+      "agentic_index": null,
+      "output_tps": null,
+      "ttft_s": null,
+      "release_date": "2026-12-30",
+      "model_key": "name:xing41flash"
     }
   ],
   "data_quality": {
@@ -26151,7 +26166,7 @@
       "livebench_matched": 35,
       "terminal_bench_runs": 35,
       "terminal_bench_matched": 35,
-      "artificial_analysis_models": 835,
+      "artificial_analysis_models": 836,
       "artificial_analysis_matched": 454
     },
     "unmatched": {
@@ -26542,7 +26557,8 @@
         "Beam 2.0 (Pre-RL Checkpoint)",
         "Inkling Interaction",
         "dfs-flash1",
-        "Ling 3.3 Flash"
+        "Ling 3.3 Flash",
+        "Xing4.1-flash"
       ]
     }
   }
