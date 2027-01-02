@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:01:37.062Z",
+  "generated_at": "2027-01-02T09:28:38.780Z",
   "release": "LiveBench 2026-12-16 + Terminal-Bench 4.0 + OpenRouter prices + Artificial Analysis",
   "vendor_display": {
     "anthropic": "Anthropic",
@@ -35,7 +35,7 @@
     "artificial_analysis": {
       "connected": true,
       "url": "https://artificialanalysis.ai/",
-      "fetched_at": "2027-01-01T10:01:36.248Z"
+      "fetched_at": "2027-01-02T09:28:38.191Z"
     }
   },
   "catalog": [
@@ -2529,8 +2529,8 @@
       "title": "Google: Gemma 4 26B A4B",
       "vendor": "google",
       "context_length": 262144,
-      "input_per_million": 0.0455,
-      "output_per_million": 0.221,
+      "input_per_million": 0.0329,
+      "output_per_million": 0.1206,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -2918,8 +2918,8 @@
       "title": "Meta: Llama 3.1 8B Instruct",
       "vendor": "meta",
       "context_length": 131072,
-      "input_per_million": 0.02,
-      "output_per_million": 0.04,
+      "input_per_million": 0.05,
+      "output_per_million": 0.08,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -3441,8 +3441,8 @@
       "title": "Mistral: Mistral 5 Flash",
       "vendor": "mistral",
       "context_length": 1048576,
-      "input_per_million": 0.084,
-      "output_per_million": 0.24,
+      "input_per_million": 0.168,
+      "output_per_million": 0.48,
       "supported_efforts": [
         "max",
         "high",
@@ -3455,8 +3455,8 @@
       "title": "Mistral: Mistral 5 Nano",
       "vendor": "mistral",
       "context_length": 1048576,
-      "input_per_million": 0.042,
-      "output_per_million": 0.12,
+      "input_per_million": 0.084,
+      "output_per_million": 0.24,
       "supported_efforts": [
         "max",
         "high",
@@ -6261,8 +6261,8 @@
       "title": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "vendor": "qwen",
       "context_length": 262144,
-      "input_per_million": 0.07,
-      "output_per_million": 0.28,
+      "input_per_million": 0.15,
+      "output_per_million": 0.6,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -6925,6 +6925,16 @@
       "context_length": 131072,
       "input_per_million": 0.2,
       "output_per_million": 0.6,
+      "supported_efforts": null,
+      "default_effort": null
+    },
+    {
+      "id": "river/river-1-base",
+      "title": "River: River-1 Base",
+      "vendor": "other",
+      "context_length": 1048576,
+      "input_per_million": 0.5,
+      "output_per_million": 2.5,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -7947,8 +7957,8 @@
       "title": "Z.ai: GLM 5.1",
       "vendor": "other",
       "context_length": 204800,
-      "input_per_million": 1.95,
-      "output_per_million": 6.2,
+      "input_per_million": 1.19,
+      "output_per_million": 3.74,
       "supported_efforts": null,
       "default_effort": null
     },
@@ -9760,8 +9770,8 @@
         "avg_output_tokens": 53295
       },
       "pricing": {
-        "input_per_million": 0.084,
-        "output_per_million": 0.24,
+        "input_per_million": 0.168,
+        "output_per_million": 0.48,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -9810,8 +9820,8 @@
         "avg_output_tokens": 57286
       },
       "pricing": {
-        "input_per_million": 0.042,
-        "output_per_million": 0.12,
+        "input_per_million": 0.084,
+        "output_per_million": 0.24,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12572,8 +12582,8 @@
         "avg_output_tokens": 53295
       },
       "pricing": {
-        "input_per_million": 0.084,
-        "output_per_million": 0.24,
+        "input_per_million": 0.168,
+        "output_per_million": 0.48,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -12621,8 +12631,8 @@
         "avg_output_tokens": 57286
       },
       "pricing": {
-        "input_per_million": 0.042,
-        "output_per_million": 0.12,
+        "input_per_million": 0.084,
+        "output_per_million": 0.24,
         "source": "openrouter"
       },
       "context_length": 1048576,
@@ -26235,7 +26245,7 @@
   ],
   "data_quality": {
     "counts": {
-      "catalog_models": 645,
+      "catalog_models": 646,
       "livebench_models": 38,
       "livebench_matched": 35,
       "terminal_bench_runs": 35,
